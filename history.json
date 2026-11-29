@@ -1586,6 +1586,20 @@
     "nikel": 4,
     "banjir": 3
    }
+  },
+  {
+   "date": "2026-11-29",
+   "topics": {
+    "Pertambangan & Hilirisasi": 2,
+    "Teknologi & AI": 1,
+    "Lingkungan & Iklim": 3
+   },
+   "keywords": {
+    "nikel": 1,
+    "tambang": 2,
+    "AI": 1,
+    "banjir": 3
+   }
   }
  ]
 }

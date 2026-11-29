@@ -1,30 +1,15 @@
 {
- "date": "2026-11-28",
- "generated_at": "28 Nov 2026 10:43 WIB",
+ "date": "2026-11-29",
+ "generated_at": "29 Nov 2026 09:51 WIB",
  "topics": [
   {
    "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "Update SAR: Korban Tambang Emas Ilegal Bogor Jadi 27 Orang",
-     "link": "https://www.cnnindonesia.com/nasional/20261127174919-24-1432482/update-sar-korban-tambang-emas-ilegal-bogor-jadi-27-orang",
+     "title": "Profil Arif Kurniawan yang Disebut Istana Aktor Intelektual Makar",
+     "link": "https://www.cnnindonesia.com/nasional/20261128162244-12-1432708/profil-arif-kurniawan-yang-disebut-istana-aktor-intelektual-makar",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-27T18:10:09+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": [
-      {
-       "source": "CNN Indonesia — Nasional",
-       "link": "https://www.cnnindonesia.com/nasional/20261127151930-20-1432405/update-sar-korban-tambang-emas-ilegal-bogor-jadi-27-orang"
-      }
-     ]
-    },
-    {
-     "title": "Arif Kurniawan Terduga Aktor Intelektual Makar Melarikan Diri ke China",
-     "link": "https://www.cnnindonesia.com/nasional/20261127132928-12-1432306/arif-kurniawan-terduga-aktor-intelektual-makar-melarikan-diri-ke-china",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-27T13:47:43+07:00",
+     "published": "2026-11-28T17:37:06+07:00",
      "keywords": [
       "nikel",
       "tambang"
@@ -32,93 +17,27 @@
      "also_reported_by": []
     },
     {
-     "title": "Jejak Arif Kurniawan: Terjerat Kasus Nikel, Kini Diduga Aktor Makar",
-     "link": "https://www.cnnindonesia.com/nasional/20261127125658-12-1432278/jejak-arif-kurniawan-terjerat-kasus-nikel-kini-diduga-aktor-makar",
+     "title": "Berisiko Tinggi, Operasi SAR Korban Tambang Ilegal Bogor DIhentikan",
+     "link": "https://www.cnnindonesia.com/nasional/20261128142901-20-1432665/berisiko-tinggi-operasi-sar-korban-tambang-ilegal-bogor-dihentikan",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-27T13:20:56+07:00",
+     "published": "2026-11-28T15:55:02+07:00",
      "keywords": [
-      "nikel",
       "tambang"
      ],
      "also_reported_by": []
-    },
+    }
+   ]
+  },
+  {
+   "name": "Teknologi & AI",
+   "items": [
     {
-     "title": "Pakar: 70 persen tambang untuk negara harus pertimbangkan komoditas",
-     "link": "https://www.antaranews.com/berita/5884371/pakar-70-persen-tambang-untuk-negara-harus-pertimbangkan-komoditas",
+     "title": "3 film Indonesia di IIFR hingga Open AI gugat Apple",
+     "link": "https://www.antaranews.com/berita/5885743/3-film-indonesia-di-iifr-hingga-open-ai-gugat-apple",
      "source": "ANTARA News",
-     "published": "2026-11-28T09:17:03+07:00",
+     "published": "2026-11-29T06:55:18+07:00",
      "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Operasi SAR Tambang Emas Ilegal di Bogor Ditutup, 14 Masih Hilang",
-     "link": "https://www.cnnindonesia.com/nasional/20261127223821-12-1432560/operasi-sar-tambang-emas-ilegal-di-bogor-ditutup-14-masih-hilang",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-28T06:30:22+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Polisi Ungkap Modus Tambang Emas Ilegal Timbun Puluhan Gurandil Bogor",
-     "link": "https://www.cnnindonesia.com/nasional/20261127194427-12-1432519/polisi-ungkap-modus-tambang-emas-ilegal-timbun-puluhan-gurandil-bogor",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-28T00:30:50+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Operasi pencarian penambang emas Pongkor memasuki 'fase kritis' – Bagaimana awal mula munculnya gurandil, siapa dua tersangka yang terlibat?",
-     "link": "https://www.bbc.com/indonesia/articles/cmkgdekg0e7lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News Indonesia",
-     "published": "2026-11-27T14:14:46+00:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Polisi Tetapkan 2 Tersangka Tragedi Tambang Emas Ilegal Bogor",
-     "link": "https://www.cnnindonesia.com/nasional/20261127175353-20-1432487/polisi-tetapkan-2-tersangka-tragedi-tambang-emas-ilegal-bogor",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-27T18:19:36+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Kejagung Respons Syahganda soal Arif Kurniawan Kabur ke China",
-     "link": "https://www.cnnindonesia.com/nasional/20261127155136-12-1432422/kejagung-respons-syahganda-soal-arif-kurniawan-kabur-ke-china",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-27T16:01:36+07:00",
-     "keywords": [
-      "nikel"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Bahas Oligarki Terbesar RI, Syahganda Sebut Bos Tambang Arif Kurniawan",
-     "link": "https://www.cnnindonesia.com/nasional/20261127144759-32-1432382/bahas-oligarki-terbesar-ri-syahganda-sebut-bos-tambang-arif-kurniawan",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-27T15:39:47+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Raja Nikel Arif Kurniawan Diduga Dalang Makar Kabur ke China",
-     "link": "https://www.cnnindonesia.com/nasional/20261127115203-12-1432244/istana-bos-tambang-arif-kurniawan-terindikasi-aktor-intelektual-makar",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-27T12:07:21+07:00",
-     "keywords": [
-      "nikel"
+      "AI"
      ],
      "also_reported_by": []
     }
@@ -128,30 +47,30 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "PU kerahkan peralatan dan personel tangani banjir di Kabupaten Bandung",
-     "link": "https://www.antaranews.com/berita/5884443/pu-kerahkan-peralatan-dan-personel-tangani-banjir-di-kabupaten-bandung",
+     "title": "Humaniora Sepekan, Hari Guru Nasional hingga bencana banjir",
+     "link": "https://www.antaranews.com/berita/5885819/humaniora-sepekan-hari-guru-nasional-hingga-bencana-banjir",
      "source": "ANTARA News",
-     "published": "2026-11-28T10:18:37+07:00",
+     "published": "2026-11-29T08:45:02+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Karhutla Reda, Banjir Bandang dan Tanah Longsor Datang",
-     "link": "https://mongabay.co.id/2026/11/27/karhutla-reda-banjir-bandang-dan-tanah-longsor-datang/",
+     "title": "Rob dan Penurunan Tanah Hantui Pesisir Pekalongan",
+     "link": "https://mongabay.co.id/2026/11/28/rob-dan-penurunan-tanah-hantui-pesisir-pekalongan/",
      "source": "Mongabay Indonesia",
-     "published": "2026-11-27T11:58:19+00:00",
+     "published": "2026-11-28T07:06:04+00:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "FOTO: Banjir Luapan Sungai Citarum Kembali Rendam Dayeuhkolot Bandung",
-     "link": "https://www.cnnindonesia.com/nasional/20261127114534-22-1432235/foto-banjir-luapan-sungai-citarum-kembali-rendam-dayeuhkolot-bandung",
+     "title": "FOTO: Banjir Luapan Sungai Krueng Meureubo Rendam Aceh Barat",
+     "link": "https://www.cnnindonesia.com/nasional/20261128103301-22-1432611/foto-banjir-luapan-sungai-krueng-meureubo-rendam-aceh-barat",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-27T13:26:00+07:00",
+     "published": "2026-11-28T12:00:52+07:00",
      "keywords": [
       "banjir"
      ],
