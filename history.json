@@ -1616,6 +1616,21 @@
     "banjir": 5,
     "energi terbarukan": 1
    }
+  },
+  {
+   "date": "2026-12-01",
+   "topics": {
+    "Pertambangan & Hilirisasi": 2,
+    "Teknologi & AI": 3,
+    "Lingkungan & Iklim": 5
+   },
+   "keywords": {
+    "nikel": 1,
+    "tambang": 2,
+    "AI": 3,
+    "banjir": 4,
+    "iklim": 1
+   }
   }
  ]
 }
