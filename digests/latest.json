@@ -1,28 +1,17 @@
 {
- "date": "2026-12-01",
- "generated_at": "01 Dec 2026 17:25 WIB",
+ "date": "2026-12-03",
+ "generated_at": "03 Dec 2026 00:15 WIB",
  "topics": [
   {
    "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "Yusril Respons soal Dugaan Bos Nikel Arif Kurniawan Aktor Makar",
-     "link": "https://www.cnnindonesia.com/nasional/20261201092102-12-1433525/yusril-respons-soal-dugaan-bos-nikel-arif-kurniawan-aktor-makar",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-01T09:31:23+07:00",
+     "title": "Indonesia perkuat hilirisasi lada, tambah nilai jual ke kancah global",
+     "link": "https://www.antaranews.com/video/5894955/indonesia-perkuat-hilirisasi-lada-tambah-nilai-jual-ke-kancah-global",
+     "source": "ANTARA News",
+     "published": "2026-12-02T22:59:30+07:00",
      "keywords": [
-      "nikel",
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Yusril Sebut Dugaan Makar Terkait Penertiban Tambang dan Hutan Liar",
-     "link": "https://www.cnnindonesia.com/nasional/20261130195141-32-1433420/yusril-sebut-dugaan-makar-terkait-penertiban-tambang-dan-hutan-liar",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-30T20:13:28+07:00",
-     "keywords": [
-      "tambang"
+      "hilirisasi"
      ],
      "also_reported_by": []
     }
@@ -32,30 +21,21 @@
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "British factories boosted by spending on AI and defence, survey shows - business live",
-     "link": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-     "source": "The Guardian — World",
-     "published": "2026-12-01T10:08:38+00:00",
+     "title": "Nilai industri AI inti China tembus 1,2 triliun yuan",
+     "link": "https://www.antaranews.com/berita/5895063/nilai-industri-ai-inti-china-tembus-12-triliun-yuan",
+     "source": "ANTARA News",
+     "published": "2026-12-03T00:02:44+07:00",
      "keywords": [
+      "kecerdasan buatan",
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Studi ungkap adanya kelompok anonim yang mengajarkan cara membuat foto vulgar perempuan dengan AI",
-     "link": "https://www.bbc.com/indonesia/articles/ckp80ej942z6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News Indonesia",
-     "published": "2026-12-01T04:26:36+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-     "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-     "source": "The Guardian — World",
-     "published": "2026-12-01T03:19:08+00:00",
+     "title": "Dewan pengawas lembaga hadis Raja Salman sepakati bentuk Ditjen AI",
+     "link": "https://www.antaranews.com/berita/5895067/dewan-pengawas-lembaga-hadis-raja-salman-sepakati-bentuk-ditjen-ai",
+     "source": "ANTARA News",
+     "published": "2026-12-03T00:03:21+07:00",
      "keywords": [
       "AI"
      ],
@@ -67,52 +47,32 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Warga Aceh Korban Banjir 2025 Gugat Pemerintah Ke PTUN Jakarta",
-     "link": "https://www.cnnindonesia.com/nasional/20261201141910-12-1433673/warga-aceh-korban-banjir-2025-gugat-pemerintah-ke-ptun-jakarta",
+     "title": "Banjir Kepung Riau, 28.169 Warga Terdampak",
+     "link": "https://www.cnnindonesia.com/nasional/20261202154901-20-1434182/banjir-kepung-riau-28169-warga-terdampak",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-01T14:32:06+07:00",
+     "published": "2026-12-02T15:56:04+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Petaka banjir yang kembali mengepung Pidie Jaya setahun usai bencana 2025 – 'Kami tak bisa menyelamatkan apa pun'",
-     "link": "https://www.bbc.com/indonesia/articles/cq2e8mvnpv9ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News Indonesia",
-     "published": "2026-11-30T23:55:34+00:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Pemerintah Pusat dan Daerah Antisipasi Banjir-Longsor Akhir Tahun",
-     "link": "https://www.cnnindonesia.com/nasional/20261130150515-25-1433261/pemerintah-pusat-dan-daerah-antisipasi-banjir-longsor-akhir-tahun",
+     "title": "Kasatgas PRR Usulkan Dua Opsi Penanganan Jalan Putus di Gayo Lues",
+     "link": "https://www.cnnindonesia.com/nasional/20261202150605-25-1434155/kasatgas-prr-usulkan-dua-opsi-penanganan-jalan-putus-di-gayo-lues",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-30T15:20:15+07:00",
+     "published": "2026-12-02T15:33:07+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Antisipasi Banjir, Pemprov Jakarta Lakukan Pengerukan dan Siagakan Pompa",
-     "link": "https://www.cnnindonesia.com/nasional/20261130140212-20-1433222/antisipasi-banjir-pemprov-jakarta-lakukan-pengerukan-siagakan-pompa",
+     "title": "Pramono Ungkap Sampah Jadi Penyebab Utama Banjir di TB Simatupang",
+     "link": "https://www.cnnindonesia.com/nasional/20261202132647-20-1434087/pramono-ungkap-sampah-jadi-penyebab-utama-banjir-di-tb-simatupang",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-11-30T14:27:47+07:00",
+     "published": "2026-12-02T13:47:55+07:00",
      "keywords": [
       "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Solusi Adaptasi Krisis Iklim Bagi Kelompok Rentan",
-     "link": "https://mongabay.co.id/short-article/2026/12/solusi-adaptasi-krisis-iklim-bagi-kelompok-rentan/",
-     "source": "Mongabay Indonesia",
-     "published": null,
-     "keywords": [
-      "iklim"
      ],
      "also_reported_by": []
     }

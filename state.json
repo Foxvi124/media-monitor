@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5845603/bmkg-waspadai-cuaca-ekstrem-hujan-deras-hingga-banjir-rob-hari-ini": "2026-11-11T01:43:32.303926+00:00",
-  "https://www.antaranews.com/berita/5845599/kemarin-banjir-di-pidie-jaya-ri-resmikan-paviliun-indonesia-di-cop31": "2026-11-11T01:43:32.303926+00:00",
-  "https://www.cnnindonesia.com/nasional/20261111073205-20-1425684/curah-hujan-tinggi-banjir-rendam-lima-desa-di-aceh-barat": "2026-11-11T01:43:32.303926+00:00",
-  "https://www.cnnindonesia.com/nasional/20261110193000-25-1425595/pemerintah-gelar-forum-akselerasi-ekonomi-daerah-di-medan": "2026-11-11T01:43:32.303926+00:00",
-  "https://www.cnnindonesia.com/nasional/20261110160918-12-1425498/kejagung-geledah-6-perusahaan-afiliasi-bos-nikel-arif-kurniawan": "2026-11-11T01:43:32.303926+00:00",
-  "https://www.cnnindonesia.com/nasional/20261110143719-12-1425431/kejagung-tetapkan-pt-bsj-jadi-tersangka-korporasi-kasus-korupsi-nikel": "2026-11-11T01:43:32.303926+00:00",
-  "https://mongabay.co.id/2026/11/10/kebakaran-hutan-dan-lahan-bakal-ganggu-target-penurunan-emisi-indonesia/": "2026-11-11T01:43:32.303926+00:00",
   "https://www.antaranews.com/berita/5848179/von-der-leyen-dunia-berada-di-titik-kritis-krisis-iklim-dan-energi": "2026-11-12T02:42:59.652996+00:00",
   "https://www.cnnindonesia.com/nasional/20261112071742-20-1426138/sejumlah-kepala-daerah-hadiri-forum-akselerasi-ekonomi-daerah-di-medan": "2026-11-12T02:42:59.652996+00:00",
   "https://www.cnnindonesia.com/nasional/20261111232745-12-1426111/korban-dugaan-penipuan-emas-minta-kombes-f-segera-disidang-etik": "2026-11-12T02:42:59.652996+00:00",
@@ -195,16 +188,22 @@
   "https://www.cnnindonesia.com/nasional/20261130140212-20-1433222/antisipasi-banjir-pemprov-jakarta-lakukan-pengerukan-siagakan-pompa": "2026-12-01T10:25:31.921163+00:00",
   "https://mongabay.co.id/short-article/2026/12/solusi-adaptasi-krisis-iklim-bagi-kelompok-rentan/": "2026-12-01T10:25:31.921163+00:00",
   "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates": "2026-12-01T10:25:31.921163+00:00"
+  "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates": "2026-12-01T10:25:31.921163+00:00",
+  "https://www.antaranews.com/berita/5895067/dewan-pengawas-lembaga-hadis-raja-salman-sepakati-bentuk-ditjen-ai": "2026-12-02T17:15:46.530647+00:00",
+  "https://www.antaranews.com/berita/5895063/nilai-industri-ai-inti-china-tembus-12-triliun-yuan": "2026-12-02T17:15:46.530647+00:00",
+  "https://www.antaranews.com/video/5894955/indonesia-perkuat-hilirisasi-lada-tambah-nilai-jual-ke-kancah-global": "2026-12-02T17:15:46.530647+00:00",
+  "https://www.cnnindonesia.com/nasional/20261202154901-20-1434182/banjir-kepung-riau-28169-warga-terdampak": "2026-12-02T17:15:46.530647+00:00",
+  "https://www.cnnindonesia.com/nasional/20261202150605-25-1434155/kasatgas-prr-usulkan-dua-opsi-penanganan-jalan-putus-di-gayo-lues": "2026-12-02T17:15:46.530647+00:00",
+  "https://www.cnnindonesia.com/nasional/20261202132647-20-1434087/pramono-ungkap-sampah-jadi-penyebab-utama-banjir-di-tb-simatupang": "2026-12-02T17:15:46.530647+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 122,
+  "detikcom": 123,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 122,
+  "The Conversation Indonesia": 123,
   "The Guardian — World": 0
  }
 }

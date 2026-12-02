@@ -1631,6 +1631,20 @@
     "banjir": 4,
     "iklim": 1
    }
+  },
+  {
+   "date": "2026-12-03",
+   "topics": {
+    "Pertambangan & Hilirisasi": 1,
+    "Teknologi & AI": 2,
+    "Lingkungan & Iklim": 3
+   },
+   "keywords": {
+    "hilirisasi": 1,
+    "kecerdasan buatan": 1,
+    "AI": 2,
+    "banjir": 3
+   }
   }
  ]
 }
