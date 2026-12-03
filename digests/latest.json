@@ -1,17 +1,38 @@
 {
- "date": "2026-12-03",
- "generated_at": "03 Dec 2026 00:15 WIB",
+ "date": "2026-12-04",
+ "generated_at": "04 Dec 2026 04:21 WIB",
  "topics": [
   {
    "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "Indonesia perkuat hilirisasi lada, tambah nilai jual ke kancah global",
-     "link": "https://www.antaranews.com/video/5894955/indonesia-perkuat-hilirisasi-lada-tambah-nilai-jual-ke-kancah-global",
-     "source": "ANTARA News",
-     "published": "2026-12-02T22:59:30+07:00",
+     "title": "Pengacara: Listyo Tak Punya Hubungan dengan Bos Nikel Arif Kurniawan",
+     "link": "https://www.cnnindonesia.com/nasional/20261203172302-12-1434702/pengacara-listyo-tak-punya-hubungan-dengan-bos-nikel-arif-kurniawan",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-03T17:42:43+07:00",
      "keywords": [
-      "hilirisasi"
+      "nikel",
+      "tambang"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Cek fakta, foto eskavator dan truk lakukan aktivitas tambang di Ujung Kulon",
+     "link": "https://www.antaranews.com/berita/5897751/cek-fakta-foto-eskavator-dan-truk-lakukan-aktivitas-tambang-di-ujung-kulon",
+     "source": "ANTARA News",
+     "published": "2026-12-04T01:57:51+07:00",
+     "keywords": [
+      "tambang"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Tambang Ilegal Kembali Beroperasi di Nabire, Satgas PKH Tangkap 1 WNA",
+     "link": "https://www.cnnindonesia.com/nasional/20261203173840-12-1434717/tambang-ilegal-kembali-beroperasi-di-nabire-satgas-pkh-tangkap-1-wna",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-03T17:54:15+07:00",
+     "keywords": [
+      "tambang"
      ],
      "also_reported_by": []
     }
@@ -21,21 +42,40 @@
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Nilai industri AI inti China tembus 1,2 triliun yuan",
-     "link": "https://www.antaranews.com/berita/5895063/nilai-industri-ai-inti-china-tembus-12-triliun-yuan",
-     "source": "ANTARA News",
-     "published": "2026-12-03T00:02:44+07:00",
+     "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+     "source": "The Guardian — World",
+     "published": "2026-12-03T21:01:57+00:00",
      "keywords": [
-      "kecerdasan buatan",
+      "chip"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Rancangan peraturan soal pusat data ditargetkan tuntas dalam dua tahun",
+     "link": "https://www.antaranews.com/berita/5897623/rancangan-peraturan-soal-pusat-data-ditargetkan-tuntas-dalam-dua-tahun",
+     "source": "ANTARA News",
+     "published": "2026-12-03T23:22:56+07:00",
+     "keywords": [
+      "pusat data"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+     "source": "The Guardian — World",
+     "published": "2026-12-03T14:00:18+00:00",
+     "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Dewan pengawas lembaga hadis Raja Salman sepakati bentuk Ditjen AI",
-     "link": "https://www.antaranews.com/berita/5895067/dewan-pengawas-lembaga-hadis-raja-salman-sepakati-bentuk-ditjen-ai",
-     "source": "ANTARA News",
-     "published": "2026-12-03T00:03:21+07:00",
+     "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+     "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+     "source": "The Guardian — World",
+     "published": "2026-12-03T03:00:38+00:00",
      "keywords": [
       "AI"
      ],
@@ -47,32 +87,52 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Banjir Kepung Riau, 28.169 Warga Terdampak",
-     "link": "https://www.cnnindonesia.com/nasional/20261202154901-20-1434182/banjir-kepung-riau-28169-warga-terdampak",
+     "title": "Kasatgas PRR Apresiasi KemenPU Bangun Jembatan Darurat di Desa Mbarung",
+     "link": "https://www.cnnindonesia.com/nasional/20261203090707-25-1434408/kasatgas-prr-apresiasi-kemenpu-bangun-jembatan-darurat-di-desa-mbarung",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-02T15:56:04+07:00",
+     "published": "2026-12-03T09:45:16+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Kasatgas PRR Usulkan Dua Opsi Penanganan Jalan Putus di Gayo Lues",
-     "link": "https://www.cnnindonesia.com/nasional/20261202150605-25-1434155/kasatgas-prr-usulkan-dua-opsi-penanganan-jalan-putus-di-gayo-lues",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-02T15:33:07+07:00",
+     "title": "Di tengah pemulihan pascabencana yang tersendat, ratusan kopdes dibangun di Aceh – 'Kalau untuk masyarakat, lebih baik jembatan dulu yang dibuat'",
+     "link": "https://www.bbc.com/indonesia/articles/c61k90g7wd1lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News Indonesia",
+     "published": "2026-12-03T01:19:49+00:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Pramono Ungkap Sampah Jadi Penyebab Utama Banjir di TB Simatupang",
-     "link": "https://www.cnnindonesia.com/nasional/20261202132647-20-1434087/pramono-ungkap-sampah-jadi-penyebab-utama-banjir-di-tb-simatupang",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-02T13:47:55+07:00",
+     "title": "Pertambangan Masih Menggerogoti Pesisir dan Pulau-Pulau Kecil, Masihkah Indonesia Berdaulat di Laut?",
+     "link": "https://mongabay.co.id/short-article/2026/12/pertambangan-masih-menggerogoti-pesisir-dan-pulau-pulau-kecil-masihkah-indonesia-berdaulat-di-laut/",
+     "source": "Mongabay Indonesia",
+     "published": null,
      "keywords": [
-      "banjir"
+      "iklim"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Burung, Indikator Alami yang Membantu Ilmuwan Memahami Krisis Iklim",
+     "link": "https://mongabay.co.id/2026/12/03/burung-indikator-alami-yang-membantu-ilmuwan-memahami-krisis-iklim/",
+     "source": "Mongabay Indonesia",
+     "published": null,
+     "keywords": [
+      "iklim"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Hutan Hilang, Capung Batu Berubah Warna. Bagaimana Bisa?",
+     "link": "https://mongabay.co.id/2026/12/03/hutan-hilang-capung-batu-berubah-warna-bagaimana-bisa/",
+     "source": "Mongabay Indonesia",
+     "published": null,
+     "keywords": [
+      "deforestasi"
      ],
      "also_reported_by": []
     }
