@@ -1,81 +1,26 @@
 {
  "date": "2026-12-04",
- "generated_at": "04 Dec 2026 04:21 WIB",
+ "generated_at": "04 Dec 2026 17:56 WIB",
  "topics": [
-  {
-   "name": "Pertambangan & Hilirisasi",
-   "items": [
-    {
-     "title": "Pengacara: Listyo Tak Punya Hubungan dengan Bos Nikel Arif Kurniawan",
-     "link": "https://www.cnnindonesia.com/nasional/20261203172302-12-1434702/pengacara-listyo-tak-punya-hubungan-dengan-bos-nikel-arif-kurniawan",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-03T17:42:43+07:00",
-     "keywords": [
-      "nikel",
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Cek fakta, foto eskavator dan truk lakukan aktivitas tambang di Ujung Kulon",
-     "link": "https://www.antaranews.com/berita/5897751/cek-fakta-foto-eskavator-dan-truk-lakukan-aktivitas-tambang-di-ujung-kulon",
-     "source": "ANTARA News",
-     "published": "2026-12-04T01:57:51+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Tambang Ilegal Kembali Beroperasi di Nabire, Satgas PKH Tangkap 1 WNA",
-     "link": "https://www.cnnindonesia.com/nasional/20261203173840-12-1434717/tambang-ilegal-kembali-beroperasi-di-nabire-satgas-pkh-tangkap-1-wna",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-03T17:54:15+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    }
-   ]
-  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-     "source": "The Guardian — World",
-     "published": "2026-12-03T21:01:57+00:00",
-     "keywords": [
-      "chip"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Rancangan peraturan soal pusat data ditargetkan tuntas dalam dua tahun",
-     "link": "https://www.antaranews.com/berita/5897623/rancangan-peraturan-soal-pusat-data-ditargetkan-tuntas-dalam-dua-tahun",
+     "title": "Data percakapan pelanggan berpotensi jadi sumber nilai bisnis baru",
+     "link": "https://www.antaranews.com/berita/5898991/data-percakapan-pelanggan-berpotensi-jadi-sumber-nilai-bisnis-baru",
      "source": "ANTARA News",
-     "published": "2026-12-03T23:22:56+07:00",
+     "published": "2026-12-04T17:12:24+07:00",
      "keywords": [
-      "pusat data"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-     "source": "The Guardian — World",
-     "published": "2026-12-03T14:00:18+00:00",
-     "keywords": [
+      "kecerdasan buatan",
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-     "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+     "title": "Trump seems more than willing to hand control to the Huang gang",
+     "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
      "source": "The Guardian — World",
-     "published": "2026-12-03T03:00:38+00:00",
+     "published": "2026-12-04T07:00:37+00:00",
      "keywords": [
       "AI"
      ],
@@ -87,28 +32,8 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Kasatgas PRR Apresiasi KemenPU Bangun Jembatan Darurat di Desa Mbarung",
-     "link": "https://www.cnnindonesia.com/nasional/20261203090707-25-1434408/kasatgas-prr-apresiasi-kemenpu-bangun-jembatan-darurat-di-desa-mbarung",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-03T09:45:16+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Di tengah pemulihan pascabencana yang tersendat, ratusan kopdes dibangun di Aceh – 'Kalau untuk masyarakat, lebih baik jembatan dulu yang dibuat'",
-     "link": "https://www.bbc.com/indonesia/articles/c61k90g7wd1lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News Indonesia",
-     "published": "2026-12-03T01:19:49+00:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Pertambangan Masih Menggerogoti Pesisir dan Pulau-Pulau Kecil, Masihkah Indonesia Berdaulat di Laut?",
-     "link": "https://mongabay.co.id/short-article/2026/12/pertambangan-masih-menggerogoti-pesisir-dan-pulau-pulau-kecil-masihkah-indonesia-berdaulat-di-laut/",
+     "title": "Dampak El Niño Pada Primata Bisa Bertahan Puluhan Tahun",
+     "link": "https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/",
      "source": "Mongabay Indonesia",
      "published": null,
      "keywords": [
@@ -117,18 +42,8 @@
      "also_reported_by": []
     },
     {
-     "title": "Burung, Indikator Alami yang Membantu Ilmuwan Memahami Krisis Iklim",
-     "link": "https://mongabay.co.id/2026/12/03/burung-indikator-alami-yang-membantu-ilmuwan-memahami-krisis-iklim/",
-     "source": "Mongabay Indonesia",
-     "published": null,
-     "keywords": [
-      "iklim"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Hutan Hilang, Capung Batu Berubah Warna. Bagaimana Bisa?",
-     "link": "https://mongabay.co.id/2026/12/03/hutan-hilang-capung-batu-berubah-warna-bagaimana-bisa/",
+     "title": "Hukum dan Kebijakan Renggut Ruang Hidup Masyarakat Adat di Merauke",
+     "link": "https://mongabay.co.id/2026/12/04/hukum-dan-kebijakan-renggut-ruang-hidup-masyarakat-adat-di-merauke/",
      "source": "Mongabay Indonesia",
      "published": null,
      "keywords": [

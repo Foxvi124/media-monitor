@@ -1650,18 +1650,19 @@
    "date": "2026-12-04",
    "topics": {
     "Pertambangan & Hilirisasi": 3,
-    "Teknologi & AI": 4,
-    "Lingkungan & Iklim": 5
+    "Teknologi & AI": 6,
+    "Lingkungan & Iklim": 7
    },
    "keywords": {
     "nikel": 1,
     "tambang": 3,
     "chip": 1,
     "pusat data": 1,
-    "AI": 2,
+    "AI": 4,
     "banjir": 2,
-    "iklim": 2,
-    "deforestasi": 1
+    "iklim": 3,
+    "deforestasi": 2,
+    "kecerdasan buatan": 1
    }
   }
  ]
