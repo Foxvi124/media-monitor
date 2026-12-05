@@ -1,28 +1,27 @@
 {
- "date": "2026-12-04",
- "generated_at": "04 Dec 2026 17:56 WIB",
+ "date": "2026-12-05",
+ "generated_at": "05 Dec 2026 10:21 WIB",
  "topics": [
   {
-   "name": "Teknologi & AI",
+   "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "Data percakapan pelanggan berpotensi jadi sumber nilai bisnis baru",
-     "link": "https://www.antaranews.com/berita/5898991/data-percakapan-pelanggan-berpotensi-jadi-sumber-nilai-bisnis-baru",
+     "title": "Mengenal Faktor yang Memengaruhi Pergerakan Saham BUMI",
+     "link": "https://www.antaranews.com/berita/5900211/mengenal-faktor-yang-memengaruhi-pergerakan-saham-bumi",
      "source": "ANTARA News",
-     "published": "2026-12-04T17:12:24+07:00",
+     "published": "2026-12-05T06:47:16+07:00",
      "keywords": [
-      "kecerdasan buatan",
-      "AI"
+      "batu bara"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Trump seems more than willing to hand control to the Huang gang",
-     "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-     "source": "The Guardian — World",
-     "published": "2026-12-04T07:00:37+00:00",
+     "title": "Belasan Orang Tewas akibat Longsor Tambang Emas Ilegal di Pongkor, Pembiaran Sejak Lama?",
+     "link": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/",
+     "source": "Mongabay Indonesia",
+     "published": null,
      "keywords": [
-      "AI"
+      "tambang"
      ],
      "also_reported_by": []
     }
@@ -32,22 +31,12 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Dampak El Niño Pada Primata Bisa Bertahan Puluhan Tahun",
-     "link": "https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/",
+     "title": "Opini: Meretas Hasil COP31 Turki ke Aksi Iklim Indonesia",
+     "link": "https://mongabay.co.id/2026/12/04/opini-meretas-hasil-cop31-turki-ke-aksi-iklim-indonesia/",
      "source": "Mongabay Indonesia",
      "published": null,
      "keywords": [
       "iklim"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Hukum dan Kebijakan Renggut Ruang Hidup Masyarakat Adat di Merauke",
-     "link": "https://mongabay.co.id/2026/12/04/hukum-dan-kebijakan-renggut-ruang-hidup-masyarakat-adat-di-merauke/",
-     "source": "Mongabay Indonesia",
-     "published": null,
-     "keywords": [
-      "deforestasi"
      ],
      "also_reported_by": []
     }

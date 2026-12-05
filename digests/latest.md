@@ -1,20 +1,18 @@
-# 📰 Digest Media — 2026-12-04
+# 📰 Digest Media — 2026-12-05
 
-_4 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 04 Dec 2026 17:56 WIB_
+_3 berita cocok · 196 artikel dipindai dari 6 feed · dibuat 05 Dec 2026 10:21 WIB_
 
-## Teknologi & AI (2) ↑
+## Pertambangan & Hilirisasi (2) ↓
 
-- 🔥 **[Data percakapan pelanggan berpotensi jadi sumber nilai bisnis baru](https://www.antaranews.com/berita/5898991/data-percakapan-pelanggan-berpotensi-jadi-sumber-nilai-bisnis-baru)** — ANTARA News · 04 Dec 17:12 WIB · kata kunci: **kecerdasan buatan**, **AI**
-  > Perusahaan teknologi Momentum **AI** memanfaatkan **kecerdasan buatan** atau artificial intelligence (**AI**) untuk mendata ...
-- **[Trump seems more than willing to hand control to the Huang gang](https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power)** — The Guardian — World · 04 Dec 14:00 WIB · kata kunci: **AI**
-  > The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future There were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of…
+- **[Mengenal Faktor yang Memengaruhi Pergerakan Saham BUMI](https://www.antaranews.com/berita/5900211/mengenal-faktor-yang-memengaruhi-pergerakan-saham-bumi)** — ANTARA News · 05 Dec 06:47 WIB · kata kunci: **batu bara**
+  > Saham PT Bumi Resources Tbk (BUMI) menjadi salah satu saham sektor pertambangan **batu bara** yang menarik perhatian ...
+- **[Belasan Orang Tewas akibat Longsor Tambang Emas Ilegal di Pongkor, Pembiaran Sejak Lama?](https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/)** — Mongabay Indonesia · kata kunci: **tambang**
+  > Hujan deras melanda kawasan Gunung Butak, Desa Bantar Karet, Kecamatan Nanggung, Kabupaten Bogor, Jawa Barat, 23 November lalu. Akibatnya, Sungai Ciseureuh pun meluap dan merendam area **tambang** emas ilegal di kawasan Gunu…
 
-## Lingkungan & Iklim (2) ↓
+## Lingkungan & Iklim (1) ↓
 
-- **[Dampak El Niño Pada Primata Bisa Bertahan Puluhan Tahun](https://mongabay.co.id/2026/12/04/dampak-el-nino-pada-primata-bisa-bertahan-puluhan-tahun/)** — Mongabay Indonesia · kata kunci: **iklim**
-  > Di tengah upaya penyelamatan orangutan terancam punah dan satwa liar lainnya dari kebakaran yang dipicu El Niño di Indonesia, sebuah kajian terbaru yang diterbitkan dalam jurnal Oryx menyoroti kekhawatiran terhadap dampa…
-- **[Hukum dan Kebijakan Renggut Ruang Hidup Masyarakat Adat di Merauke](https://mongabay.co.id/2026/12/04/hukum-dan-kebijakan-renggut-ruang-hidup-masyarakat-adat-di-merauke/)** — Mongabay Indonesia · kata kunci: **deforestasi**
-  > Hukum dan kebijakan telah jadi alat melegitimasi perampasan lahan dan penyingkiran masyarakat demi memfasilitasi kepentingan investor. Kondisi ini tergambar pada masyarakat adat di Merauke dan sekitarnya, Papua Selatan,…
+- **[Opini: Meretas Hasil COP31 Turki ke Aksi Iklim Indonesia](https://mongabay.co.id/2026/12/04/opini-meretas-hasil-cop31-turki-ke-aksi-iklim-indonesia/)** — Mongabay Indonesia · kata kunci: **iklim**
+  > Tirai Konferensi Perubahan **Iklim** PBB ke 31 (COP31 UNFCCC) di Antalya, Turki, baru saja selesai 20 November lalu. Konferensi ini mempertemukan 196 negara dan Uni Eropa. Namun dalam daftar delegasi sementara beberapa negar…
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)

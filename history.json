@@ -1664,6 +1664,19 @@
     "deforestasi": 2,
     "kecerdasan buatan": 1
    }
+  },
+  {
+   "date": "2026-12-05",
+   "topics": {
+    "Pertambangan & Hilirisasi": 2,
+    "Teknologi & AI": 0,
+    "Lingkungan & Iklim": 1
+   },
+   "keywords": {
+    "batu bara": 1,
+    "tambang": 1,
+    "iklim": 1
+   }
   }
  ]
 }
