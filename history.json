@@ -1677,6 +1677,17 @@
     "tambang": 1,
     "iklim": 1
    }
+  },
+  {
+   "date": "2026-12-06",
+   "topics": {
+    "Pertambangan & Hilirisasi": 0,
+    "Teknologi & AI": 3,
+    "Lingkungan & Iklim": 0
+   },
+   "keywords": {
+    "AI": 3
+   }
   }
  ]
 }

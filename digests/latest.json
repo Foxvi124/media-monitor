@@ -1,42 +1,37 @@
 {
- "date": "2026-12-05",
- "generated_at": "05 Dec 2026 10:21 WIB",
+ "date": "2026-12-06",
+ "generated_at": "06 Dec 2026 09:59 WIB",
  "topics": [
   {
-   "name": "Pertambangan & Hilirisasi",
+   "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Mengenal Faktor yang Memengaruhi Pergerakan Saham BUMI",
-     "link": "https://www.antaranews.com/berita/5900211/mengenal-faktor-yang-memengaruhi-pergerakan-saham-bumi",
-     "source": "ANTARA News",
-     "published": "2026-12-05T06:47:16+07:00",
+     "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+     "source": "The Guardian — World",
+     "published": "2026-12-05T19:15:21+00:00",
      "keywords": [
-      "batu bara"
+      "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Belasan Orang Tewas akibat Longsor Tambang Emas Ilegal di Pongkor, Pembiaran Sejak Lama?",
-     "link": "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/",
-     "source": "Mongabay Indonesia",
-     "published": null,
+     "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+     "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+     "source": "The Guardian — World",
+     "published": "2026-12-05T15:20:27+00:00",
      "keywords": [
-      "tambang"
+      "AI"
      ],
      "also_reported_by": []
-    }
-   ]
-  },
-  {
-   "name": "Lingkungan & Iklim",
-   "items": [
+    },
     {
-     "title": "Opini: Meretas Hasil COP31 Turki ke Aksi Iklim Indonesia",
-     "link": "https://mongabay.co.id/2026/12/04/opini-meretas-hasil-cop31-turki-ke-aksi-iklim-indonesia/",
-     "source": "Mongabay Indonesia",
-     "published": null,
+     "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+     "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+     "source": "The Guardian — World",
+     "published": "2026-12-05T13:49:14+00:00",
      "keywords": [
-      "iklim"
+      "AI"
      ],
      "also_reported_by": []
     }

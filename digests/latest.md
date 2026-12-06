@@ -1,18 +1,15 @@
-# 📰 Digest Media — 2026-12-05
+# 📰 Digest Media — 2026-12-06
 
-_3 berita cocok · 196 artikel dipindai dari 6 feed · dibuat 05 Dec 2026 10:21 WIB_
+_3 berita cocok · 196 artikel dipindai dari 6 feed · dibuat 06 Dec 2026 09:59 WIB_
 
-## Pertambangan & Hilirisasi (2) ↓
+## Teknologi & AI (3) ↑
 
-- **[Mengenal Faktor yang Memengaruhi Pergerakan Saham BUMI](https://www.antaranews.com/berita/5900211/mengenal-faktor-yang-memengaruhi-pergerakan-saham-bumi)** — ANTARA News · 05 Dec 06:47 WIB · kata kunci: **batu bara**
-  > Saham PT Bumi Resources Tbk (BUMI) menjadi salah satu saham sektor pertambangan **batu bara** yang menarik perhatian ...
-- **[Belasan Orang Tewas akibat Longsor Tambang Emas Ilegal di Pongkor, Pembiaran Sejak Lama?](https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/)** — Mongabay Indonesia · kata kunci: **tambang**
-  > Hujan deras melanda kawasan Gunung Butak, Desa Bantar Karet, Kecamatan Nanggung, Kabupaten Bogor, Jawa Barat, 23 November lalu. Akibatnya, Sungai Ciseureuh pun meluap dan merendam area **tambang** emas ilegal di kawasan Gunu…
-
-## Lingkungan & Iklim (1) ↓
-
-- **[Opini: Meretas Hasil COP31 Turki ke Aksi Iklim Indonesia](https://mongabay.co.id/2026/12/04/opini-meretas-hasil-cop31-turki-ke-aksi-iklim-indonesia/)** — Mongabay Indonesia · kata kunci: **iklim**
-  > Tirai Konferensi Perubahan **Iklim** PBB ke 31 (COP31 UNFCCC) di Antalya, Turki, baru saja selesai 20 November lalu. Konferensi ini mempertemukan 196 negara dan Uni Eropa. Namun dalam daftar delegasi sementara beberapa negar…
+- **[Anthropic and OpenAI say they are speeding up implementation of AI safeguards](https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards)** — The Guardian — World · 06 Dec 02:15 WIB · kata kunci: **AI**
+  > The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and intern…
+- **[‘Unified across the political spectrum’: protesters march in London to demand AI regulation](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation)** — The Guardian — World · 05 Dec 22:20 WIB · kata kunci: **AI**
+  > Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategis…
+- **[MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare](https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning)** — The Guardian — World · 05 Dec 20:49 WIB · kata kunci: **AI**
+  > Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian **AI** cyber-attacks? The head of Britain…
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)
