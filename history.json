@@ -1688,6 +1688,20 @@
    "keywords": {
     "AI": 3
    }
+  },
+  {
+   "date": "2026-12-07",
+   "topics": {
+    "Pertambangan & Hilirisasi": 1,
+    "Teknologi & AI": 3,
+    "Lingkungan & Iklim": 1
+   },
+   "keywords": {
+    "tambang": 1,
+    "semikonduktor": 1,
+    "AI": 2,
+    "banjir": 1
+   }
   }
  ]
 }

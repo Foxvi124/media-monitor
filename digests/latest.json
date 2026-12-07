@@ -1,37 +1,67 @@
 {
- "date": "2026-12-06",
- "generated_at": "06 Dec 2026 09:59 WIB",
+ "date": "2026-12-07",
+ "generated_at": "07 Dec 2026 10:01 WIB",
  "topics": [
+  {
+   "name": "Pertambangan & Hilirisasi",
+   "items": [
+    {
+     "title": "Pakistan gagalkan penyanderaan massal di proyek tambang Reko Diq",
+     "link": "https://www.antaranews.com/berita/5902935/pakistan-gagalkan-penyanderaan-massal-di-proyek-tambang-reko-diq",
+     "source": "ANTARA News",
+     "published": "2026-12-07T06:32:43+07:00",
+     "keywords": [
+      "tambang"
+     ],
+     "also_reported_by": []
+    }
+   ]
+  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-     "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+     "title": "Kemarin, soal semikonduktor hingga kesiapan armada laut jelang nataru",
+     "link": "https://www.antaranews.com/berita/5903023/kemarin-soal-semikonduktor-hingga-kesiapan-armada-laut-jelang-nataru",
+     "source": "ANTARA News",
+     "published": "2026-12-07T08:43:53+07:00",
+     "keywords": [
+      "semikonduktor"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
+     "link": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
      "source": "The Guardian — World",
-     "published": "2026-12-05T19:15:21+00:00",
+     "published": "2026-12-06T22:00:07+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-     "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+     "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+     "link": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
      "source": "The Guardian — World",
-     "published": "2026-12-05T15:20:27+00:00",
+     "published": "2026-12-06T08:00:50+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
-    },
+    }
+   ]
+  },
+  {
+   "name": "Lingkungan & Iklim",
+   "items": [
     {
-     "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-     "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-     "source": "The Guardian — World",
-     "published": "2026-12-05T13:49:14+00:00",
+     "title": "Bener Meriah Aceh Diterjang Banjir, Status Tanggap Darurat 14 Hari",
+     "link": "https://www.cnnindonesia.com/nasional/20261207074122-20-1435697/bener-meriah-aceh-diterjang-banjir-status-tanggap-darurat-14-hari",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-07T07:57:09+07:00",
      "keywords": [
-      "AI"
+      "banjir"
      ],
      "also_reported_by": []
     }
