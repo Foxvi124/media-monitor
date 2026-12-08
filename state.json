@@ -1,15 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5858903/haier-energy-meluncurkan-seri-inverter-hibrida-ai-12-20-kw": "2026-11-17T04:19:52.024345+00:00",
-  "https://www.antaranews.com/berita/5858875/freeport-indonesia-raih-penghargaan-pemberdayaan-masyarakat-bidang-pendidikan-dari-kementerian-esdm": "2026-11-17T04:19:52.024345+00:00",
-  "https://www.bbc.com/indonesia/articles/cd042ezz3mpo?at_medium=RSS&at_campaign=rss": "2026-11-17T04:19:52.024345+00:00",
-  "https://www.bbc.com/indonesia/articles/ckz74q933vr4o?at_medium=RSS&at_campaign=rss": "2026-11-17T04:19:52.024345+00:00",
-  "https://www.cnnindonesia.com/nasional/20261117092720-20-1427991/5-kecamatan-berstatus-awas-hujan-warga-diminta-waspada-banjir-longsor": "2026-11-17T04:19:52.024345+00:00",
-  "https://www.cnnindonesia.com/nasional/20261117082501-12-1427957/kadis-lh-jatim-nurkholis-jadi-tersangka-kasus-pungli-izin-tambang": "2026-11-17T04:19:52.024345+00:00",
-  "https://www.cnnindonesia.com/nasional/20261117063455-20-1427912/bnpb-siapkan-modifikasi-cuaca-di-sumut-aceh-cegah-bencana-banjir": "2026-11-17T04:19:52.024345+00:00",
-  "https://www.cnnindonesia.com/nasional/20261116205903-20-1427873/puluhan-rumah-di-cipaganti-kota-bandung-diterjang-banjir-luapan-kali": "2026-11-17T04:19:52.024345+00:00",
-  "https://mongabay.co.id/2026/11/16/kisah-peternak-kerbau-rawa-di-paminggir-terdampak-krisis-iklim-dan-wabah-penyakit/": "2026-11-17T04:19:52.024345+00:00",
-  "https://www.theguardian.com/us-news/live/2026/nov/16/donald-trump-asia-visit-democrats-republicans-elizabeth-warren-faa-air-disruption-latest-news-updates": "2026-11-17T04:19:52.024345+00:00",
   "https://www.antaranews.com/berita/5861451/psikolog-kemukakan-keterbatasan-relasi-dengan-ai": "2026-11-18T03:20:28.669503+00:00",
   "https://www.antaranews.com/berita/5861407/sany-siapkan-debut-agen-ai-dan-mesin-robotik-di-pameran-terbesarnya-dalam-ajang-bauma-china": "2026-11-18T03:20:28.669503+00:00",
   "https://www.cnnindonesia.com/nasional/20261117202253-32-1428279/komisi-i-usul-ruu-ai-masuk-prolegnas-di-dpr": "2026-11-18T03:20:28.669503+00:00",
@@ -190,16 +180,25 @@
   "https://www.antaranews.com/berita/5902935/pakistan-gagalkan-penyanderaan-massal-di-proyek-tambang-reko-diq": "2026-12-07T03:01:14.920151+00:00",
   "https://www.cnnindonesia.com/nasional/20261207074122-20-1435697/bener-meriah-aceh-diterjang-banjir-status-tanggap-darurat-14-hari": "2026-12-07T03:01:14.920151+00:00",
   "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy": "2026-12-07T03:01:14.920151+00:00",
-  "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns": "2026-12-07T03:01:14.920151+00:00"
+  "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns": "2026-12-07T03:01:14.920151+00:00",
+  "https://www.antaranews.com/berita/5906399/kemenko-pangan-ingatkan-produk-kopi-harus-bebas-deforestasi-uni-eropa": "2026-12-08T07:25:45.414635+00:00",
+  "https://www.cnnindonesia.com/nasional/20261208115250-22-1436224/foto-kesiapsiagaan-bencana-di-jaksel-diuji-lewat-simulasi": "2026-12-08T07:25:45.414635+00:00",
+  "https://www.cnnindonesia.com/nasional/20261207224630-20-1436075/indonesia-diklaim-berhasil-tekan-deforestasi-dan-degradasi-hutan": "2026-12-08T07:25:45.414635+00:00",
+  "https://www.cnnindonesia.com/nasional/20261207153539-20-1435909/2-desa-di-bener-meriah-aceh-terisolasi-usai-diterjang-banjir-susulan": "2026-12-08T07:25:45.414635+00:00",
+  "https://www.cnnindonesia.com/nasional/20261207145733-32-1435884/baleg-ruu-perlindungan-anak-atur-ai-hingga-child-grooming": "2026-12-08T07:25:45.414635+00:00",
+  "https://mongabay.co.id/2026/12/07/banjir-berulang-di-tanah-tapanuli/": "2026-12-08T07:25:45.414635+00:00",
+  "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups": "2026-12-08T07:25:45.414635+00:00",
+  "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement": "2026-12-08T07:25:45.414635+00:00",
+  "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities": "2026-12-08T07:25:45.414635+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 128,
+  "detikcom": 129,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 128,
+  "The Conversation Indonesia": 129,
   "The Guardian — World": 0
  }
 }

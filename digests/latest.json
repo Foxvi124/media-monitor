@@ -1,50 +1,45 @@
 {
- "date": "2026-12-07",
- "generated_at": "07 Dec 2026 10:01 WIB",
+ "date": "2026-12-08",
+ "generated_at": "08 Dec 2026 14:25 WIB",
  "topics": [
-  {
-   "name": "Pertambangan & Hilirisasi",
-   "items": [
-    {
-     "title": "Pakistan gagalkan penyanderaan massal di proyek tambang Reko Diq",
-     "link": "https://www.antaranews.com/berita/5902935/pakistan-gagalkan-penyanderaan-massal-di-proyek-tambang-reko-diq",
-     "source": "ANTARA News",
-     "published": "2026-12-07T06:32:43+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    }
-   ]
-  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Kemarin, soal semikonduktor hingga kesiapan armada laut jelang nataru",
-     "link": "https://www.antaranews.com/berita/5903023/kemarin-soal-semikonduktor-hingga-kesiapan-armada-laut-jelang-nataru",
-     "source": "ANTARA News",
-     "published": "2026-12-07T08:43:53+07:00",
-     "keywords": [
-      "semikonduktor"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
-     "link": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
+     "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
      "source": "The Guardian — World",
-     "published": "2026-12-06T22:00:07+00:00",
+     "published": "2026-12-08T07:00:53+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
-     "link": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+     "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+     "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
      "source": "The Guardian — World",
-     "published": "2026-12-06T08:00:50+00:00",
+     "published": "2026-12-08T06:53:47+00:00",
+     "keywords": [
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+     "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+     "source": "The Guardian — World",
+     "published": "2026-12-07T23:36:26+00:00",
+     "keywords": [
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Baleg: RUU Perlindungan Anak Atur AI hingga Child Grooming",
+     "link": "https://www.cnnindonesia.com/nasional/20261207145733-32-1435884/baleg-ruu-perlindungan-anak-atur-ai-hingga-child-grooming",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-07T15:10:08+07:00",
      "keywords": [
       "AI"
      ],
@@ -56,10 +51,50 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Bener Meriah Aceh Diterjang Banjir, Status Tanggap Darurat 14 Hari",
-     "link": "https://www.cnnindonesia.com/nasional/20261207074122-20-1435697/bener-meriah-aceh-diterjang-banjir-status-tanggap-darurat-14-hari",
+     "title": "Kemenko Pangan ingatkan produk kopi harus bebas deforestasi Uni Eropa",
+     "link": "https://www.antaranews.com/berita/5906399/kemenko-pangan-ingatkan-produk-kopi-harus-bebas-deforestasi-uni-eropa",
+     "source": "ANTARA News",
+     "published": "2026-12-08T14:09:47+07:00",
+     "keywords": [
+      "deforestasi"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "FOTO: Kesiapsiagaan Bencana di Jaksel Diuji Lewat Simulasi",
+     "link": "https://www.cnnindonesia.com/nasional/20261208115250-22-1436224/foto-kesiapsiagaan-bencana-di-jaksel-diuji-lewat-simulasi",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-07T07:57:09+07:00",
+     "published": "2026-12-08T13:09:56+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Indonesia Diklaim Berhasil Tekan Deforestasi dan Degradasi Hutan",
+     "link": "https://www.cnnindonesia.com/nasional/20261207224630-20-1436075/indonesia-diklaim-berhasil-tekan-deforestasi-dan-degradasi-hutan",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-08T02:30:30+07:00",
+     "keywords": [
+      "deforestasi"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "2 Desa di Bener Meriah Aceh Terisolasi Usai Diterjang Banjir Susulan",
+     "link": "https://www.cnnindonesia.com/nasional/20261207153539-20-1435909/2-desa-di-bener-meriah-aceh-terisolasi-usai-diterjang-banjir-susulan",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-07T15:52:47+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Banjir Berulang di Tanah Tapanuli",
+     "link": "https://mongabay.co.id/2026/12/07/banjir-berulang-di-tanah-tapanuli/",
+     "source": "Mongabay Indonesia",
+     "published": null,
      "keywords": [
       "banjir"
      ],
