@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5861451/psikolog-kemukakan-keterbatasan-relasi-dengan-ai": "2026-11-18T03:20:28.669503+00:00",
-  "https://www.antaranews.com/berita/5861407/sany-siapkan-debut-agen-ai-dan-mesin-robotik-di-pameran-terbesarnya-dalam-ajang-bauma-china": "2026-11-18T03:20:28.669503+00:00",
-  "https://www.cnnindonesia.com/nasional/20261117202253-32-1428279/komisi-i-usul-ruu-ai-masuk-prolegnas-di-dpr": "2026-11-18T03:20:28.669503+00:00",
-  "https://www.cnnindonesia.com/nasional/20261117135508-20-1428098/banjir-bandang-terjang-melawi-kalbar-178-kk-terdampak": "2026-11-18T03:20:28.669503+00:00",
-  "https://www.cnnindonesia.com/nasional/20261117134617-20-1428094/banjir-longsor-di-banyumas-1-tewas-13-pelajar-sempat-terjebak": "2026-11-18T03:20:28.669503+00:00",
-  "https://mongabay.co.id/short-article/2026/11/beban-berat-hidup-perempuan-yang-terdampak-industri-nikel-di-sulawesi/": "2026-11-18T03:20:28.669503+00:00",
-  "https://www.theguardian.com/world/2026/nov/18/south-korea-university-entrace-exams-ai-cheating-measures": "2026-11-18T03:20:28.669503+00:00",
-  "https://www.theguardian.com/world/2026/nov/17/hundreds-arrested-manila-anti-trump-protests-philippines": "2026-11-18T03:20:28.669503+00:00",
-  "https://www.theguardian.com/education/2026/nov/18/ofqual-urges-life-altering-penalties-for-students-who-use-tech-to": "2026-11-18T03:20:28.669503+00:00",
   "https://www.antaranews.com/berita/5864055/opc-indonesia-jembatani-ekosistem-bisnis-ai-china-dan-indonesia": "2026-11-19T02:56:37.139405+00:00",
   "https://www.antaranews.com/berita/5864043/air-tak-mengenal-batas-kota": "2026-11-19T02:56:37.139405+00:00",
   "https://www.cnnindonesia.com/nasional/20261118195356-20-1428715/pemprov-jatim-nonaktifkan-kepala-dlh-tersangka-pungli-tambang-rp123-m": "2026-11-19T02:56:37.139405+00:00",
@@ -189,16 +180,26 @@
   "https://mongabay.co.id/2026/12/07/banjir-berulang-di-tanah-tapanuli/": "2026-12-08T07:25:45.414635+00:00",
   "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups": "2026-12-08T07:25:45.414635+00:00",
   "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement": "2026-12-08T07:25:45.414635+00:00",
-  "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities": "2026-12-08T07:25:45.414635+00:00"
+  "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities": "2026-12-08T07:25:45.414635+00:00",
+  "https://www.antaranews.com/berita/5909115/prabowo-sebut-investasi-hilirisasi-ri-butuh-hingga-us700-miliar": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.antaranews.com/berita/5909047/kemendag-manfaatkan-ai-untuk-bantu-umkm-identifikasi-pasar-ekspor": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.bbc.com/indonesia/articles/c6792eqd2xxyo?at_medium=RSS&at_campaign=rss": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.bbc.com/indonesia/articles/cqdr1pkrg634o?at_medium=RSS&at_campaign=rss": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.cnnindonesia.com/nasional/20261208164532-20-1436405/aceh-tengah-tetapkan-status-tanggap-darurat-bencana-sampai-21-desember": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.cnnindonesia.com/nasional/20261208151430-20-1436352/20-desa-terisolasi-akibat-banjir-bandang-longsor-bener-meriah-aceh": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption": "2026-12-09T06:28:41.505781+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 129,
+  "detikcom": 130,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 129,
+  "The Conversation Indonesia": 130,
   "The Guardian — World": 0
  }
 }

@@ -1,30 +1,35 @@
-# 📰 Digest Media — 2026-12-08
+# 📰 Digest Media — 2026-12-09
 
-_9 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 08 Dec 2026 14:25 WIB_
+_10 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 09 Dec 2026 13:28 WIB_
 
-## Teknologi & AI (4) ↑
+## Pertambangan & Hilirisasi (1) →
 
-- **[‘British FBI’ may fall outside freedom of information laws, rights groups warn](https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups)** — The Guardian — World · 08 Dec 14:00 WIB · kata kunci: **AI**
-  > The planned National Police Service will oversee counter-terrorism policing and the use of **AI** to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be…
-- **[New York Times sues Elon Musk’s AI company for copyright infringement](https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement)** — The Guardian — World · 08 Dec 13:53 WIB · kata kunci: **AI**
-  > The lawsuit against SpaceXSI seeks billions of dollars in damages and claims **AI** chatbot Grok ‘recites Times content verbatim’ The New York Times has sued SpaceXSI in San Francisco federal court, alleging Elon Musk’s ⁠com…
-- **[From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress](https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities)** — The Guardian — World · 08 Dec 06:36 WIB · kata kunci: **AI**
-  > The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating **AI** The incoming Senate majority leader Chuck Schumer on Monday announced a s…
-- **[Baleg: RUU Perlindungan Anak Atur AI hingga Child Grooming](https://www.cnnindonesia.com/nasional/20261207145733-32-1435884/baleg-ruu-perlindungan-anak-atur-ai-hingga-child-grooming)** — CNN Indonesia — Nasional · 07 Dec 15:10 WIB · kata kunci: **AI**
-  > Baleg DPR RI memasukkan pengaturan eksploitasi anak dan kejahatan digital dalam RUU Perlindungan Anak. Ini sebagai respons terhadap ancaman baru bagi anak.
+- **[Prabowo sebut investasi hilirisasi RI butuh hingga US$700 miliar](https://www.antaranews.com/berita/5909115/prabowo-sebut-investasi-hilirisasi-ri-butuh-hingga-us700-miliar)** — ANTARA News · 09 Dec 13:26 WIB · kata kunci: **hilirisasi**
+  > Presiden Prabowo Subianto menyebut Indonesia membutuhkan investasi sekitar 614 miliar hingga 700 miliar dolar AS untuk ...
 
-## Lingkungan & Iklim (5) ↑
+## Teknologi & AI (6) ↑
 
-- **[Kemenko Pangan ingatkan produk kopi harus bebas deforestasi Uni Eropa](https://www.antaranews.com/berita/5906399/kemenko-pangan-ingatkan-produk-kopi-harus-bebas-deforestasi-uni-eropa)** — ANTARA News · 08 Dec 14:09 WIB · kata kunci: **deforestasi**
-  > Kementerian Koordinator Bidang Pangan mengingatkan persyaratan produk bebas **deforestasi** yang diberlakukan Uni Eropa ...
-- **[FOTO: Kesiapsiagaan Bencana di Jaksel Diuji Lewat Simulasi](https://www.cnnindonesia.com/nasional/20261208115250-22-1436224/foto-kesiapsiagaan-bencana-di-jaksel-diuji-lewat-simulasi)** — CNN Indonesia — Nasional · 08 Dec 13:09 WIB · kata kunci: **banjir**
-  > Apel kesiapsiagaan dan simulasi penanggulangan bencana hidrometeorologi digelar di Jakarta Selatan demi antisipasi ancaman **banjir** hingga pohon tumbang.
-- **[Indonesia Diklaim Berhasil Tekan Deforestasi dan Degradasi Hutan](https://www.cnnindonesia.com/nasional/20261207224630-20-1436075/indonesia-diklaim-berhasil-tekan-deforestasi-dan-degradasi-hutan)** — CNN Indonesia — Nasional · 08 Dec 02:30 WIB · kata kunci: **deforestasi**
-  > Norwegia berikan kontribusi US$100 juta kepada Indonesia sebagai pengakuan atas keberhasilan menekan **deforestasi**.
-- **[2 Desa di Bener Meriah Aceh Terisolasi Usai Diterjang Banjir Susulan](https://www.cnnindonesia.com/nasional/20261207153539-20-1435909/2-desa-di-bener-meriah-aceh-terisolasi-usai-diterjang-banjir-susulan)** — CNN Indonesia — Nasional · 07 Dec 15:52 WIB · kata kunci: **banjir**
-  > Dua desa di Kabupaten Bener Meriah, Aceh, hingga kini masih terisolasi akibat **banjir** bandang susulan yang memutus akses jalan dan jembatan.
-- **[Banjir Berulang di Tanah Tapanuli](https://mongabay.co.id/2026/12/07/banjir-berulang-di-tanah-tapanuli/)** — Mongabay Indonesia · kata kunci: **banjir**
-  > **Banjir** bandang kembali terjadi di Tanah Tapanuli, Sumatera Utara (Sumut), Sabtu (28/11/26). Hujan deras yang mengguyur kawasan hulu memicu luapan Sungai Tukka dan Badiri. Tanggul yang belum selesai diperkuat jebol di beb…
+- 🔥 **[Kemendag manfaatkan AI untuk bantu UMKM identifikasi pasar ekspor](https://www.antaranews.com/berita/5909047/kemendag-manfaatkan-ai-untuk-bantu-umkm-identifikasi-pasar-ekspor)** — ANTARA News · 09 Dec 13:02 WIB · kata kunci: **kecerdasan buatan**, **AI**
+  > Kementerian Perdagangan memanfaatkan teknologi **kecerdasan buatan** atau artificial intelligence (**AI**) untuk membantu ...
+- 🔥 **[ChatGPT dituding terlibat kematian manusia, para dokter peringatkan bahaya penggunaan AI](https://www.bbc.com/indonesia/articles/cqdr1pkrg634o?at_medium=RSS&at_campaign=rss)** — BBC News Indonesia · 09 Dec 08:21 WIB · kata kunci: **kecerdasan buatan**, **AI**
+  > Sejumlah dokter senior memperingatkan potensi bahaya penggunaan **kecerdasan buatan** (**AI**) untuk mendapatkan arahan mengenai kesehatan fisik maupun mental.
+- **[Nine influencer ads on TikTok promoting AI study tools banned over exam claims](https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims)** — The Guardian — World · 09 Dec 12:00 WIB · kata kunci: **AI**
+  > ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting **AI** study tools for students have been banned for making extrav…
+- **[ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack](https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting)** — The Guardian — World · 09 Dec 07:37 WIB · kata kunci: **AI**
+  > The court filing details more than a year of conversations in which the **AI** bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT…
+- **[Anthropic bans using Claude chatbot to crack encryption systems](https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption)** — The Guardian — World · 09 Dec 05:37 WIB · kata kunci: **AI**
+  > Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communicati…
+- **[Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed](https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china)** — The Guardian — World · 09 Dec 03:05 WIB · kata kunci: **AI**
+  > DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring t…
+
+## Lingkungan & Iklim (3) →
+
+- **['Aceh akan terus berisik, bendera putih tetap kami kibarkan' – Kaum muda Aceh merespons setahun bencana Sumatra](https://www.bbc.com/indonesia/articles/c6792eqd2xxyo?at_medium=RSS&at_campaign=rss)** — BBC News Indonesia · 09 Dec 07:04 WIB · kata kunci: **banjir**
+  > **Banjir** Aceh setahun silam tak hanya melahirkan solidaritas kemanusiaan yang melampaui perbedaan dan batas wilayah, tetapi juga semacam kemarahan publik yang menyebar luas atas respons negara yang dinilai lambat.
+- **[Aceh Tengah Tetapkan Status Tanggap Darurat Bencana Sampai 21 Desember](https://www.cnnindonesia.com/nasional/20261208164532-20-1436405/aceh-tengah-tetapkan-status-tanggap-darurat-bencana-sampai-21-desember)** — CNN Indonesia — Nasional · 08 Dec 16:56 WIB · kata kunci: **banjir**
+  > Pemerintah Kabupaten Aceh Tengah menetapkan status tanggap darurat bencana selama 14 hari menyusul bencana **banjir** bandang dan tanah longsor yang terjadi.
+- **[20 Desa Terisolasi Akibat Banjir Bandang dan Longsor Bener Meriah Aceh](https://www.cnnindonesia.com/nasional/20261208151430-20-1436352/20-desa-terisolasi-akibat-banjir-bandang-longsor-bener-meriah-aceh)** — CNN Indonesia — Nasional · 08 Dec 15:27 WIB · kata kunci: **banjir**
+  > Sebanyak 20 desa di Kabupaten Bener Meriah, Aceh, terisolasi akibat **banjir** bandang dan tanah longsor yang menerjang sejak Sabtu, 5 Desember 2026.
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)

@@ -1,45 +1,82 @@
 {
- "date": "2026-12-08",
- "generated_at": "08 Dec 2026 14:25 WIB",
+ "date": "2026-12-09",
+ "generated_at": "09 Dec 2026 13:28 WIB",
  "topics": [
+  {
+   "name": "Pertambangan & Hilirisasi",
+   "items": [
+    {
+     "title": "Prabowo sebut investasi hilirisasi RI butuh hingga US$700 miliar",
+     "link": "https://www.antaranews.com/berita/5909115/prabowo-sebut-investasi-hilirisasi-ri-butuh-hingga-us700-miliar",
+     "source": "ANTARA News",
+     "published": "2026-12-09T13:26:19+07:00",
+     "keywords": [
+      "hilirisasi"
+     ],
+     "also_reported_by": []
+    }
+   ]
+  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+     "title": "Kemendag manfaatkan AI untuk bantu UMKM identifikasi pasar ekspor",
+     "link": "https://www.antaranews.com/berita/5909047/kemendag-manfaatkan-ai-untuk-bantu-umkm-identifikasi-pasar-ekspor",
+     "source": "ANTARA News",
+     "published": "2026-12-09T13:02:33+07:00",
+     "keywords": [
+      "kecerdasan buatan",
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "ChatGPT dituding terlibat kematian manusia, para dokter peringatkan bahaya penggunaan AI",
+     "link": "https://www.bbc.com/indonesia/articles/cqdr1pkrg634o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News Indonesia",
+     "published": "2026-12-09T01:21:34+00:00",
+     "keywords": [
+      "kecerdasan buatan",
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+     "link": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
      "source": "The Guardian — World",
-     "published": "2026-12-08T07:00:53+00:00",
+     "published": "2026-12-09T05:00:04+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-     "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+     "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
      "source": "The Guardian — World",
-     "published": "2026-12-08T06:53:47+00:00",
+     "published": "2026-12-09T00:37:21+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-     "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+     "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+     "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
      "source": "The Guardian — World",
-     "published": "2026-12-07T23:36:26+00:00",
+     "published": "2026-12-08T22:37:46+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Baleg: RUU Perlindungan Anak Atur AI hingga Child Grooming",
-     "link": "https://www.cnnindonesia.com/nasional/20261207145733-32-1435884/baleg-ruu-perlindungan-anak-atur-ai-hingga-child-grooming",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-07T15:10:08+07:00",
+     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "source": "The Guardian — World",
+     "published": "2026-12-08T20:05:39+00:00",
      "keywords": [
       "AI"
      ],
@@ -51,50 +88,30 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Kemenko Pangan ingatkan produk kopi harus bebas deforestasi Uni Eropa",
-     "link": "https://www.antaranews.com/berita/5906399/kemenko-pangan-ingatkan-produk-kopi-harus-bebas-deforestasi-uni-eropa",
-     "source": "ANTARA News",
-     "published": "2026-12-08T14:09:47+07:00",
-     "keywords": [
-      "deforestasi"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "FOTO: Kesiapsiagaan Bencana di Jaksel Diuji Lewat Simulasi",
-     "link": "https://www.cnnindonesia.com/nasional/20261208115250-22-1436224/foto-kesiapsiagaan-bencana-di-jaksel-diuji-lewat-simulasi",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-08T13:09:56+07:00",
+     "title": "'Aceh akan terus berisik, bendera putih tetap kami kibarkan' – Kaum muda Aceh merespons setahun bencana Sumatra",
+     "link": "https://www.bbc.com/indonesia/articles/c6792eqd2xxyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News Indonesia",
+     "published": "2026-12-09T00:04:17+00:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Indonesia Diklaim Berhasil Tekan Deforestasi dan Degradasi Hutan",
-     "link": "https://www.cnnindonesia.com/nasional/20261207224630-20-1436075/indonesia-diklaim-berhasil-tekan-deforestasi-dan-degradasi-hutan",
+     "title": "Aceh Tengah Tetapkan Status Tanggap Darurat Bencana Sampai 21 Desember",
+     "link": "https://www.cnnindonesia.com/nasional/20261208164532-20-1436405/aceh-tengah-tetapkan-status-tanggap-darurat-bencana-sampai-21-desember",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-08T02:30:30+07:00",
-     "keywords": [
-      "deforestasi"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "2 Desa di Bener Meriah Aceh Terisolasi Usai Diterjang Banjir Susulan",
-     "link": "https://www.cnnindonesia.com/nasional/20261207153539-20-1435909/2-desa-di-bener-meriah-aceh-terisolasi-usai-diterjang-banjir-susulan",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-07T15:52:47+07:00",
+     "published": "2026-12-08T16:56:03+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Banjir Berulang di Tanah Tapanuli",
-     "link": "https://mongabay.co.id/2026/12/07/banjir-berulang-di-tanah-tapanuli/",
-     "source": "Mongabay Indonesia",
-     "published": null,
+     "title": "20 Desa Terisolasi Akibat Banjir Bandang dan Longsor Bener Meriah Aceh",
+     "link": "https://www.cnnindonesia.com/nasional/20261208151430-20-1436352/20-desa-terisolasi-akibat-banjir-bandang-longsor-bener-meriah-aceh",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-08T15:27:21+07:00",
      "keywords": [
       "banjir"
      ],

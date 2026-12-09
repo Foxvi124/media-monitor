@@ -1715,6 +1715,20 @@
     "deforestasi": 2,
     "banjir": 3
    }
+  },
+  {
+   "date": "2026-12-09",
+   "topics": {
+    "Pertambangan & Hilirisasi": 1,
+    "Teknologi & AI": 6,
+    "Lingkungan & Iklim": 3
+   },
+   "keywords": {
+    "hilirisasi": 1,
+    "kecerdasan buatan": 2,
+    "AI": 6,
+    "banjir": 3
+   }
   }
  ]
 }
