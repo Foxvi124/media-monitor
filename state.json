@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5864055/opc-indonesia-jembatani-ekosistem-bisnis-ai-china-dan-indonesia": "2026-11-19T02:56:37.139405+00:00",
-  "https://www.antaranews.com/berita/5864043/air-tak-mengenal-batas-kota": "2026-11-19T02:56:37.139405+00:00",
-  "https://www.cnnindonesia.com/nasional/20261118195356-20-1428715/pemprov-jatim-nonaktifkan-kepala-dlh-tersangka-pungli-tambang-rp123-m": "2026-11-19T02:56:37.139405+00:00",
-  "https://www.cnnindonesia.com/nasional/20261118135600-12-1428546/74-tambang-emas-ilegal-dan-kolam-sianida-ditemukan-di-gunung-salak": "2026-11-19T02:56:37.139405+00:00",
-  "https://www.cnnindonesia.com/nasional/20261118104627-633-1428432/sugiono-tekankan-mitigasi-jangka-panjang-cegah-banjir-di-subulussalam": "2026-11-19T02:56:37.139405+00:00",
   "https://www.antaranews.com/berita/5866627/presiden-prabowo-tekankan-penguasaan-ai-di-apec-bahlil-dorong-energi-andal-dan-bersih": "2026-11-20T02:51:51.258415+00:00",
   "https://www.antaranews.com/berita/5866599/dari-pesisir-ke-panggung-iklim-diplomasi-karbon-biru-indonesia": "2026-11-20T02:51:51.258415+00:00",
   "https://www.antaranews.com/berita/5866595/menhut-tegaskan-tak-akan-terbitkan-ppkh-tambang-di-tn-ujung-kulon": "2026-11-20T02:51:51.258415+00:00",
@@ -190,16 +185,29 @@
   "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting": "2026-12-09T06:28:41.505781+00:00",
   "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china": "2026-12-09T06:28:41.505781+00:00",
   "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims": "2026-12-09T06:28:41.505781+00:00",
-  "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption": "2026-12-09T06:28:41.505781+00:00"
+  "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption": "2026-12-09T06:28:41.505781+00:00",
+  "https://www.antaranews.com/berita/5912519/tmii-dorong-kreativitas-anak-muda-lewat-fesyen-daur-ulang": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.antaranews.com/berita/5912511/menhut-penguatan-das-penting-untuk-cegah-bencana-banjir-dari-hulu": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.antaranews.com/berita/5912495/google-sebut-ai-mode-ubah-cara-masyarakat-indonesia-cari-informasi": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.antaranews.com/berita/5912379/esdm-sebut-plts-100-gwp-bisa-kurangi-emisi-140-juta-ton-co2": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.cnnindonesia.com/nasional/20261210155033-12-1437266/syahganda-singgung-makar-dan-kedekatan-listyo-sigit-dengan-bos-tambang": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.cnnindonesia.com/nasional/20261210141444-12-1437222/kombes-fahrurozi-jalani-sidang-etik-kasus-penipuan-wn-malaysia": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.cnnindonesia.com/nasional/20261210072741-12-1437024/listyo-ngaku-tak-terkait-arif-kurniawan-iman-bantah-terlibat-makar": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.cnnindonesia.com/nasional/20261209125020-20-1436708/banjir-dan-longsor-terjang-aceh-tengah-12-desa-terisolir": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.cnnindonesia.com/nasional/20261209105515-24-1436646/banjir-rendam-empat-kecamatan-di-palangka-raya": "2026-12-10T10:10:53.470295+00:00",
+  "https://nasional.tempo.co/read/2125343/bupati-satria-instruksikan-normalisasi-drainase-manual-untuk-antisipasi-banjir-semarapura": "2026-12-10T10:10:53.470295+00:00",
+  "https://mongabay.co.id/podcast/2026/12/bertahan-di-tengah-banjir-rob-bagaimana-masa-depan-pekalongan/": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next": "2026-12-10T10:10:53.470295+00:00",
+  "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems": "2026-12-10T10:10:53.470295+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 130,
+  "detikcom": 131,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 130,
+  "The Conversation Indonesia": 131,
   "The Guardian — World": 0
  }
 }

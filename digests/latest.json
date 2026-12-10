@@ -1,17 +1,37 @@
 {
- "date": "2026-12-09",
- "generated_at": "09 Dec 2026 13:28 WIB",
+ "date": "2026-12-10",
+ "generated_at": "10 Dec 2026 17:10 WIB",
  "topics": [
   {
    "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "Prabowo sebut investasi hilirisasi RI butuh hingga US$700 miliar",
-     "link": "https://www.antaranews.com/berita/5909115/prabowo-sebut-investasi-hilirisasi-ri-butuh-hingga-us700-miliar",
-     "source": "ANTARA News",
-     "published": "2026-12-09T13:26:19+07:00",
+     "title": "Syahganda Singgung Makar dan Kedekatan Listyo Sigit dengan Bos Tambang",
+     "link": "https://www.cnnindonesia.com/nasional/20261210155033-12-1437266/syahganda-singgung-makar-dan-kedekatan-listyo-sigit-dengan-bos-tambang",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-10T16:00:39+07:00",
      "keywords": [
-      "hilirisasi"
+      "tambang"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Kombes Fahrurozi Jalani Sidang Etik Kasus Penipuan WN Malaysia",
+     "link": "https://www.cnnindonesia.com/nasional/20261210141444-12-1437222/kombes-fahrurozi-jalani-sidang-etik-kasus-penipuan-wn-malaysia",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-10T14:22:16+07:00",
+     "keywords": [
+      "tambang"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Listyo Ngaku Tak Terkait Arif Kurniawan, Iman Bantah Terlibat Makar",
+     "link": "https://www.cnnindonesia.com/nasional/20261210072741-12-1437024/listyo-ngaku-tak-terkait-arif-kurniawan-iman-bantah-terlibat-makar",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-10T07:39:38+07:00",
+     "keywords": [
+      "nikel"
      ],
      "also_reported_by": []
     }
@@ -21,62 +41,30 @@
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Kemendag manfaatkan AI untuk bantu UMKM identifikasi pasar ekspor",
-     "link": "https://www.antaranews.com/berita/5909047/kemendag-manfaatkan-ai-untuk-bantu-umkm-identifikasi-pasar-ekspor",
+     "title": "Google sebut AI Mode ubah cara masyarakat Indonesia cari informasi",
+     "link": "https://www.antaranews.com/berita/5912495/google-sebut-ai-mode-ubah-cara-masyarakat-indonesia-cari-informasi",
      "source": "ANTARA News",
-     "published": "2026-12-09T13:02:33+07:00",
+     "published": "2026-12-10T16:56:00+07:00",
      "keywords": [
-      "kecerdasan buatan",
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "ChatGPT dituding terlibat kematian manusia, para dokter peringatkan bahaya penggunaan AI",
-     "link": "https://www.bbc.com/indonesia/articles/cqdr1pkrg634o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News Indonesia",
-     "published": "2026-12-09T01:21:34+00:00",
-     "keywords": [
-      "kecerdasan buatan",
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-     "link": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+     "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
+     "link": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
      "source": "The Guardian — World",
-     "published": "2026-12-09T05:00:04+00:00",
+     "published": "2026-12-10T06:43:48+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-     "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+     "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
      "source": "The Guardian — World",
-     "published": "2026-12-09T00:37:21+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-     "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-     "source": "The Guardian — World",
-     "published": "2026-12-08T22:37:46+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-     "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-     "source": "The Guardian — World",
-     "published": "2026-12-08T20:05:39+00:00",
+     "published": "2026-12-10T02:11:31+00:00",
      "keywords": [
       "AI"
      ],
@@ -88,30 +76,70 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "'Aceh akan terus berisik, bendera putih tetap kami kibarkan' – Kaum muda Aceh merespons setahun bencana Sumatra",
-     "link": "https://www.bbc.com/indonesia/articles/c6792eqd2xxyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News Indonesia",
-     "published": "2026-12-09T00:04:17+00:00",
+     "title": "TMII dorong kreativitas anak muda lewat fesyen daur ulang",
+     "link": "https://www.antaranews.com/berita/5912519/tmii-dorong-kreativitas-anak-muda-lewat-fesyen-daur-ulang",
+     "source": "ANTARA News",
+     "published": "2026-12-10T17:00:08+07:00",
+     "keywords": [
+      "sampah plastik"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Menhut: Penguatan DAS penting untuk cegah bencana banjir dari hulu",
+     "link": "https://www.antaranews.com/berita/5912511/menhut-penguatan-das-penting-untuk-cegah-bencana-banjir-dari-hulu",
+     "source": "ANTARA News",
+     "published": "2026-12-10T16:59:24+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Aceh Tengah Tetapkan Status Tanggap Darurat Bencana Sampai 21 Desember",
-     "link": "https://www.cnnindonesia.com/nasional/20261208164532-20-1436405/aceh-tengah-tetapkan-status-tanggap-darurat-bencana-sampai-21-desember",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-08T16:56:03+07:00",
+     "title": "ESDM sebut PLTS 100 GWp bisa kurangi emisi 140 juta ton CO2",
+     "link": "https://www.antaranews.com/berita/5912379/esdm-sebut-plts-100-gwp-bisa-kurangi-emisi-140-juta-ton-co2",
+     "source": "ANTARA News",
+     "published": "2026-12-10T16:18:07+07:00",
+     "keywords": [
+      "emisi"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Bupati Satria Instruksikan Normalisasi Drainase Manual untuk Antisipasi Banjir Semarapura",
+     "link": "https://nasional.tempo.co/read/2125343/bupati-satria-instruksikan-normalisasi-drainase-manual-untuk-antisipasi-banjir-semarapura",
+     "source": "Tempo — Nasional",
+     "published": "2026-12-10T10:38:28+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "20 Desa Terisolasi Akibat Banjir Bandang dan Longsor Bener Meriah Aceh",
-     "link": "https://www.cnnindonesia.com/nasional/20261208151430-20-1436352/20-desa-terisolasi-akibat-banjir-bandang-longsor-bener-meriah-aceh",
+     "title": "Banjir dan Longsor Terjang Aceh Tengah, 12 Desa Terisolir",
+     "link": "https://www.cnnindonesia.com/nasional/20261209125020-20-1436708/banjir-dan-longsor-terjang-aceh-tengah-12-desa-terisolir",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-08T15:27:21+07:00",
+     "published": "2026-12-09T18:38:10+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Banjir Rendam Empat Kecamatan di Palangka Raya",
+     "link": "https://www.cnnindonesia.com/nasional/20261209105515-24-1436646/banjir-rendam-empat-kecamatan-di-palangka-raya",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-09T13:55:25+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Bertahan di Tengah Banjir Rob, Bagaimana Masa Depan Pekalongan?",
+     "link": "https://mongabay.co.id/podcast/2026/12/bertahan-di-tengah-banjir-rob-bagaimana-masa-depan-pekalongan/",
+     "source": "Mongabay Indonesia",
+     "published": null,
      "keywords": [
       "banjir"
      ],
