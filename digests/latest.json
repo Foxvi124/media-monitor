@@ -1,37 +1,17 @@
 {
- "date": "2026-12-10",
- "generated_at": "10 Dec 2026 17:10 WIB",
+ "date": "2026-12-11",
+ "generated_at": "11 Dec 2026 18:24 WIB",
  "topics": [
   {
    "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "Syahganda Singgung Makar dan Kedekatan Listyo Sigit dengan Bos Tambang",
-     "link": "https://www.cnnindonesia.com/nasional/20261210155033-12-1437266/syahganda-singgung-makar-dan-kedekatan-listyo-sigit-dengan-bos-tambang",
+     "title": "Kombes Fahrurozi Dipecat Buntut Kasus Penipuan Investasi Emas",
+     "link": "https://www.cnnindonesia.com/nasional/20261211142016-12-1437699/kombes-fahrurozi-dipecat-buntut-kasus-penipuan-investasi-emas",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-10T16:00:39+07:00",
+     "published": "2026-12-11T14:33:34+07:00",
      "keywords": [
       "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Kombes Fahrurozi Jalani Sidang Etik Kasus Penipuan WN Malaysia",
-     "link": "https://www.cnnindonesia.com/nasional/20261210141444-12-1437222/kombes-fahrurozi-jalani-sidang-etik-kasus-penipuan-wn-malaysia",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-10T14:22:16+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Listyo Ngaku Tak Terkait Arif Kurniawan, Iman Bantah Terlibat Makar",
-     "link": "https://www.cnnindonesia.com/nasional/20261210072741-12-1437024/listyo-ngaku-tak-terkait-arif-kurniawan-iman-bantah-terlibat-makar",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-10T07:39:38+07:00",
-     "keywords": [
-      "nikel"
      ],
      "also_reported_by": []
     }
@@ -41,32 +21,52 @@
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Google sebut AI Mode ubah cara masyarakat Indonesia cari informasi",
-     "link": "https://www.antaranews.com/berita/5912495/google-sebut-ai-mode-ubah-cara-masyarakat-indonesia-cari-informasi",
-     "source": "ANTARA News",
-     "published": "2026-12-10T16:56:00+07:00",
+     "title": "AI is about to bestow income inequality we’ve never seen before",
+     "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+     "source": "The Guardian — World",
+     "published": "2026-12-11T11:00:04+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
-     "link": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+     "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
+     "link": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
      "source": "The Guardian — World",
-     "published": "2026-12-10T06:43:48+00:00",
+     "published": "2026-12-11T10:49:59+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-     "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+     "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+     "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
      "source": "The Guardian — World",
-     "published": "2026-12-10T02:11:31+00:00",
+     "published": "2026-12-11T10:47:02+00:00",
      "keywords": [
       "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+     "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+     "source": "The Guardian — World",
+     "published": "2026-12-11T06:16:00+00:00",
+     "keywords": [
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Masuk Daftar Teratas di Pencarian Google 2026: Benarkah Kucing Oren Nakal?",
+     "link": "https://mongabay.co.id/2026/12/11/masuk-daftar-teratas-di-pencarian-google-2026-benarkah-kucing-oren-nakal/",
+     "source": "Mongabay Indonesia",
+     "published": null,
+     "keywords": [
+      "kecerdasan buatan"
      ],
      "also_reported_by": []
     }
@@ -76,72 +76,42 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "TMII dorong kreativitas anak muda lewat fesyen daur ulang",
-     "link": "https://www.antaranews.com/berita/5912519/tmii-dorong-kreativitas-anak-muda-lewat-fesyen-daur-ulang",
+     "title": "Nindya Karya-Kementerian PU percepat penanganan banjir di Bener Meriah",
+     "link": "https://www.antaranews.com/berita/5915415/nindya-karya-kementerian-pu-percepat-penanganan-banjir-di-bener-meriah",
      "source": "ANTARA News",
-     "published": "2026-12-10T17:00:08+07:00",
-     "keywords": [
-      "sampah plastik"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Menhut: Penguatan DAS penting untuk cegah bencana banjir dari hulu",
-     "link": "https://www.antaranews.com/berita/5912511/menhut-penguatan-das-penting-untuk-cegah-bencana-banjir-dari-hulu",
-     "source": "ANTARA News",
-     "published": "2026-12-10T16:59:24+07:00",
+     "published": "2026-12-11T17:52:20+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "ESDM sebut PLTS 100 GWp bisa kurangi emisi 140 juta ton CO2",
-     "link": "https://www.antaranews.com/berita/5912379/esdm-sebut-plts-100-gwp-bisa-kurangi-emisi-140-juta-ton-co2",
-     "source": "ANTARA News",
-     "published": "2026-12-10T16:18:07+07:00",
-     "keywords": [
-      "emisi"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Bupati Satria Instruksikan Normalisasi Drainase Manual untuk Antisipasi Banjir Semarapura",
-     "link": "https://nasional.tempo.co/read/2125343/bupati-satria-instruksikan-normalisasi-drainase-manual-untuk-antisipasi-banjir-semarapura",
-     "source": "Tempo — Nasional",
-     "published": "2026-12-10T10:38:28+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Banjir dan Longsor Terjang Aceh Tengah, 12 Desa Terisolir",
-     "link": "https://www.cnnindonesia.com/nasional/20261209125020-20-1436708/banjir-dan-longsor-terjang-aceh-tengah-12-desa-terisolir",
+     "title": "450 Rumah di Pagedangan Tangerang Terendam Banjir, Warga Mengungsi",
+     "link": "https://www.cnnindonesia.com/nasional/20261211141437-20-1437696/450-rumah-di-pagedangan-tangerang-terendam-banjir-warga-mengungsi",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-09T18:38:10+07:00",
+     "published": "2026-12-11T14:28:55+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Banjir Rendam Empat Kecamatan di Palangka Raya",
-     "link": "https://www.cnnindonesia.com/nasional/20261209105515-24-1436646/banjir-rendam-empat-kecamatan-di-palangka-raya",
+     "title": "Gubernur DKI Siapkan Pelebaran Jalan dan Normalisasi Kali pada 2027",
+     "link": "https://www.cnnindonesia.com/nasional/20261211103047-25-1437558/gubernur-dki-siapkan-pelebaran-jalan-dan-normalisasi-kali-pada-2027",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-09T13:55:25+07:00",
+     "published": "2026-12-11T10:46:48+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Bertahan di Tengah Banjir Rob, Bagaimana Masa Depan Pekalongan?",
-     "link": "https://mongabay.co.id/podcast/2026/12/bertahan-di-tengah-banjir-rob-bagaimana-masa-depan-pekalongan/",
+     "title": "Cerita Warga Pesisir Pekalongan Beradaptasi dengan Krisis Iklim",
+     "link": "https://mongabay.co.id/2026/12/11/cerita-warga-pesisir-pekalongan-beradaptasi-dengan-krisis-iklim/",
      "source": "Mongabay Indonesia",
      "published": null,
      "keywords": [
-      "banjir"
+      "iklim"
      ],
      "also_reported_by": []
     }

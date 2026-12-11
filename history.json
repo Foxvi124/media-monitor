@@ -1745,6 +1745,21 @@
     "banjir": 5,
     "emisi": 1
    }
+  },
+  {
+   "date": "2026-12-11",
+   "topics": {
+    "Pertambangan & Hilirisasi": 1,
+    "Teknologi & AI": 5,
+    "Lingkungan & Iklim": 4
+   },
+   "keywords": {
+    "tambang": 1,
+    "AI": 4,
+    "kecerdasan buatan": 1,
+    "banjir": 3,
+    "iklim": 1
+   }
   }
  ]
 }

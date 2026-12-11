@@ -1,41 +1,35 @@
-# 📰 Digest Media — 2026-12-10
+# 📰 Digest Media — 2026-12-11
 
-_13 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 10 Dec 2026 17:10 WIB_
+_10 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 11 Dec 2026 18:24 WIB_
 
-## Pertambangan & Hilirisasi (3) ↑
+## Pertambangan & Hilirisasi (1) →
 
-- **[Syahganda Singgung Makar dan Kedekatan Listyo Sigit dengan Bos Tambang](https://www.cnnindonesia.com/nasional/20261210155033-12-1437266/syahganda-singgung-makar-dan-kedekatan-listyo-sigit-dengan-bos-tambang)** — CNN Indonesia — Nasional · 10 Dec 16:00 WIB · kata kunci: **tambang**
-  > Kepala Bakom RI Syahganda Nainggolan menyatakan dugaan makar Listyo Sigit Prabowo Cs akan diusut, melibatkan aliran dana dan kelompok besar.
-- **[Kombes Fahrurozi Jalani Sidang Etik Kasus Penipuan WN Malaysia](https://www.cnnindonesia.com/nasional/20261210141444-12-1437222/kombes-fahrurozi-jalani-sidang-etik-kasus-penipuan-wn-malaysia)** — CNN Indonesia — Nasional · 10 Dec 14:22 WIB · kata kunci: **tambang**
-  > Mantan Kombes Polri Fahrurozi disidang etik terkait penipuan investasi **tambang** emas senilai Rp58,5 miliar. Kuasa hukum berharap sanksi PTDH dijatuhkan.
-- **[Listyo Ngaku Tak Terkait Arif Kurniawan, Iman Bantah Terlibat Makar](https://www.cnnindonesia.com/nasional/20261210072741-12-1437024/listyo-ngaku-tak-terkait-arif-kurniawan-iman-bantah-terlibat-makar)** — CNN Indonesia — Nasional · 10 Dec 07:39 WIB · kata kunci: **nikel**
-  > Bekas Kapolri Listyo Sigit Prabowo membantah terlibat dalam dugaan makar terhadap Presiden Prabowo Subianto, menegaskan tidak ada aliran dana dari bos **nikel**.
+- **[Kombes Fahrurozi Dipecat Buntut Kasus Penipuan Investasi Emas](https://www.cnnindonesia.com/nasional/20261211142016-12-1437699/kombes-fahrurozi-dipecat-buntut-kasus-penipuan-investasi-emas)** — CNN Indonesia — Nasional · 11 Dec 14:33 WIB · kata kunci: **tambang**
+  > Divisi Propam Polri memecat Kombes Fahrurozi karena dugaan penipuan investasi **tambang** emas Rp59,5 miliar. Kuasa hukum korban sambut baik keputusan ini.
 
-## Teknologi & AI (3) →
+## Teknologi & AI (5) ↑
 
-- **[Google sebut AI Mode ubah cara masyarakat Indonesia cari informasi](https://www.antaranews.com/berita/5912495/google-sebut-ai-mode-ubah-cara-masyarakat-indonesia-cari-informasi)** — ANTARA News · 10 Dec 16:56 WIB · kata kunci: **AI**
-  > Google menyampaikan adanya perubahan perilaku masyarakat Indonesia dalam mencari informasi lewat mesin pencari setelah ...
-- **[Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?](https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next)** — The Guardian — World · 10 Dec 13:43 WIB · kata kunci: **AI**
-  > In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe Good morning. Ulrich Siegmund, Germany’s first far-ri…
-- **[AI attacks targeted at least 17 US states’ unemployment systems](https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems)** — The Guardian — World · 10 Dec 09:11 WIB · kata kunci: **AI**
-  > At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days,…
+- **[AI is about to bestow income inequality we’ve never seen before](https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy)** — The Guardian — World · 11 Dec 18:00 WIB · kata kunci: **AI**
+  > It’s becoming apparent that the distribution of income in the **AI** era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income ine…
+- **[Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live](https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates)** — The Guardian — World · 11 Dec 17:49 WIB · kata kunci: **AI**
+  > A security researcher claims he discovered security flaws in immigration systems of six nations Andy Burhham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort…
+- **[David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’](https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline)** — The Guardian — World · 11 Dec 17:47 WIB · kata kunci: **AI**
+  > Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , fre…
+- **[Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news](https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates)** — The Guardian — World · 11 Dec 13:16 WIB · kata kunci: **AI**
+  > This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conf…
+- **[Masuk Daftar Teratas di Pencarian Google 2026: Benarkah Kucing Oren Nakal?](https://mongabay.co.id/2026/12/11/masuk-daftar-teratas-di-pencarian-google-2026-benarkah-kucing-oren-nakal/)** — Mongabay Indonesia · kata kunci: **kecerdasan buatan**
+  > Setiap akhir tahun, Google merilis Year in Search, daftar kata kunci yang pencariannya paling melonjak sepanjang tahun. Di Indonesia, daftar 2026 dipuncaki Piala Dunia, disusul kurs dolar terhadap rupiah dan kecerdasan b…
 
-## Lingkungan & Iklim (7) ↑
+## Lingkungan & Iklim (4) →
 
-- **[TMII dorong kreativitas anak muda lewat fesyen daur ulang](https://www.antaranews.com/berita/5912519/tmii-dorong-kreativitas-anak-muda-lewat-fesyen-daur-ulang)** — ANTARA News · 10 Dec 17:00 WIB · kata kunci: **sampah plastik**
-  > Taman Mini Indonesia Indah (TMII) mendorong generasi muda mengembangkan kreativitas melalui pemanfaatan **sampah plastik** ...
-- **[Menhut: Penguatan DAS penting untuk cegah bencana banjir dari hulu](https://www.antaranews.com/berita/5912511/menhut-penguatan-das-penting-untuk-cegah-bencana-banjir-dari-hulu)** — ANTARA News · 10 Dec 16:59 WIB · kata kunci: **banjir**
-  > Menteri Kehutanan (Menhut) Raja Juli Antoni mengatakan pengelolaan kawasan daerah aliran sungai (DAS) perlu diperkuat ...
-- **[ESDM sebut PLTS 100 GWp bisa kurangi emisi 140 juta ton CO2](https://www.antaranews.com/berita/5912379/esdm-sebut-plts-100-gwp-bisa-kurangi-emisi-140-juta-ton-co2)** — ANTARA News · 10 Dec 16:18 WIB · kata kunci: **emisi**
-  > Kementerian Energi dan Sumber Daya Mineral (ESDM) mengatakan program pembangkit listrik tenaga surya (PLTS) ...
-- **[Bupati Satria Instruksikan Normalisasi Drainase Manual untuk Antisipasi Banjir Semarapura](https://nasional.tempo.co/read/2125343/bupati-satria-instruksikan-normalisasi-drainase-manual-untuk-antisipasi-banjir-semarapura)** — Tempo — Nasional · 10 Dec 10:38 WIB · kata kunci: **banjir**
-  > Bupati Klungkung I Made Satria menginstruksikan normalisasi drainase secara manual untuk mencegah **banjir** susulan di Kota Semarapura.
-- **[Banjir dan Longsor Terjang Aceh Tengah, 12 Desa Terisolir](https://www.cnnindonesia.com/nasional/20261209125020-20-1436708/banjir-dan-longsor-terjang-aceh-tengah-12-desa-terisolir)** — CNN Indonesia — Nasional · 09 Dec 18:38 WIB · kata kunci: **banjir**
-  > Sebanyak 12 desa di Aceh Tengah terisolir akibat **banjir** dan longsor. Status tanggap darurat ditetapkan hingga 21 Desember untuk penanganan bencana.
-- **[Banjir Rendam Empat Kecamatan di Palangka Raya](https://www.cnnindonesia.com/nasional/20261209105515-24-1436646/banjir-rendam-empat-kecamatan-di-palangka-raya)** — CNN Indonesia — Nasional · 09 Dec 13:55 WIB · kata kunci: **banjir**
-  > **Banjir** berkepanjangan merendam empat kecamatan di Palangka Raya, Kalimantan Tengah pada Selasa (8/12).
-- **[Bertahan di Tengah Banjir Rob, Bagaimana Masa Depan Pekalongan?](https://mongabay.co.id/podcast/2026/12/bertahan-di-tengah-banjir-rob-bagaimana-masa-depan-pekalongan/)** — Mongabay Indonesia · kata kunci: **banjir**
-  > Sejak kecil, Keysha sudah akrab dengan **banjir** rob. Perempuan asal Kota Pekalongan, Jawa Tengah, ini menyaksikan bagaimana lingkungan tempat tinggalnya perlahan berubah. Rumah-rumah terendam, akses jalan terganggu, dan se…
+- **[Nindya Karya-Kementerian PU percepat penanganan banjir di Bener Meriah](https://www.antaranews.com/berita/5915415/nindya-karya-kementerian-pu-percepat-penanganan-banjir-di-bener-meriah)** — ANTARA News · 11 Dec 17:52 WIB · kata kunci: **banjir**
+  > PT Nindya Karya (Persero) bersinergi dengan Kementerian Pekerjaan Umum guna mempercepat penanganan darurat dampak ...
+- **[450 Rumah di Pagedangan Tangerang Terendam Banjir, Warga Mengungsi](https://www.cnnindonesia.com/nasional/20261211141437-20-1437696/450-rumah-di-pagedangan-tangerang-terendam-banjir-warga-mengungsi)** — CNN Indonesia — Nasional · 11 Dec 14:28 WIB · kata kunci: **banjir**
+  > **Banjir** merendam 450 rumah di Desa Karang Tengah, Tangerang, akibat luapan Kali Cimanceri. Warga butuh bantuan makanan dan obat-obatan.
+- **[Gubernur DKI Siapkan Pelebaran Jalan dan Normalisasi Kali pada 2027](https://www.cnnindonesia.com/nasional/20261211103047-25-1437558/gubernur-dki-siapkan-pelebaran-jalan-dan-normalisasi-kali-pada-2027)** — CNN Indonesia — Nasional · 11 Dec 10:46 WIB · kata kunci: **banjir**
+  > Gubernur DKI Jakarta, Pramono Anung, prioritaskan pelebaran Jalan Cakung-Cilincing dan normalisasi Kali Buaran untuk atasi kemacetan dan **banjir**.
+- **[Cerita Warga Pesisir Pekalongan Beradaptasi dengan Krisis Iklim](https://mongabay.co.id/2026/12/11/cerita-warga-pesisir-pekalongan-beradaptasi-dengan-krisis-iklim/)** — Mongabay Indonesia · kata kunci: **iklim**
+  > Mohamad Najwan Prayogo, mengamati hamparan bibit mangrove di kebun bibit Kelompok Tani Hutan (KTH) Rimba, Degayu, Kecamatan Pekalongan Utara, Pekalongan, Jawa Tengah (Jateng). Bibit-bibit itu memang dia siapkan untuk men…
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)
