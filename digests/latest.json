@@ -1,72 +1,27 @@
 {
- "date": "2026-12-11",
- "generated_at": "11 Dec 2026 18:24 WIB",
+ "date": "2026-12-12",
+ "generated_at": "12 Dec 2026 18:43 WIB",
  "topics": [
-  {
-   "name": "Pertambangan & Hilirisasi",
-   "items": [
-    {
-     "title": "Kombes Fahrurozi Dipecat Buntut Kasus Penipuan Investasi Emas",
-     "link": "https://www.cnnindonesia.com/nasional/20261211142016-12-1437699/kombes-fahrurozi-dipecat-buntut-kasus-penipuan-investasi-emas",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-11T14:33:34+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    }
-   ]
-  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "AI is about to bestow income inequality we’ve never seen before",
-     "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+     "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+     "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
      "source": "The Guardian — World",
-     "published": "2026-12-11T11:00:04+00:00",
+     "published": "2026-12-12T11:22:22+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
-     "link": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
-     "source": "The Guardian — World",
-     "published": "2026-12-11T10:49:59+00:00",
+     "title": "Indonesia tawarkan investasi energi, baterai ke Uni Emirat Arab",
+     "link": "https://www.antaranews.com/berita/5917351/indonesia-tawarkan-investasi-energi-baterai-ke-uni-emirat-arab",
+     "source": "ANTARA News",
+     "published": "2026-12-12T18:01:04+07:00",
      "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-     "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-     "source": "The Guardian — World",
-     "published": "2026-12-11T10:47:02+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-     "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-     "source": "The Guardian — World",
-     "published": "2026-12-11T06:16:00+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Masuk Daftar Teratas di Pencarian Google 2026: Benarkah Kucing Oren Nakal?",
-     "link": "https://mongabay.co.id/2026/12/11/masuk-daftar-teratas-di-pencarian-google-2026-benarkah-kucing-oren-nakal/",
-     "source": "Mongabay Indonesia",
-     "published": null,
-     "keywords": [
-      "kecerdasan buatan"
+      "pusat data"
      ],
      "also_reported_by": []
     }
@@ -76,42 +31,62 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Nindya Karya-Kementerian PU percepat penanganan banjir di Bener Meriah",
-     "link": "https://www.antaranews.com/berita/5915415/nindya-karya-kementerian-pu-percepat-penanganan-banjir-di-bener-meriah",
-     "source": "ANTARA News",
-     "published": "2026-12-11T17:52:20+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "450 Rumah di Pagedangan Tangerang Terendam Banjir, Warga Mengungsi",
-     "link": "https://www.cnnindonesia.com/nasional/20261211141437-20-1437696/450-rumah-di-pagedangan-tangerang-terendam-banjir-warga-mengungsi",
+     "title": "PT TPL Dihukum Bayar Rp3,89 Triliun Lebih atas Bencana Sumatra",
+     "link": "https://www.cnnindonesia.com/nasional/20261212121813-12-1438024/pt-tpl-dihukum-bayar-rp389-triliun-lebih-atas-bencana-sumatra",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-11T14:28:55+07:00",
+     "published": "2026-12-12T13:31:49+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Gubernur DKI Siapkan Pelebaran Jalan dan Normalisasi Kali pada 2027",
-     "link": "https://www.cnnindonesia.com/nasional/20261211103047-25-1437558/gubernur-dki-siapkan-pelebaran-jalan-dan-normalisasi-kali-pada-2027",
+     "title": "Pemerintah Pastikan Kebutuhan Warga Terdampak Banjir Aceh Terpenuhi",
+     "link": "https://www.cnnindonesia.com/nasional/20261211210015-20-1437936/pemerintah-pastikan-kebutuhan-warga-terdampak-banjir-aceh-terpenuhi",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-11T10:46:48+07:00",
+     "published": "2026-12-12T03:00:44+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Cerita Warga Pesisir Pekalongan Beradaptasi dengan Krisis Iklim",
-     "link": "https://mongabay.co.id/2026/12/11/cerita-warga-pesisir-pekalongan-beradaptasi-dengan-krisis-iklim/",
-     "source": "Mongabay Indonesia",
-     "published": null,
+     "title": "Banjir Aceh Berulang, Pemerintah Cari Solusi Permanen dari Hulu",
+     "link": "https://www.cnnindonesia.com/nasional/20261211202326-20-1437900/banjir-aceh-berulang-pemerintah-cari-solusi-permanen-dari-hulu",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-12T01:30:21+07:00",
      "keywords": [
-      "iklim"
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "1.178 Warga Parung Panjang Bogor Terdampak Banjir",
+     "link": "https://www.cnnindonesia.com/nasional/20261211220202-20-1437948/1178-warga-parung-panjang-bogor-terdampak-banjir",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-11T22:16:06+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Banjir Rendam Puluhan Rumah di Tigaraksa Tangerang Capai 2 Meter",
+     "link": "https://www.cnnindonesia.com/nasional/20261211215021-20-1437946/banjir-rendam-puluhan-rumah-di-tigaraksa-tangerang-capai-2-meter",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-11T22:07:08+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Curah Hujan Tinggi di Hulu, Pramono Modifikasi Cuaca Jakarta",
+     "link": "https://www.cnnindonesia.com/nasional/20261211183349-20-1437848/curah-hujan-tinggi-di-hulu-pramono-modifikasi-cuaca-jakarta",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-11T18:51:28+07:00",
+     "keywords": [
+      "banjir"
      ],
      "also_reported_by": []
     }
