@@ -1,27 +1,52 @@
 {
- "date": "2026-12-12",
- "generated_at": "12 Dec 2026 18:43 WIB",
+ "date": "2026-12-13",
+ "generated_at": "13 Dec 2026 16:27 WIB",
  "topics": [
+  {
+   "name": "Pertambangan & Hilirisasi",
+   "items": [
+    {
+     "title": "Antam kembangkan desa ikan hias berorientasi ekspor di Bogor",
+     "link": "https://www.antaranews.com/berita/5918259/antam-kembangkan-desa-ikan-hias-berorientasi-ekspor-di-bogor",
+     "source": "ANTARA News",
+     "published": "2026-12-13T15:49:03+07:00",
+     "keywords": [
+      "tambang"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "GP Ansor Dorong Pemberantasan Tambang dan Sawit Ilegal",
+     "link": "https://www.cnnindonesia.com/nasional/20261212214224-20-1438162/gp-ansor-dorong-pemberantasan-tambang-dan-sawit-ilegal",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-12T22:35:24+07:00",
+     "keywords": [
+      "tambang"
+     ],
+     "also_reported_by": []
+    }
+   ]
+  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-     "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+     "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+     "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
      "source": "The Guardian — World",
-     "published": "2026-12-12T11:22:22+00:00",
+     "published": "2026-12-13T03:46:04+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Indonesia tawarkan investasi energi, baterai ke Uni Emirat Arab",
-     "link": "https://www.antaranews.com/berita/5917351/indonesia-tawarkan-investasi-energi-baterai-ke-uni-emirat-arab",
-     "source": "ANTARA News",
-     "published": "2026-12-12T18:01:04+07:00",
+     "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+     "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+     "source": "The Guardian — World",
+     "published": "2026-12-12T21:48:48+00:00",
      "keywords": [
-      "pusat data"
+      "AI"
      ],
      "also_reported_by": []
     }
@@ -31,60 +56,10 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "PT TPL Dihukum Bayar Rp3,89 Triliun Lebih atas Bencana Sumatra",
-     "link": "https://www.cnnindonesia.com/nasional/20261212121813-12-1438024/pt-tpl-dihukum-bayar-rp389-triliun-lebih-atas-bencana-sumatra",
+     "title": "BPBD Ungkap 206 RW di Jakarta Rawan Banjir Kiriman",
+     "link": "https://www.cnnindonesia.com/nasional/20261213131846-20-1438274/206-rw-di-jakarta-rawan-banjir-mayoritas-di-jaktim-dan-jaksel",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-12T13:31:49+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Pemerintah Pastikan Kebutuhan Warga Terdampak Banjir Aceh Terpenuhi",
-     "link": "https://www.cnnindonesia.com/nasional/20261211210015-20-1437936/pemerintah-pastikan-kebutuhan-warga-terdampak-banjir-aceh-terpenuhi",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-12T03:00:44+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Banjir Aceh Berulang, Pemerintah Cari Solusi Permanen dari Hulu",
-     "link": "https://www.cnnindonesia.com/nasional/20261211202326-20-1437900/banjir-aceh-berulang-pemerintah-cari-solusi-permanen-dari-hulu",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-12T01:30:21+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "1.178 Warga Parung Panjang Bogor Terdampak Banjir",
-     "link": "https://www.cnnindonesia.com/nasional/20261211220202-20-1437948/1178-warga-parung-panjang-bogor-terdampak-banjir",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-11T22:16:06+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Banjir Rendam Puluhan Rumah di Tigaraksa Tangerang Capai 2 Meter",
-     "link": "https://www.cnnindonesia.com/nasional/20261211215021-20-1437946/banjir-rendam-puluhan-rumah-di-tigaraksa-tangerang-capai-2-meter",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-11T22:07:08+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Curah Hujan Tinggi di Hulu, Pramono Modifikasi Cuaca Jakarta",
-     "link": "https://www.cnnindonesia.com/nasional/20261211183349-20-1437848/curah-hujan-tinggi-di-hulu-pramono-modifikasi-cuaca-jakarta",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-11T18:51:28+07:00",
+     "published": "2026-12-13T13:45:02+07:00",
      "keywords": [
       "banjir"
      ],

@@ -1,28 +1,25 @@
-# 📰 Digest Media — 2026-12-12
+# 📰 Digest Media — 2026-12-13
 
-_8 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 12 Dec 2026 18:43 WIB_
+_5 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 13 Dec 2026 16:27 WIB_
+
+## Pertambangan & Hilirisasi (2) ↑
+
+- **[Antam kembangkan desa ikan hias berorientasi ekspor di Bogor](https://www.antaranews.com/berita/5918259/antam-kembangkan-desa-ikan-hias-berorientasi-ekspor-di-bogor)** — ANTARA News · 13 Dec 15:49 WIB · kata kunci: **tambang**
+  > PT Aneka **Tambang** (Persero) Tbk (Antam) mengembangkan desa ikan hias berorientasi ekspor di Desa Jampang, Kabupaten ...
+- **[GP Ansor Dorong Pemberantasan Tambang dan Sawit Ilegal](https://www.cnnindonesia.com/nasional/20261212214224-20-1438162/gp-ansor-dorong-pemberantasan-tambang-dan-sawit-ilegal)** — CNN Indonesia — Nasional · 12 Dec 22:35 WIB · kata kunci: **tambang**
+  > GP Ansor meluncurkan gagasan Parinama Indonesia yang memuat delapan ranah transformasi, termasuk pemberantasan **tambang** dan perkebunan sawit ilegal.
 
 ## Teknologi & AI (2) ↓
 
-- **[Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks](https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks)** — The Guardian — World · 12 Dec 18:22 WIB · kata kunci: **AI**
-  > Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest t…
-- **[Indonesia tawarkan investasi energi, baterai ke Uni Emirat Arab](https://www.antaranews.com/berita/5917351/indonesia-tawarkan-investasi-energi-baterai-ke-uni-emirat-arab)** — ANTARA News · 12 Dec 18:01 WIB · kata kunci: **pusat data**
-  > Pemerintah Indonesia menawarkan peluang investasi energi, infrastruktur, **pusat data**, dan baterai kendaraan listrik ...
+- **[Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’](https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant)** — The Guardian — World · 13 Dec 10:46 WIB · kata kunci: **AI**
+  > Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the glo…
+- **[World leaders arrive in Miami for G20 summit hosted by an embattled Trump](https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump)** — The Guardian — World · 13 Dec 04:48 WIB · kata kunci: **AI**
+  > Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, **AI** governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump host…
 
-## Lingkungan & Iklim (6) ↑
+## Lingkungan & Iklim (1) ↓
 
-- **[PT TPL Dihukum Bayar Rp3,89 Triliun Lebih atas Bencana Sumatra](https://www.cnnindonesia.com/nasional/20261212121813-12-1438024/pt-tpl-dihukum-bayar-rp389-triliun-lebih-atas-bencana-sumatra)** — CNN Indonesia — Nasional · 12 Dec 13:31 WIB · kata kunci: **banjir**
-  > PT TPL untuk dihukum membayar ganti rugi Rp3,89 triliun atas kerusakan lingkungan yang menyebabkan **banjir** di Sumatra. Pemulihan ekosistem juga diwajibkan.
-- **[Pemerintah Pastikan Kebutuhan Warga Terdampak Banjir Aceh Terpenuhi](https://www.cnnindonesia.com/nasional/20261211210015-20-1437936/pemerintah-pastikan-kebutuhan-warga-terdampak-banjir-aceh-terpenuhi)** — CNN Indonesia — Nasional · 12 Dec 03:00 WIB · kata kunci: **banjir**
-  > Pemerintah Aceh tangani dampak **banjir** dan longsor dengan kunjungan BNPB. Fokus pada pemenuhan kebutuhan warga.
-- **[Banjir Aceh Berulang, Pemerintah Cari Solusi Permanen dari Hulu](https://www.cnnindonesia.com/nasional/20261211202326-20-1437900/banjir-aceh-berulang-pemerintah-cari-solusi-permanen-dari-hulu)** — CNN Indonesia — Nasional · 12 Dec 01:30 WIB · kata kunci: **banjir**
-  > Pemerintah Aceh dorong solusi permanen atasi **banjir** dengan identifikasi akar masalah di hulu.
-- **[1.178 Warga Parung Panjang Bogor Terdampak Banjir](https://www.cnnindonesia.com/nasional/20261211220202-20-1437948/1178-warga-parung-panjang-bogor-terdampak-banjir)** — CNN Indonesia — Nasional · 11 Dec 22:16 WIB · kata kunci: **banjir**
-  > **Banjir** melanda Parung Panjang, Bogor, merendam 300 rumah dan berdampak pada 1.178 jiwa. Ketinggian air mencapai 70 cm, namun mulai surut.
-- **[Banjir Rendam Puluhan Rumah di Tigaraksa Tangerang Capai 2 Meter](https://www.cnnindonesia.com/nasional/20261211215021-20-1437946/banjir-rendam-puluhan-rumah-di-tigaraksa-tangerang-capai-2-meter)** — CNN Indonesia — Nasional · 11 Dec 22:07 WIB · kata kunci: **banjir**
-  > **Banjir** merendam 42 rumah di Kampung Kadu Agung, Tangerang, akibat luapan Sungai Cimanceuri. Warga butuh bantuan pokok dan solusi jangka panjang.
-- **[Curah Hujan Tinggi di Hulu, Pramono Modifikasi Cuaca Jakarta](https://www.cnnindonesia.com/nasional/20261211183349-20-1437848/curah-hujan-tinggi-di-hulu-pramono-modifikasi-cuaca-jakarta)** — CNN Indonesia — Nasional · 11 Dec 18:51 WIB · kata kunci: **banjir**
-  > Gubernur DKI Jakarta Pramono Anung setujui operasi modifikasi cuaca untuk antisipasi **banjir**. Ia minta BPBD bersiap menghadapi potensi curah hujan tinggi.
+- **[BPBD Ungkap 206 RW di Jakarta Rawan Banjir Kiriman](https://www.cnnindonesia.com/nasional/20261213131846-20-1438274/206-rw-di-jakarta-rawan-banjir-mayoritas-di-jaktim-dan-jaksel)** — CNN Indonesia — Nasional · 13 Dec 13:45 WIB · kata kunci: **banjir**
+  > Pemerintah DKI Jakarta identifikasi 206 RW rawan **banjir**. BPBD siapkan pengungsian dan koordinasi dengan BMKG untuk antisipasi **banjir** kiriman.
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)

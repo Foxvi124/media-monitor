@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.cnnindonesia.com/nasional/20261121203400-20-1429934/longsor-susulan-di-pejaten-timur-jaksel-akses-jalan-terputus": "2026-11-22T01:55:06.824000+00:00",
-  "https://www.cnnindonesia.com/nasional/20261121122412-20-1429797/dua-daerah-di-riau-tetapkan-status-siaga-bencana-banjir-longsor": "2026-11-22T01:55:06.824000+00:00",
-  "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse": "2026-11-22T01:55:06.824000+00:00",
-  "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai": "2026-11-22T01:55:06.824000+00:00",
   "https://www.antaranews.com/berita/5871555/perangkat-berbasis-ai-pertama-nothing-bakal-dirilis-8-desember-2026": "2026-11-23T02:18:08.166855+00:00",
   "https://www.antaranews.com/berita/5871463/sering-pakai-chatgpt-waspadai-dampaknya-pada-kemampuan-berpikir": "2026-11-23T02:18:08.166855+00:00",
   "https://www.antaranews.com/berita/5871403/situs-ai-polres-bogor-prediksi-arus-jalur-puncak-hingga-12-jam": "2026-11-23T02:18:08.166855+00:00",
@@ -199,16 +195,21 @@
   "https://www.cnnindonesia.com/nasional/20261211220202-20-1437948/1178-warga-parung-panjang-bogor-terdampak-banjir": "2026-12-12T11:43:14.418141+00:00",
   "https://www.cnnindonesia.com/nasional/20261211215021-20-1437946/banjir-rendam-puluhan-rumah-di-tigaraksa-tangerang-capai-2-meter": "2026-12-12T11:43:14.418141+00:00",
   "https://www.cnnindonesia.com/nasional/20261211183349-20-1437848/curah-hujan-tinggi-di-hulu-pramono-modifikasi-cuaca-jakarta": "2026-12-12T11:43:14.418141+00:00",
-  "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks": "2026-12-12T11:43:14.418141+00:00"
+  "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks": "2026-12-12T11:43:14.418141+00:00",
+  "https://www.antaranews.com/berita/5918259/antam-kembangkan-desa-ikan-hias-berorientasi-ekspor-di-bogor": "2026-12-13T09:27:40.641887+00:00",
+  "https://www.cnnindonesia.com/nasional/20261213131846-20-1438274/206-rw-di-jakarta-rawan-banjir-mayoritas-di-jaktim-dan-jaksel": "2026-12-13T09:27:40.641887+00:00",
+  "https://www.cnnindonesia.com/nasional/20261212214224-20-1438162/gp-ansor-dorong-pemberantasan-tambang-dan-sawit-ilegal": "2026-12-13T09:27:40.641887+00:00",
+  "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant": "2026-12-13T09:27:40.641887+00:00",
+  "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump": "2026-12-13T09:27:40.641887+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 133,
+  "detikcom": 134,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 133,
+  "The Conversation Indonesia": 134,
   "The Guardian — World": 0
  }
 }
