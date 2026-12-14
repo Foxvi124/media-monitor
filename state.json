@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5871555/perangkat-berbasis-ai-pertama-nothing-bakal-dirilis-8-desember-2026": "2026-11-23T02:18:08.166855+00:00",
-  "https://www.antaranews.com/berita/5871463/sering-pakai-chatgpt-waspadai-dampaknya-pada-kemampuan-berpikir": "2026-11-23T02:18:08.166855+00:00",
-  "https://www.antaranews.com/berita/5871403/situs-ai-polres-bogor-prediksi-arus-jalur-puncak-hingga-12-jam": "2026-11-23T02:18:08.166855+00:00",
-  "https://www.antaranews.com/berita/5871395/bpbd-pamekasan-terjunkan-tim-ke-lokasi-bencana-di-batumarmar": "2026-11-23T02:18:08.166855+00:00",
-  "https://www.bbc.com/indonesia/articles/cje39194n5gro?at_medium=RSS&at_campaign=rss": "2026-11-23T02:18:08.166855+00:00",
-  "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams": "2026-11-23T02:18:08.166855+00:00",
-  "https://www.theguardian.com/world/2026/nov/22/military-ai-event-berlin-kraftwerk-arts-complex": "2026-11-23T02:18:08.166855+00:00",
-  "https://www.theguardian.com/us-news/2026/nov/22/jensen-huang-nvidia-john-kennedy": "2026-11-23T02:18:08.166855+00:00",
   "https://www.antaranews.com/berita/5874263/amazon-dan-ebay-diminta-hentikan-jual-mainan-anak-ai": "2026-11-24T05:44:44.618844+00:00",
   "https://www.antaranews.com/berita/5874255/kemenag-integrasikan-ai-dan-stem-dengan-nilai-nilai-agama-di-madrasah": "2026-11-24T05:44:44.618844+00:00",
   "https://www.antaranews.com/berita/5874251/astrazeneca-perluas-deteksi-kanker-paru-berbasis-kecerdasan-buatan": "2026-11-24T05:44:44.618844+00:00",
@@ -200,16 +192,18 @@
   "https://www.cnnindonesia.com/nasional/20261213131846-20-1438274/206-rw-di-jakarta-rawan-banjir-mayoritas-di-jaktim-dan-jaksel": "2026-12-13T09:27:40.641887+00:00",
   "https://www.cnnindonesia.com/nasional/20261212214224-20-1438162/gp-ansor-dorong-pemberantasan-tambang-dan-sawit-ilegal": "2026-12-13T09:27:40.641887+00:00",
   "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant": "2026-12-13T09:27:40.641887+00:00",
-  "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump": "2026-12-13T09:27:40.641887+00:00"
+  "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump": "2026-12-13T09:27:40.641887+00:00",
+  "https://www.antaranews.com/berita/5919887/pt-kku-salurkan-bantuan-ppm-di-lima-desa-lingkar-tambang-konawe-utara": "2026-12-14T09:51:22.888148+00:00",
+  "https://www.bbc.com/indonesia/articles/cmvg2lpn0012o?at_medium=RSS&at_campaign=rss": "2026-12-14T09:51:22.888148+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 134,
+  "detikcom": 135,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 134,
+  "The Conversation Indonesia": 135,
   "The Guardian — World": 0
  }
 }
