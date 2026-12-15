@@ -1,23 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5874263/amazon-dan-ebay-diminta-hentikan-jual-mainan-anak-ai": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.antaranews.com/berita/5874255/kemenag-integrasikan-ai-dan-stem-dengan-nilai-nilai-agama-di-madrasah": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.antaranews.com/berita/5874251/astrazeneca-perluas-deteksi-kanker-paru-berbasis-kecerdasan-buatan": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.antaranews.com/berita/5874171/baznas-salurkan-1500-porsi-makanan-siap-saji-untuk-korban-banjir-gaza": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.antaranews.com/berita/5874159/perkuat-hilirisasi-93-kampus-setujui-kontrak-pendanaan-riset-sinergi": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.antaranews.com/berita/5874155/kendati-kecewa-china-tegaskan-komitmen-hadapi-perubahan-iklim": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.antaranews.com/berita/5874151/hilirisasi-topang-312-persen-dari-total-capaian-investasi": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.bbc.com/indonesia/articles/cqrkg2njpezro?at_medium=RSS&at_campaign=rss": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.cnnindonesia.com/nasional/20261124084642-20-1430664/banjir-di-bagansiapiapi-riau-2-pekan-tak-surut-sekolah-dialihkan-pjj": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.cnnindonesia.com/nasional/20261123152200-20-1430442/longsor-dan-banjir-imbas-hujan-deras-di-klungkung-bali": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.cnnindonesia.com/nasional/20261123135834-25-1430390/pemerintah-dorong-petani-tak-lagi-bergantung-pada-bahan-mentah": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.cnnindonesia.com/nasional/20261123135538-25-1430388/hilirisasi-luar-jawa-jadi-kunci-pemerataan-ekonomi-dan-target-8-persen": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.cnnindonesia.com/nasional/20261120150357-21-1429528/dari-knalpot-ke-apbn-jalan-menuju-transportasi-rendah-emisi": "2026-11-24T05:44:44.618844+00:00",
-  "https://mongabay.co.id/2026/11/24/cerita-dari-cop31-suara-masyarakat-adat-penjaga-iklim-yang-masih-terpinggirkan/": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.theguardian.com/australia-news/live/2026/nov/24/labor-penny-wong-us-china-anthony-albanese-final-sitting-week-ntwnfb": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.theguardian.com/us-news/live/2026/nov/23/donald-trump-democrats-republicans-presidential-primary-midterms-house-latest-news-updates": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.theguardian.com/us-news/2026/nov/23/megaspeed-us-trade-blacklist-nvidia": "2026-11-24T05:44:44.618844+00:00",
-  "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive": "2026-11-24T05:44:44.618844+00:00",
   "https://www.antaranews.com/berita/5876735/melampaui-teknologi-membangun-budaya-k3-tangguh": "2026-11-25T04:47:25.100955+00:00",
   "https://www.antaranews.com/berita/5876667/polisi-dirikan-posko-identifikasi-korban-insiden-tambang-pongkor": "2026-11-25T04:47:25.100955+00:00",
   "https://www.cnnindonesia.com/nasional/20261125085941-20-1431157/26-orang-terjebak-di-lubang-tambang-emas-ilegal-bogor-sejak-senin": "2026-11-25T04:47:25.100955+00:00",
@@ -194,16 +176,21 @@
   "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant": "2026-12-13T09:27:40.641887+00:00",
   "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump": "2026-12-13T09:27:40.641887+00:00",
   "https://www.antaranews.com/berita/5919887/pt-kku-salurkan-bantuan-ppm-di-lima-desa-lingkar-tambang-konawe-utara": "2026-12-14T09:51:22.888148+00:00",
-  "https://www.bbc.com/indonesia/articles/cmvg2lpn0012o?at_medium=RSS&at_campaign=rss": "2026-12-14T09:51:22.888148+00:00"
+  "https://www.bbc.com/indonesia/articles/cmvg2lpn0012o?at_medium=RSS&at_campaign=rss": "2026-12-14T09:51:22.888148+00:00",
+  "https://www.antaranews.com/berita/5922884/soal-ai-paus-leo-xiv-desak-aturan-mengikat-bagi-perusahaan-teknologi": "2026-12-15T15:55:50.379225+00:00",
+  "https://www.antaranews.com/video/5922791/polda-riau-ungkap-tiga-kasus-tambang-ilegal-batu-bara-dan-emas": "2026-12-15T15:55:50.379225+00:00",
+  "https://www.bbc.com/indonesia/articles/c9dr144ep1kvo?at_medium=RSS&at_campaign=rss": "2026-12-15T15:55:50.379225+00:00",
+  "https://mongabay.co.id/2026/12/15/diplomasi-iklim-buntu-makin-lambat-beralih-dari-energi-fosil/": "2026-12-15T15:55:50.379225+00:00",
+  "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic": "2026-12-15T15:55:50.379225+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 135,
+  "detikcom": 136,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 135,
+  "The Conversation Indonesia": 136,
   "The Guardian — World": 0
  }
 }

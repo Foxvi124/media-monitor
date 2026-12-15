@@ -1,17 +1,44 @@
 {
- "date": "2026-12-14",
- "generated_at": "14 Dec 2026 16:51 WIB",
+ "date": "2026-12-15",
+ "generated_at": "15 Dec 2026 22:55 WIB",
  "topics": [
   {
    "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "PT KKU salurkan bantuan PPM di lima desa lingkar tambang Konawe Utara",
-     "link": "https://www.antaranews.com/berita/5919887/pt-kku-salurkan-bantuan-ppm-di-lima-desa-lingkar-tambang-konawe-utara",
+     "title": "Polda Riau ungkap tiga kasus tambang ilegal batu bara dan emas",
+     "link": "https://www.antaranews.com/video/5922791/polda-riau-ungkap-tiga-kasus-tambang-ilegal-batu-bara-dan-emas",
      "source": "ANTARA News",
-     "published": "2026-12-14T16:46:37+07:00",
+     "published": "2026-12-15T21:45:04+07:00",
      "keywords": [
-      "tambang"
+      "tambang",
+      "batu bara"
+     ],
+     "also_reported_by": []
+    }
+   ]
+  },
+  {
+   "name": "Teknologi & AI",
+   "items": [
+    {
+     "title": "Soal AI, Paus Leo XIV desak aturan mengikat bagi perusahaan teknologi",
+     "link": "https://www.antaranews.com/berita/5922884/soal-ai-paus-leo-xiv-desak-aturan-mengikat-bagi-perusahaan-teknologi",
+     "source": "ANTARA News",
+     "published": "2026-12-15T22:49:47+07:00",
+     "keywords": [
+      "kecerdasan buatan",
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+     "source": "The Guardian — World",
+     "published": "2026-12-15T14:00:03+00:00",
+     "keywords": [
+      "AI"
      ],
      "also_reported_by": []
     }
@@ -21,12 +48,22 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Kisah pembalak liar di Sumbar trauma banjir bandang dan beralih jadi petani kopi – 'Saya kapok'",
-     "link": "https://www.bbc.com/indonesia/articles/cmvg2lpn0012o?at_medium=RSS&at_campaign=rss",
+     "title": "'Saya ketakutan setiap Desember, banjir pasti datang' – Belum pulih dari bencana tahun silam, banjir kembali hantam Bener Meriah Aceh",
+     "link": "https://www.bbc.com/indonesia/articles/c9dr144ep1kvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News Indonesia",
-     "published": "2026-12-14T00:07:30+00:00",
+     "published": "2026-12-15T02:43:15+00:00",
      "keywords": [
       "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Diplomasi Iklim Buntu, Makin Lambat Beralih dari Energi Fosil?",
+     "link": "https://mongabay.co.id/2026/12/15/diplomasi-iklim-buntu-makin-lambat-beralih-dari-energi-fosil/",
+     "source": "Mongabay Indonesia",
+     "published": null,
+     "keywords": [
+      "iklim"
      ],
      "also_reported_by": []
     }
