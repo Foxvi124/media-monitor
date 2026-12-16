@@ -1814,6 +1814,19 @@
     "banjir": 1,
     "iklim": 1
    }
+  },
+  {
+   "date": "2026-12-16",
+   "topics": {
+    "Pertambangan & Hilirisasi": 0,
+    "Teknologi & AI": 3,
+    "Lingkungan & Iklim": 3
+   },
+   "keywords": {
+    "AI": 3,
+    "banjir": 2,
+    "iklim": 1
+   }
   }
  ]
 }
