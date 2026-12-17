@@ -1,35 +1,60 @@
 {
- "date": "2026-12-16",
- "generated_at": "16 Dec 2026 16:42 WIB",
+ "date": "2026-12-17",
+ "generated_at": "17 Dec 2026 09:03 WIB",
  "topics": [
+  {
+   "name": "Pertambangan & Hilirisasi",
+   "items": [
+    {
+     "title": "Pemkab Tangerang Larang Truk Tambang Selama Nataru, Mulai 18 Desember",
+     "link": "https://www.cnnindonesia.com/nasional/20261216133652-20-1439537/pemkab-tangerang-larang-truk-tambang-selama-nataru-mulai-18-desember",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-16T13:51:58+07:00",
+     "keywords": [
+      "tambang"
+     ],
+     "also_reported_by": []
+    }
+   ]
+  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-     "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+     "title": "What to expect in Andy Burnham’s 10-year plan",
+     "link": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
      "source": "The Guardian — World",
-     "published": "2026-12-16T05:06:20+00:00",
+     "published": "2026-12-16T22:30:56+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-     "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+     "title": "Burnham admits he will cut public spending to fund 10-year plan",
+     "link": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
      "source": "The Guardian — World",
-     "published": "2026-12-16T03:54:28+00:00",
+     "published": "2026-12-16T22:30:56+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+     "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+     "link": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
      "source": "The Guardian — World",
-     "published": "2026-12-16T02:59:30+00:00",
+     "published": "2026-12-16T15:25:41+00:00",
+     "keywords": [
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+     "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+     "source": "The Guardian — World",
+     "published": "2026-12-16T11:01:36+00:00",
      "keywords": [
       "AI"
      ],
@@ -41,32 +66,82 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Lembah Harau Sumbar Terendam Banjir, Ketinggian Capai 1 Meter",
-     "link": "https://www.cnnindonesia.com/nasional/20261216144508-20-1439576/lembah-harau-sumbar-terendam-banjir-ketinggian-capai-1-meter",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-16T16:05:25+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Pelindo waspadai banjir di Pelabuhan Tanjung Emas selama masa Nataru",
-     "link": "https://www.antaranews.com/video/5923844/pelindo-waspadai-banjir-di-pelabuhan-tanjung-emas-selama-masa-nataru",
+     "title": "Sungai Cileungsi dan Cikeas meluap, Villa Nusa Indah terendam banjir",
+     "link": "https://www.antaranews.com/foto/5924945/sungai-cileungsi-dan-cikeas-meluap-villa-nusa-indah-terendam-banjir",
      "source": "ANTARA News",
-     "published": "2026-12-16T15:49:09+07:00",
+     "published": "2026-12-17T07:48:21+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Ketika Iklim Gerus Candi-Candi di Yogyakarta [1]",
-     "link": "https://mongabay.co.id/2026/12/15/ketika-iklim-gerus-candi-candi-di-yogyakarta-1/",
-     "source": "Mongabay Indonesia",
-     "published": null,
+     "title": "79 RT di Jakarta Terendam Banjir Kamis Pagi",
+     "link": "https://www.cnnindonesia.com/nasional/20261217071536-20-1439844/79-rt-di-jakarta-terendam-banjir-kamis-pagi",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-17T07:32:07+07:00",
      "keywords": [
-      "iklim"
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Sejumlah Wilayah Bekasi Banjir Sejak Semalam, Warga Dievakuasi",
+     "link": "https://www.cnnindonesia.com/nasional/20261217063103-20-1439806/sejumlah-wilayah-bekasi-banjir-sejak-semalam-warga-dievakuasi",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-17T06:45:53+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Banjir 2 Hari Kepung Wilayah Tangerang, Warga Mulai Terserang Penyakit",
+     "link": "https://www.cnnindonesia.com/nasional/20261216172219-20-1439641/banjir-2-hari-kepung-wilayah-tangerang-warga-mulai-terserang-penyakit",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-16T18:02:14+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "BPBD: Banjir di 15 RT Jakarta Sudah Surut",
+     "link": "https://www.cnnindonesia.com/nasional/20261216174610-20-1439656/bpbd-banjir-di-15-rt-jakarta-sudah-surut",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-16T17:58:50+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Pramono: Banjir Jakarta Kini Bisa Surut Kurang dari 3 Jam",
+     "link": "https://www.cnnindonesia.com/nasional/20261216144702-20-1439577/pramono-banjir-jakarta-kini-bisa-surut-kurang-dari-3-jam",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-16T17:52:44+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Anak 11 Tahun Terseret Banjir Bali Ditemukan Tewas Terapung di Laut",
+     "link": "https://www.cnnindonesia.com/nasional/20261216121259-20-1439495/anak-11-tahun-terseret-banjir-bali-ditemukan-tewas-terapung-di-laut",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-16T12:35:51+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Banjir Rendam 15 RT di Jakarta Imbas Guyuran Hujan Deras",
+     "link": "https://www.cnnindonesia.com/nasional/20261216105254-20-1439452/banjir-rendam-15-rt-di-jakarta-imbas-guyuran-hujan-deras",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-16T11:04:01+07:00",
+     "keywords": [
+      "banjir"
      ],
      "also_reported_by": []
     }
