@@ -1,41 +1,39 @@
-# 📰 Digest Media — 2026-12-17
+# 📰 Digest Media — 2026-12-18
 
-_13 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 17 Dec 2026 09:03 WIB_
+_12 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 18 Dec 2026 08:14 WIB_
 
 ## Pertambangan & Hilirisasi (1) →
 
-- **[Pemkab Tangerang Larang Truk Tambang Selama Nataru, Mulai 18 Desember](https://www.cnnindonesia.com/nasional/20261216133652-20-1439537/pemkab-tangerang-larang-truk-tambang-selama-nataru-mulai-18-desember)** — CNN Indonesia — Nasional · 16 Dec 13:51 WIB · kata kunci: **tambang**
-  > Pemkab Tangerang larang truk **tambang** beroperasi selama libur Nataru 2026/2027, mulai 18 Desember. Kendaraan logistik tetap diperbolehkan.
+- **[DPR Minta Aparat Usut Beking Tambang Emas Ilegal di Nabire Papua](https://www.cnnindonesia.com/nasional/20261216203409-12-1439746/dpr-minta-aparat-usut-beking-tambang-emas-ilegal-di-nabire-papua)** — CNN Indonesia — Nasional · 17 Dec 21:27 WIB · kata kunci: **tambang**
+  > Anggota DPR RI mendesak penyelidikan **tambang** emas ilegal di Wapoga, Papua Barat Daya, dan bongkar aktor intelektual di baliknya.
 
-## Teknologi & AI (4) ↑
+## Teknologi & AI (2) →
 
-- **[What to expect in Andy Burnham’s 10-year plan](https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan)** — The Guardian — World · 17 Dec 05:30 WIB · kata kunci: **AI**
-  > The prime minister will unveil his long-awaited blueprint, and is expected to have plans for housing, energy, **AI** and ties with Europe Andy Burnham’s 10-year plan is coming, and just before Christmas as promised. The prim…
-- **[Burnham admits he will cut public spending to fund 10-year plan](https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan)** — The Guardian — World · 17 Dec 05:30 WIB · kata kunci: **AI**
-  > PM says Plan for Britain will involve ‘reprioritisation’, with measures expected to include social care and **AI** reform Andy Burnham has admitted he will cut public spending to fund his 10-year plan, but described the poli…
-- **[​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash](https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash)** — The Guardian — World · 16 Dec 22:25 WIB · kata kunci: **AI**
-  > ​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here…
-- **[New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds](https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany)** — The Guardian — World · 16 Dec 18:01 WIB · kata kunci: **AI**
-  > At least 130 gas-fired power plants planned to meet **AI** datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will…
+- **[The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?](https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand)** — The Guardian — World · 17 Dec 21:00 WIB · kata kunci: **AI**
+  > If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbe…
+- **[HSBC prevents AI agents from accessing customer accounts](https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts)** — The Guardian — World · 17 Dec 20:33 WIB · kata kunci: **AI**
+  > Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing **AI** agents from accessing its customers’ accounts after warning that autonomous ass…
 
-## Lingkungan & Iklim (8) ↑
+## Lingkungan & Iklim (9) ↑
 
-- **[Sungai Cileungsi dan Cikeas meluap, Villa Nusa Indah terendam banjir](https://www.antaranews.com/foto/5924945/sungai-cileungsi-dan-cikeas-meluap-villa-nusa-indah-terendam-banjir)** — ANTARA News · 17 Dec 07:48 WIB · kata kunci: **banjir**
-  > Warga merapikan barang-barangnya yang terendam **banjir** di Perumahan Villa Nusa Indah 1, Gunung Putri, Kabupaten Bogor, ...
-- **[79 RT di Jakarta Terendam Banjir Kamis Pagi](https://www.cnnindonesia.com/nasional/20261217071536-20-1439844/79-rt-di-jakarta-terendam-banjir-kamis-pagi)** — CNN Indonesia — Nasional · 17 Dec 07:32 WIB · kata kunci: **banjir**
-  > BPBD DKI Jakarta laporkan 79 RT dan 2 ruas jalan terendam **banjir** dengan ketinggian air 10-210 cm akibat curah hujan tinggi. Warga mengungsi.
-- **[Sejumlah Wilayah Bekasi Banjir Sejak Semalam, Warga Dievakuasi](https://www.cnnindonesia.com/nasional/20261217063103-20-1439806/sejumlah-wilayah-bekasi-banjir-sejak-semalam-warga-dievakuasi)** — CNN Indonesia — Nasional · 17 Dec 06:45 WIB · kata kunci: **banjir**
-  > **Banjir** melanda sejumlah wilayah di Bekasi akibat hujan dan luapan sungai. Warga dievakuasi oleh petugas gabungan untuk memastikan keselamatan mereka.
-- **[Banjir 2 Hari Kepung Wilayah Tangerang, Warga Mulai Terserang Penyakit](https://www.cnnindonesia.com/nasional/20261216172219-20-1439641/banjir-2-hari-kepung-wilayah-tangerang-warga-mulai-terserang-penyakit)** — CNN Indonesia — Nasional · 16 Dec 18:02 WIB · kata kunci: **banjir**
-  > **Banjir** di Desa Pasir Bolang, Tangerang, merendam rumah dan mengganggu kesehatan warga di pengungsian.
-- **[BPBD: Banjir di 15 RT Jakarta Sudah Surut](https://www.cnnindonesia.com/nasional/20261216174610-20-1439656/bpbd-banjir-di-15-rt-jakarta-sudah-surut)** — CNN Indonesia — Nasional · 16 Dec 17:58 WIB · kata kunci: **banjir**
-  > BPBD DKI Jakarta mengonfirmasi bahwa **banjir** di 15 RT telah surut. Masyarakat diimbau tetap waspada terhadap potensi **banjir**.
-- **[Pramono: Banjir Jakarta Kini Bisa Surut Kurang dari 3 Jam](https://www.cnnindonesia.com/nasional/20261216144702-20-1439577/pramono-banjir-jakarta-kini-bisa-surut-kurang-dari-3-jam)** — CNN Indonesia — Nasional · 16 Dec 17:52 WIB · kata kunci: **banjir**
-  > Gubernur DKI Pramono mengklaim **banjir** Jakarta kini surut dalam 3 jam. Namun, 15 RT masih terendam akibat hujan deras.
-- **[Anak 11 Tahun Terseret Banjir Bali Ditemukan Tewas Terapung di Laut](https://www.cnnindonesia.com/nasional/20261216121259-20-1439495/anak-11-tahun-terseret-banjir-bali-ditemukan-tewas-terapung-di-laut)** — CNN Indonesia — Nasional · 16 Dec 12:35 WIB · kata kunci: **banjir**
-  > Seorang anak 11 tahun, I Kadek Agus, ditemukan meninggal setelah terseret **banjir** bandang di Bali. Tiga korban lain juga meninggal dalam insiden tersebut.
-- **[Banjir Rendam 15 RT di Jakarta Imbas Guyuran Hujan Deras](https://www.cnnindonesia.com/nasional/20261216105254-20-1439452/banjir-rendam-15-rt-di-jakarta-imbas-guyuran-hujan-deras)** — CNN Indonesia — Nasional · 16 Dec 11:04 WIB · kata kunci: **banjir**
-  > Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta melaporkan sebanyak 15 RT di Jakarta masih dilanda **banjir** per Rabu (16/12) pukul 10.00 WIB.
+- **[BPBD Agam catat tujuh titik banjir-longsor di empat kecamatan](https://www.antaranews.com/berita/5926658/bpbd-agam-catat-tujuh-titik-banjir-longsor-di-empat-kecamatan)** — ANTARA News · 18 Dec 08:11 WIB · kata kunci: **banjir**
+  > Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Agam, Sumatera Barat mencatat sebanyak tujuh titik bencana **banjir** ...
+- **[Kemarin, penanganan banjir sejumlah daerah-manasik haji akbar](https://www.antaranews.com/berita/5926625/kemarin-penanganan-banjir-sejumlah-daerah-manasik-haji-akbar)** — ANTARA News · 18 Dec 07:10 WIB · kata kunci: **banjir**
+  > Beberapa peristiwa humaniora terjadi di Tanah Air di sepanjang, Kamis (17/12). Di antaranya, Petugas SAR evakuasi warga ...
+- **[Banjir Rendam Wilayah Bekasi Imbas Luapan Sungai](https://www.cnnindonesia.com/nasional/20261217160508-24-1440090/banjir-rendam-wilayah-bekasi-imbas-luapan-sungai)** — CNN Indonesia — Nasional · 17 Dec 16:29 WIB · kata kunci: **banjir**
+  > **Banjir** merendam kawasan permukiman di Tambun Utara, Kabupaten Bekasi, akibat luapan sungai pada Kamis (17/12) pagi.
+- **[FOTO: Banjir Rendam Permukiman di Jati Padang Jaksel](https://www.cnnindonesia.com/nasional/20261217131453-22-1439988/foto-banjir-rendam-permukiman-di-jati-padang-jaksel)** — CNN Indonesia — Nasional · 17 Dec 13:44 WIB · kata kunci: **banjir**
+  > **Banjir** menggenangi Jalan Jati Padang Baru, Pasar Minggu, Jakarta Selatan, sejak Rabu (16/12) sore hingga Kamis ini.
+- **[Banjir Bengkulu Utara Rendam 254 Rumah, 1.016 Warga Terdampak](https://www.cnnindonesia.com/nasional/20261217114108-20-1439953/banjir-bengkulu-utara-rendam-254-rumah-1016-warga-terdampak)** — CNN Indonesia — Nasional · 17 Dec 12:16 WIB · kata kunci: **banjir**
+  > **Banjir** melanda lima desa di Bengkulu Utara, merendam 254 rumah dan berdampak pada 1.016 warga. BNPB dan BPBD tangani situasi darurat dan distribusi bantuan.
+- **[Jabodetabek Diterjang Banjir dan Longsor](https://www.cnnindonesia.com/nasional/20261217113159-20-1439950/jabodetabek-diterjang-banjir-dan-longsor)** — CNN Indonesia — Nasional · 17 Dec 12:12 WIB · kata kunci: **banjir**
+  > **Banjir** dan longsor melanda Jabodetabek pada 16-17 Desember. Bencana terutama **banjir** dialami merata di Jakarta, Bekasi, Bogor, Depok, dan Tangerang.
+- **[Malam Evakuasi Warga Bekasi Timur yang Dihantam Banjir](https://www.cnnindonesia.com/nasional/20261217084619-24-1439863/malam-evakuasi-warga-bekasi-timur-yang-dihantam-banjir)** — CNN Indonesia — Nasional · 17 Dec 09:11 WIB · kata kunci: **banjir**
+  > Sejumlah wilayah di Kota Bekasi kembali terendam **banjir** usai curah hujan tinggi dan luapan aliran sungai pada Kamis (17/12).
+- **[21 Warga Pejaten Timur Mengungsi Akibat Banjir Jakarta](https://www.cnnindonesia.com/nasional/20261217084734-20-1439875/21-warga-pejaten-timur-mengungsi-akibat-banjir-jakarta)** — CNN Indonesia — Nasional · 17 Dec 09:03 WIB · kata kunci: **banjir**
+  > BPBD DKI Jakarta mencatat 21 pengungsi akibat **banjir** di Pejaten Timur. Tim telah dikerahkan untuk memantau dan menangani genangan di wilayah terdampak.
+- **[Sumatera Selatan Banjir Durian, Setelah Kemarau Panjang dan El Nino Berlalu](https://mongabay.co.id/2026/12/17/sumatera-selatan-banjir-durian-setelah-kemarau-panjang-dan-el-nino-berlalu/)** — Mongabay Indonesia · kata kunci: **banjir**
+  > Musim kemarau disertai El Nino pada 2026, tidak hanya berdampak negatif pada kehidupan masyarakat Sumatera Selatan, seperti terjadinya krisis air hingga bencana kabut asap akibat kebakaran hutan dan lahan (karhutla). Aka…
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)

@@ -1840,6 +1840,19 @@
     "AI": 4,
     "banjir": 8
    }
+  },
+  {
+   "date": "2026-12-18",
+   "topics": {
+    "Pertambangan & Hilirisasi": 1,
+    "Teknologi & AI": 2,
+    "Lingkungan & Iklim": 9
+   },
+   "keywords": {
+    "tambang": 1,
+    "AI": 2,
+    "banjir": 9
+   }
   }
  ]
 }
