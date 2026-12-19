@@ -1,39 +1,32 @@
-# 📰 Digest Media — 2026-12-18
+# 📰 Digest Media — 2026-12-19
 
-_12 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 18 Dec 2026 08:14 WIB_
+_10 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 19 Dec 2026 08:01 WIB_
 
-## Pertambangan & Hilirisasi (1) →
+## Pertambangan & Hilirisasi (2) ↑
 
-- **[DPR Minta Aparat Usut Beking Tambang Emas Ilegal di Nabire Papua](https://www.cnnindonesia.com/nasional/20261216203409-12-1439746/dpr-minta-aparat-usut-beking-tambang-emas-ilegal-di-nabire-papua)** — CNN Indonesia — Nasional · 17 Dec 21:27 WIB · kata kunci: **tambang**
-  > Anggota DPR RI mendesak penyelidikan **tambang** emas ilegal di Wapoga, Papua Barat Daya, dan bongkar aktor intelektual di baliknya.
+- **[Nikel, pupuk, dan tempat Indonesia di teks Doral](https://www.antaranews.com/berita/5928371/nikel-pupuk-dan-tempat-indonesia-di-teks-doral)** — ANTARA News · 19 Dec 05:22 WIB · kata kunci: **nikel**
+  > Deklarasi Doral yang disahkan para pemimpin G20 di Miami, 15 Desember 2026, memuat dua rumusan yang lebih dulu ...
+- **[Arif Kurniawan Ditetapkan Jadi Tersangka Kasus Korupsi Nikel](https://www.cnnindonesia.com/nasional/20261218180055-12-1440630/arif-kurniawan-ditetapkan-jadi-tersangka-kasus-korupsi-nikel)** — CNN Indonesia — Nasional · 18 Dec 18:07 WIB · kata kunci: **nikel**
+  > Kejaksaan Agung (Kejagung) menetapkan tiga tersangka baru kasus dugaan korupsi dan TPPU tata kelola **nikel** di Sulawesi Tenggara (Sultra) periode 2013-2025.
 
-## Teknologi & AI (2) →
+## Lingkungan & Iklim (8) ↑
 
-- **[The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?](https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand)** — The Guardian — World · 17 Dec 21:00 WIB · kata kunci: **AI**
-  > If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbe…
-- **[HSBC prevents AI agents from accessing customer accounts](https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts)** — The Guardian — World · 17 Dec 20:33 WIB · kata kunci: **AI**
-  > Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing **AI** agents from accessing its customers’ accounts after warning that autonomous ass…
-
-## Lingkungan & Iklim (9) ↑
-
-- **[BPBD Agam catat tujuh titik banjir-longsor di empat kecamatan](https://www.antaranews.com/berita/5926658/bpbd-agam-catat-tujuh-titik-banjir-longsor-di-empat-kecamatan)** — ANTARA News · 18 Dec 08:11 WIB · kata kunci: **banjir**
-  > Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Agam, Sumatera Barat mencatat sebanyak tujuh titik bencana **banjir** ...
-- **[Kemarin, penanganan banjir sejumlah daerah-manasik haji akbar](https://www.antaranews.com/berita/5926625/kemarin-penanganan-banjir-sejumlah-daerah-manasik-haji-akbar)** — ANTARA News · 18 Dec 07:10 WIB · kata kunci: **banjir**
-  > Beberapa peristiwa humaniora terjadi di Tanah Air di sepanjang, Kamis (17/12). Di antaranya, Petugas SAR evakuasi warga ...
-- **[Banjir Rendam Wilayah Bekasi Imbas Luapan Sungai](https://www.cnnindonesia.com/nasional/20261217160508-24-1440090/banjir-rendam-wilayah-bekasi-imbas-luapan-sungai)** — CNN Indonesia — Nasional · 17 Dec 16:29 WIB · kata kunci: **banjir**
-  > **Banjir** merendam kawasan permukiman di Tambun Utara, Kabupaten Bekasi, akibat luapan sungai pada Kamis (17/12) pagi.
-- **[FOTO: Banjir Rendam Permukiman di Jati Padang Jaksel](https://www.cnnindonesia.com/nasional/20261217131453-22-1439988/foto-banjir-rendam-permukiman-di-jati-padang-jaksel)** — CNN Indonesia — Nasional · 17 Dec 13:44 WIB · kata kunci: **banjir**
-  > **Banjir** menggenangi Jalan Jati Padang Baru, Pasar Minggu, Jakarta Selatan, sejak Rabu (16/12) sore hingga Kamis ini.
-- **[Banjir Bengkulu Utara Rendam 254 Rumah, 1.016 Warga Terdampak](https://www.cnnindonesia.com/nasional/20261217114108-20-1439953/banjir-bengkulu-utara-rendam-254-rumah-1016-warga-terdampak)** — CNN Indonesia — Nasional · 17 Dec 12:16 WIB · kata kunci: **banjir**
-  > **Banjir** melanda lima desa di Bengkulu Utara, merendam 254 rumah dan berdampak pada 1.016 warga. BNPB dan BPBD tangani situasi darurat dan distribusi bantuan.
-- **[Jabodetabek Diterjang Banjir dan Longsor](https://www.cnnindonesia.com/nasional/20261217113159-20-1439950/jabodetabek-diterjang-banjir-dan-longsor)** — CNN Indonesia — Nasional · 17 Dec 12:12 WIB · kata kunci: **banjir**
-  > **Banjir** dan longsor melanda Jabodetabek pada 16-17 Desember. Bencana terutama **banjir** dialami merata di Jakarta, Bekasi, Bogor, Depok, dan Tangerang.
-- **[Malam Evakuasi Warga Bekasi Timur yang Dihantam Banjir](https://www.cnnindonesia.com/nasional/20261217084619-24-1439863/malam-evakuasi-warga-bekasi-timur-yang-dihantam-banjir)** — CNN Indonesia — Nasional · 17 Dec 09:11 WIB · kata kunci: **banjir**
-  > Sejumlah wilayah di Kota Bekasi kembali terendam **banjir** usai curah hujan tinggi dan luapan aliran sungai pada Kamis (17/12).
-- **[21 Warga Pejaten Timur Mengungsi Akibat Banjir Jakarta](https://www.cnnindonesia.com/nasional/20261217084734-20-1439875/21-warga-pejaten-timur-mengungsi-akibat-banjir-jakarta)** — CNN Indonesia — Nasional · 17 Dec 09:03 WIB · kata kunci: **banjir**
-  > BPBD DKI Jakarta mencatat 21 pengungsi akibat **banjir** di Pejaten Timur. Tim telah dikerahkan untuk memantau dan menangani genangan di wilayah terdampak.
-- **[Sumatera Selatan Banjir Durian, Setelah Kemarau Panjang dan El Nino Berlalu](https://mongabay.co.id/2026/12/17/sumatera-selatan-banjir-durian-setelah-kemarau-panjang-dan-el-nino-berlalu/)** — Mongabay Indonesia · kata kunci: **banjir**
-  > Musim kemarau disertai El Nino pada 2026, tidak hanya berdampak negatif pada kehidupan masyarakat Sumatera Selatan, seperti terjadinya krisis air hingga bencana kabut asap akibat kebakaran hutan dan lahan (karhutla). Aka…
+- **[Sungai Cileungsi dan Cikeas meluap, warga Villa Nusa Indah dievakuasi](https://www.antaranews.com/foto/5928434/sungai-cileungsi-dan-cikeas-meluap-warga-villa-nusa-indah-dievakuasi)** — ANTARA News · 19 Dec 07:48 WIB · kata kunci: **banjir**
+  > Relawan mengevakuasi warga korban **banjir** menggunakan perahu karet di Perumahan Villa Nusa Indah 1, Gunung Putri, ...
+- **[Banjir 1,5 Meter Rendam Kampung Lengkak Bekasi, Warga Dievakuasi](https://www.cnnindonesia.com/nasional/20261219064955-20-1440725/banjir-15-meter-rendam-kampung-lengkak-bekasi-warga-dievakuasi)** — CNN Indonesia — Nasional · 19 Dec 06:55 WIB · kata kunci: **banjir**
+  > **Banjir** setinggi 1-1,5 meter merendam Kampung Lengkak, Kelurahan Bekasi Jaya, Kecamatan Bekasi Timur, Bekasi.
+- **[Banjir dan Longsor Terjang Mandailing Natal, Akses 6 Kecamatan Lumpuh](https://www.cnnindonesia.com/nasional/20261218224955-20-1440717/banjir-dan-longsor-terjang-mandailing-natal-akses-6-kecamatan-lumpuh)** — CNN Indonesia — Nasional · 19 Dec 01:30 WIB · kata kunci: **banjir**
+  > Hujan deras di Mandailing Natal, Sumut, menyebabkan **banjir** dan longsor, memutus akses jalan di enam kecamatan. Penanganan bencana masih berlangsung.
+- **[Tol Tangerang Merak Siagakan 16 Pompa Air Siaga Banjir Saat Nataru](https://www.cnnindonesia.com/nasional/20261218184346-12-1440640/tol-tangerang-merak-siagakan-16-pompa-air-siaga-banjir-saat-nataru)** — CNN Indonesia — Nasional · 18 Dec 20:12 WIB · kata kunci: **banjir**
+  > Astra Tol Tamer siapkan 16 pompa air dan layanan tambahan untuk antisipasi **banjir** dan lonjakan kendaraan selama libur Natal dan Tahun Baru 2027.
+- **[Kementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi](https://www.cnnindonesia.com/nasional/20261218172156-25-1440606/kementerian-pu-tangani-longsor-jalan-dan-lereng-rel-di-sukabumi)** — CNN Indonesia — Nasional · 18 Dec 17:52 WIB · kata kunci: **banjir**
+  > Menteri Dody menyatakan Kementerian PU bersiap siaga menangani **banjir** dan longsor pada musim hujan akhir tahun ini.
+- **[Gugatan terhadap Presiden Prabowo terkait banjir Sumatra tidak diterima – 'Ini jalur terakhir bagi masyarakat untuk mencari keadilan, tapi pupus'](https://www.bbc.com/indonesia/articles/cxr5gg9813yjo?at_medium=RSS&at_campaign=rss)** — BBC News Indonesia · 18 Dec 17:09 WIB · kata kunci: **banjir**
+  > Dua gugatan warga negara atau Citizen Lawsuit terhadap Presiden Prabowo dan jajarannya terkait bencana **banjir** dan longsor di Aceh, Sumatra Utara, dan Sumatra Barat kandas. Pengadilan Tata Usaha Negara (PTUN) Jakarta memu…
+- **[FOTO: Banjir Melanda Kota Padang dan Padang Pariaman](https://www.cnnindonesia.com/nasional/20261218133224-22-1440458/foto-banjir-melanda-kota-padang-dan-padang-pariaman)** — CNN Indonesia — Nasional · 18 Dec 17:05 WIB · kata kunci: **banjir**
+  > Pemkab Padang Pariaman mencatat **banjir** yang terjadi sejak Kamis (17/12) tersebut melanda 17 nagari di delapan kecamatan.
+- **[Banjir Menerjang Sumbar: 579 Dievakuasi, 1 Orang Meninggal](https://www.cnnindonesia.com/nasional/20261218083220-20-1440291/banjir-menerjang-sumbar-579-dievakuasi-1-orang-meninggal)** — CNN Indonesia — Nasional · 18 Dec 08:55 WIB · kata kunci: **banjir**
+  > Hujan yang terjadi pada 17 Desember menyebabkan **banjir** di sejumlah kota dan kabupaten di Provinsi Sumatera Barat. **Banjir** ini membuat ratusan orang dievakuasi.
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)

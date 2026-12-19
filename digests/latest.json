@@ -1,42 +1,27 @@
 {
- "date": "2026-12-18",
- "generated_at": "18 Dec 2026 08:14 WIB",
+ "date": "2026-12-19",
+ "generated_at": "19 Dec 2026 08:01 WIB",
  "topics": [
   {
    "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "DPR Minta Aparat Usut Beking Tambang Emas Ilegal di Nabire Papua",
-     "link": "https://www.cnnindonesia.com/nasional/20261216203409-12-1439746/dpr-minta-aparat-usut-beking-tambang-emas-ilegal-di-nabire-papua",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-17T21:27:57+07:00",
+     "title": "Nikel, pupuk, dan tempat Indonesia di teks Doral",
+     "link": "https://www.antaranews.com/berita/5928371/nikel-pupuk-dan-tempat-indonesia-di-teks-doral",
+     "source": "ANTARA News",
+     "published": "2026-12-19T05:22:01+07:00",
      "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    }
-   ]
-  },
-  {
-   "name": "Teknologi & AI",
-   "items": [
-    {
-     "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-     "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-     "source": "The Guardian — World",
-     "published": "2026-12-17T14:00:42+00:00",
-     "keywords": [
-      "AI"
+      "nikel"
      ],
      "also_reported_by": []
     },
     {
-     "title": "HSBC prevents AI agents from accessing customer accounts",
-     "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-     "source": "The Guardian — World",
-     "published": "2026-12-17T13:33:05+00:00",
+     "title": "Arif Kurniawan Ditetapkan Jadi Tersangka Kasus Korupsi Nikel",
+     "link": "https://www.cnnindonesia.com/nasional/20261218180055-12-1440630/arif-kurniawan-ditetapkan-jadi-tersangka-kasus-korupsi-nikel",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-18T18:07:16+07:00",
      "keywords": [
-      "AI"
+      "nikel"
      ],
      "also_reported_by": []
     }
@@ -46,90 +31,80 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "BPBD Agam catat tujuh titik banjir-longsor di empat kecamatan",
-     "link": "https://www.antaranews.com/berita/5926658/bpbd-agam-catat-tujuh-titik-banjir-longsor-di-empat-kecamatan",
+     "title": "Sungai Cileungsi dan Cikeas meluap, warga Villa Nusa Indah dievakuasi",
+     "link": "https://www.antaranews.com/foto/5928434/sungai-cileungsi-dan-cikeas-meluap-warga-villa-nusa-indah-dievakuasi",
      "source": "ANTARA News",
-     "published": "2026-12-18T08:11:25+07:00",
+     "published": "2026-12-19T07:48:09+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Kemarin, penanganan banjir sejumlah daerah-manasik haji akbar",
-     "link": "https://www.antaranews.com/berita/5926625/kemarin-penanganan-banjir-sejumlah-daerah-manasik-haji-akbar",
-     "source": "ANTARA News",
-     "published": "2026-12-18T07:10:39+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Banjir Rendam Wilayah Bekasi Imbas Luapan Sungai",
-     "link": "https://www.cnnindonesia.com/nasional/20261217160508-24-1440090/banjir-rendam-wilayah-bekasi-imbas-luapan-sungai",
+     "title": "Banjir 1,5 Meter Rendam Kampung Lengkak Bekasi, Warga Dievakuasi",
+     "link": "https://www.cnnindonesia.com/nasional/20261219064955-20-1440725/banjir-15-meter-rendam-kampung-lengkak-bekasi-warga-dievakuasi",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-17T16:29:10+07:00",
+     "published": "2026-12-19T06:55:33+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "FOTO: Banjir Rendam Permukiman di Jati Padang Jaksel",
-     "link": "https://www.cnnindonesia.com/nasional/20261217131453-22-1439988/foto-banjir-rendam-permukiman-di-jati-padang-jaksel",
+     "title": "Banjir dan Longsor Terjang Mandailing Natal, Akses 6 Kecamatan Lumpuh",
+     "link": "https://www.cnnindonesia.com/nasional/20261218224955-20-1440717/banjir-dan-longsor-terjang-mandailing-natal-akses-6-kecamatan-lumpuh",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-17T13:44:11+07:00",
+     "published": "2026-12-19T01:30:55+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Banjir Bengkulu Utara Rendam 254 Rumah, 1.016 Warga Terdampak",
-     "link": "https://www.cnnindonesia.com/nasional/20261217114108-20-1439953/banjir-bengkulu-utara-rendam-254-rumah-1016-warga-terdampak",
+     "title": "Tol Tangerang Merak Siagakan 16 Pompa Air Siaga Banjir Saat Nataru",
+     "link": "https://www.cnnindonesia.com/nasional/20261218184346-12-1440640/tol-tangerang-merak-siagakan-16-pompa-air-siaga-banjir-saat-nataru",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-17T12:16:09+07:00",
+     "published": "2026-12-18T20:12:10+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Jabodetabek Diterjang Banjir dan Longsor",
-     "link": "https://www.cnnindonesia.com/nasional/20261217113159-20-1439950/jabodetabek-diterjang-banjir-dan-longsor",
+     "title": "Kementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi",
+     "link": "https://www.cnnindonesia.com/nasional/20261218172156-25-1440606/kementerian-pu-tangani-longsor-jalan-dan-lereng-rel-di-sukabumi",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-17T12:12:32+07:00",
+     "published": "2026-12-18T17:52:51+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Malam Evakuasi Warga Bekasi Timur yang Dihantam Banjir",
-     "link": "https://www.cnnindonesia.com/nasional/20261217084619-24-1439863/malam-evakuasi-warga-bekasi-timur-yang-dihantam-banjir",
+     "title": "Gugatan terhadap Presiden Prabowo terkait banjir Sumatra tidak diterima – 'Ini jalur terakhir bagi masyarakat untuk mencari keadilan, tapi pupus'",
+     "link": "https://www.bbc.com/indonesia/articles/cxr5gg9813yjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News Indonesia",
+     "published": "2026-12-18T10:09:42+00:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "FOTO: Banjir Melanda Kota Padang dan Padang Pariaman",
+     "link": "https://www.cnnindonesia.com/nasional/20261218133224-22-1440458/foto-banjir-melanda-kota-padang-dan-padang-pariaman",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-17T09:11:52+07:00",
+     "published": "2026-12-18T17:05:42+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "21 Warga Pejaten Timur Mengungsi Akibat Banjir Jakarta",
-     "link": "https://www.cnnindonesia.com/nasional/20261217084734-20-1439875/21-warga-pejaten-timur-mengungsi-akibat-banjir-jakarta",
+     "title": "Banjir Menerjang Sumbar: 579 Dievakuasi, 1 Orang Meninggal",
+     "link": "https://www.cnnindonesia.com/nasional/20261218083220-20-1440291/banjir-menerjang-sumbar-579-dievakuasi-1-orang-meninggal",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-17T09:03:59+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Sumatera Selatan Banjir Durian, Setelah Kemarau Panjang dan El Nino Berlalu",
-     "link": "https://mongabay.co.id/2026/12/17/sumatera-selatan-banjir-durian-setelah-kemarau-panjang-dan-el-nino-berlalu/",
-     "source": "Mongabay Indonesia",
-     "published": null,
+     "published": "2026-12-18T08:55:19+07:00",
      "keywords": [
       "banjir"
      ],
