@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5885819/humaniora-sepekan-hari-guru-nasional-hingga-bencana-banjir": "2026-11-29T02:51:14.271268+00:00",
-  "https://www.antaranews.com/berita/5885743/3-film-indonesia-di-iifr-hingga-open-ai-gugat-apple": "2026-11-29T02:51:14.271268+00:00",
-  "https://www.cnnindonesia.com/nasional/20261128162244-12-1432708/profil-arif-kurniawan-yang-disebut-istana-aktor-intelektual-makar": "2026-11-29T02:51:14.271268+00:00",
-  "https://www.cnnindonesia.com/nasional/20261128142901-20-1432665/berisiko-tinggi-operasi-sar-korban-tambang-ilegal-bogor-dihentikan": "2026-11-29T02:51:14.271268+00:00",
-  "https://www.cnnindonesia.com/nasional/20261128103301-22-1432611/foto-banjir-luapan-sungai-krueng-meureubo-rendam-aceh-barat": "2026-11-29T02:51:14.271268+00:00",
-  "https://mongabay.co.id/2026/11/28/rob-dan-penurunan-tanah-hantui-pesisir-pekalongan/": "2026-11-29T02:51:14.271268+00:00",
   "https://www.antaranews.com/berita/5887371/keminveshil-bkpm-operasikan-empat-desk-investasi-regional-untuk-kawal-investasi-rp100-triliun": "2026-11-30T03:09:29.748584+00:00",
   "https://www.antaranews.com/berita/5887355/kemendagri-adakan-rapat-koordinasi-guna-tindak-lanjuti-arahan-presiden": "2026-11-30T03:09:29.748584+00:00",
   "https://www.antaranews.com/berita/5887331/pertamina-patra-niaga-regional-jatimbalinus-salurkan-bantuan-bagi-warga-terdampak-banjir-di-bali": "2026-11-30T03:09:29.748584+00:00",
@@ -179,16 +173,34 @@
   "https://www.cnnindonesia.com/nasional/20261219095516-22-1440757/foto-banjir-kembali-rendam-perumahan-villa-nusa-indah-1-bogor": "2026-12-20T00:30:42.762618+00:00",
   "https://www.cnnindonesia.com/nasional/20261219092942-20-1440743/truk-batu-kali-terguling-akses-tangerang-bogor-lumpuh-sabtu-pagi": "2026-12-20T00:30:42.762618+00:00",
   "https://mongabay.co.id/2026/12/19/masyarakat-dairi-menanti-palu-adil-hakim-ptun-jakarta/": "2026-12-20T00:30:42.762618+00:00",
-  "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out": "2026-12-20T00:30:42.762618+00:00"
+  "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out": "2026-12-20T00:30:42.762618+00:00",
+  "https://www.antaranews.com/berita/5930129/kemarin-tips-mobil-ev-saat-banjir-hingga-keselamatan-di-tempat-wisata": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.antaranews.com/berita/5930123/kemarin-prediksi-banjir-rob-hingga-erupsi-gunung-dukono": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220180023-22-1441142/foto-bos-showroom-tewas-di-rumah-enji-baskoro-hingga-banjir-kepung-ri": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220183649-20-1441155/rangkuman-bencana-19-20-desember-banjir-di-mana-mana": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220202108-20-1441167/puting-beliung-rusak-158-rumah-di-banten-hingga-banjir-kepung-cianjur": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220191229-20-1441159/banjir-terjang-blora-hingga-solok-rumah-roboh-hingga-dikepung-lumpur": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220181902-20-1441153/banjir-bandang-dan-longsor-terjang-mamasa-sulbar-2-desa-terisolir": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220181339-20-1441152/remaja-tenggelam-saat-banjir-dayeuhkolot-bandung-ditemukan-tewas": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220171011-20-1441135/pramono-buka-suara-soal-banjir-jakarta-19-desember": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220143537-20-1441098/banjir-15-meter-masih-rendam-dayeuhkolot-bandung-2836-kk-terdampak": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220114029-20-1441060/amran-puji-pramono-tangani-banjir-jakarta": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220092500-22-1441012/foto-banjir-di-kawasan-wijaya-timur-jaksel": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.cnnindonesia.com/nasional/20261220102910-25-1441037/menteri-dody-perintahkan-pengamanan-titik-rawan-bencana-jelang-nataru": "2026-12-21T00:55:57.862224+00:00",
+  "https://mongabay.co.id/2026/12/20/gurita-bisnis-raja-nikel-mengapa-bisa-operasi-ilegal-menahun-di-kabaena/": "2026-12-21T00:55:57.862224+00:00",
+  "https://mongabay.co.id/2026/12/20/warga-waswas-banjir-pasca-kebakaran-hutan-dan-lahan/": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more": "2026-12-21T00:55:57.862224+00:00",
+  "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed": "2026-12-21T00:55:57.862224+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 141,
+  "detikcom": 142,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 141,
+  "The Conversation Indonesia": 142,
   "The Guardian — World": 0
  }
 }

@@ -1,27 +1,17 @@
 {
- "date": "2026-12-20",
- "generated_at": "20 Dec 2026 07:30 WIB",
+ "date": "2026-12-21",
+ "generated_at": "21 Dec 2026 07:55 WIB",
  "topics": [
   {
    "name": "Pertambangan & Hilirisasi",
    "items": [
     {
-     "title": "Truk Batu Kali Terguling, Akses Tangerang-Bogor Lumpuh Sabtu Pagi",
-     "link": "https://www.cnnindonesia.com/nasional/20261219092942-20-1440743/truk-batu-kali-terguling-akses-tangerang-bogor-lumpuh-sabtu-pagi",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T09:45:09+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Masyarakat Dairi Menanti Palu Adil Hakim PTUN Jakarta",
-     "link": "https://mongabay.co.id/2026/12/19/masyarakat-dairi-menanti-palu-adil-hakim-ptun-jakarta/",
+     "title": "Gurita Bisnis Raja Nikel, Mengapa Bisa Operasi Ilegal Menahun di Kabaena? [1]",
+     "link": "https://mongabay.co.id/2026/12/20/gurita-bisnis-raja-nikel-mengapa-bisa-operasi-ilegal-menahun-di-kabaena/",
      "source": "Mongabay Indonesia",
      "published": null,
      "keywords": [
-      "tambang"
+      "nikel"
      ],
      "also_reported_by": []
     }
@@ -31,10 +21,30 @@
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-     "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+     "title": "US Senate passes export-control bill amid Nvidia concerns",
+     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
      "source": "The Guardian — World",
-     "published": "2026-12-19T17:00:41+00:00",
+     "published": "2026-12-21T00:19:42+00:00",
+     "keywords": [
+      "chip"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+     "link": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+     "source": "The Guardian — World",
+     "published": "2026-12-20T19:09:32+00:00",
+     "keywords": [
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+     "source": "The Guardian — World",
+     "published": "2026-12-20T19:07:28+00:00",
      "keywords": [
       "AI"
      ],
@@ -46,140 +56,140 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "BMKG peringatkan potensi gelombang tinggi dan banjir rob pada Minggu",
-     "link": "https://www.antaranews.com/berita/5929400/bmkg-peringatkan-potensi-gelombang-tinggi-dan-banjir-rob-pada-minggu",
+     "title": "FOTO: Bos Showroom Tewas di Rumah Enji Baskoro hingga Banjir Kepung RI",
+     "link": "https://www.cnnindonesia.com/nasional/20261220180023-22-1441142/foto-bos-showroom-tewas-di-rumah-enji-baskoro-hingga-banjir-kepung-ri",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-21T07:47:59+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Kemarin, tips mobil EV saat banjir hingga keselamatan di tempat wisata",
+     "link": "https://www.antaranews.com/berita/5930129/kemarin-tips-mobil-ev-saat-banjir-hingga-keselamatan-di-tempat-wisata",
      "source": "ANTARA News",
-     "published": "2026-12-20T06:49:59+07:00",
+     "published": "2026-12-21T07:22:53+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "DKI sepekan, banjir Jakarta hingga target Ragunan di libur Nataru",
-     "link": "https://www.antaranews.com/berita/5929397/dki-sepekan-banjir-jakarta-hingga-target-ragunan-di-libur-nataru",
+     "title": "Kemarin, prediksi banjir rob hingga erupsi Gunung Dukono",
+     "link": "https://www.antaranews.com/berita/5930123/kemarin-prediksi-banjir-rob-hingga-erupsi-gunung-dukono",
      "source": "ANTARA News",
-     "published": "2026-12-20T06:47:37+07:00",
+     "published": "2026-12-21T07:17:03+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "FOTO: Padang Pariaman Tetapkan Tanggap Darurat Banjir dan Longsor",
-     "link": "https://www.cnnindonesia.com/nasional/20261219141128-22-1440866/foto-padang-pariaman-tetapkan-tanggap-darurat-banjir-dan-longsor",
+     "title": "Rangkuman Bencana 19-20 Desember: Banjir di Mana-mana",
+     "link": "https://www.cnnindonesia.com/nasional/20261220183649-20-1441155/rangkuman-bencana-19-20-desember-banjir-di-mana-mana",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T23:20:08+07:00",
+     "published": "2026-12-21T06:25:07+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Sembilan Desa Terendam Banjir Luapan Sungai di Pidie Jaya Aceh",
-     "link": "https://www.cnnindonesia.com/nasional/20261219195648-20-1440949/sembilan-desa-terendam-banjir-luapan-sungai-di-pidie-jaya-aceh",
+     "title": "Puting Beliung Rusak 158 Rumah di Banten hingga Banjir Kepung Cianjur",
+     "link": "https://www.cnnindonesia.com/nasional/20261220202108-20-1441167/puting-beliung-rusak-158-rumah-di-banten-hingga-banjir-kepung-cianjur",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T20:25:45+07:00",
+     "published": "2026-12-20T20:31:11+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Imbas Banjir, Listrik di Blok M Hub Dipadamkan Sementara",
-     "link": "https://www.cnnindonesia.com/nasional/20261219191003-20-1440943/imbas-banjir-listrik-di-blok-m-hub-dipadamkan-sementara",
+     "title": "Banjir Terjang Blora hingga Solok: Rumah Roboh hingga Dikepung Lumpur",
+     "link": "https://www.cnnindonesia.com/nasional/20261220191229-20-1441159/banjir-terjang-blora-hingga-solok-rumah-roboh-hingga-dikepung-lumpur",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T19:15:43+07:00",
+     "published": "2026-12-20T19:44:00+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Pohon di Istana Tumbang, Timpa Pos dan Gerbang Sampai Roboh",
-     "link": "https://www.cnnindonesia.com/nasional/20261219184757-20-1440939/pohon-di-istana-tumbang-timpa-pos-dan-gerbang-sampai-roboh",
+     "title": "Banjir Bandang dan Longsor Terjang Mamasa Sulbar, 2 Desa Terisolir",
+     "link": "https://www.cnnindonesia.com/nasional/20261220181902-20-1441153/banjir-bandang-dan-longsor-terjang-mamasa-sulbar-2-desa-terisolir",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T19:08:38+07:00",
+     "published": "2026-12-20T19:05:48+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Banjir Rendam Kampus Atma Jaya Jakarta",
-     "link": "https://www.cnnindonesia.com/nasional/20261219183857-20-1440937/banjir-rendam-kampus-atma-jaya-jakarta",
+     "title": "Remaja Tenggelam saat Banjir Dayeuhkolot Bandung Ditemukan Tewas",
+     "link": "https://www.cnnindonesia.com/nasional/20261220181339-20-1441152/remaja-tenggelam-saat-banjir-dayeuhkolot-bandung-ditemukan-tewas",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T18:47:40+07:00",
+     "published": "2026-12-20T18:29:59+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Hujan Deras di Jakarta, Blok M hingga GBK Banjir",
-     "link": "https://www.cnnindonesia.com/nasional/20261219183414-24-1440935/hujan-deras-di-jakarta-blok-m-hingga-gbk-banjir",
+     "title": "Pramono Buka Suara soal Banjir Jakarta 19 Desember",
+     "link": "https://www.cnnindonesia.com/nasional/20261220171011-20-1441135/pramono-buka-suara-soal-banjir-jakarta-19-desember",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T18:44:11+07:00",
+     "published": "2026-12-20T17:52:35+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Operasi 25 Rute Transjakarta Disesuaikan Usai Terdampak Banjir",
-     "link": "https://www.cnnindonesia.com/nasional/20261219175412-20-1440925/operasi-25-rute-transjakarta-disesuaikan-usai-terdampak-banjir",
+     "title": "Banjir 1,5 Meter Masih Rendam Dayeuhkolot Bandung, 2.836 KK Terdampak",
+     "link": "https://www.cnnindonesia.com/nasional/20261220143537-20-1441098/banjir-15-meter-masih-rendam-dayeuhkolot-bandung-2836-kk-terdampak",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T18:03:44+07:00",
+     "published": "2026-12-20T14:48:37+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Jakarta Waspada Banjir Rob 19-21 Desember 2026",
-     "link": "https://www.cnnindonesia.com/nasional/20261219171845-20-1440918/jakarta-waspada-banjir-rob-19-21-desember-2026",
+     "title": "Amran Puji Pramono Tangani Banjir Jakarta",
+     "link": "https://www.cnnindonesia.com/nasional/20261220114029-20-1441060/amran-puji-pramono-tangani-banjir-jakarta",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T17:21:31+07:00",
+     "published": "2026-12-20T12:30:21+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Blok M Hub Banjir usai Hujan Deras Guyur Kawasan Jabodetabek",
-     "link": "https://www.cnnindonesia.com/nasional/20261219171131-20-1440916/blok-m-hub-banjir-usai-hujan-deras-guyur-kawasan-jabodetabek",
+     "title": "FOTO: Banjir di Kawasan Wijaya Timur Jaksel",
+     "link": "https://www.cnnindonesia.com/nasional/20261220092500-22-1441012/foto-banjir-di-kawasan-wijaya-timur-jaksel",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T17:17:11+07:00",
+     "published": "2026-12-20T10:55:00+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Nataru di Jatim, Waspadai 96 Titik Banjir dan 51 Titik Longsor",
-     "link": "https://www.cnnindonesia.com/nasional/20261219101423-20-1440770/nataru-di-jatim-waspadai-96-titik-banjir-dan-51-titik-longsor",
+     "title": "Menteri Dody Perintahkan Pengamanan Titik Rawan Bencana Jelang Nataru",
+     "link": "https://www.cnnindonesia.com/nasional/20261220102910-25-1441037/menteri-dody-perintahkan-pengamanan-titik-rawan-bencana-jelang-nataru",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T17:00:37+07:00",
+     "published": "2026-12-20T10:50:44+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Gubernur DKI Percepat Revitalisasi Pasar Minggu, Tetapkan 3 Prioritas",
-     "link": "https://www.cnnindonesia.com/nasional/20261219110051-25-1440793/gubernur-dki-percepat-revitalisasi-pasar-minggu-tetapkan-3-prioritas",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T11:20:51+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "FOTO: Banjir Kembali Rendam Perumahan Villa Nusa Indah 1 Bogor",
-     "link": "https://www.cnnindonesia.com/nasional/20261219095516-22-1440757/foto-banjir-kembali-rendam-perumahan-villa-nusa-indah-1-bogor",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-19T10:20:10+07:00",
+     "title": "Warga Waswas Banjir Pasca Kebakaran Hutan dan Lahan",
+     "link": "https://mongabay.co.id/2026/12/20/warga-waswas-banjir-pasca-kebakaran-hutan-dan-lahan/",
+     "source": "Mongabay Indonesia",
+     "published": null,
      "keywords": [
       "banjir"
      ],
