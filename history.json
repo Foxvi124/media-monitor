@@ -1892,6 +1892,21 @@
     "AI": 2,
     "banjir": 14
    }
+  },
+  {
+   "date": "2026-12-22",
+   "topics": {
+    "Pertambangan & Hilirisasi": 1,
+    "Teknologi & AI": 1,
+    "Lingkungan & Iklim": 2
+   },
+   "keywords": {
+    "tambang": 1,
+    "AI": 1,
+    "chip": 1,
+    "banjir": 1,
+    "iklim": 1
+   }
   }
  ]
 }
