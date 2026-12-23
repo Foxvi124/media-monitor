@@ -1,15 +1,5 @@
 {
  "seen": {
-  "https://www.bbc.com/indonesia/articles/cq2e8mvnpv9ro?at_medium=RSS&at_campaign=rss": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.bbc.com/indonesia/articles/ckp80ej942z6o?at_medium=RSS&at_campaign=rss": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.cnnindonesia.com/nasional/20261201141910-12-1433673/warga-aceh-korban-banjir-2025-gugat-pemerintah-ke-ptun-jakarta": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.cnnindonesia.com/nasional/20261201092102-12-1433525/yusril-respons-soal-dugaan-bos-nikel-arif-kurniawan-aktor-makar": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.cnnindonesia.com/nasional/20261130195141-32-1433420/yusril-sebut-dugaan-makar-terkait-penertiban-tambang-dan-hutan-liar": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.cnnindonesia.com/nasional/20261130150515-25-1433261/pemerintah-pusat-dan-daerah-antisipasi-banjir-longsor-akhir-tahun": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.cnnindonesia.com/nasional/20261130140212-20-1433222/antisipasi-banjir-pemprov-jakarta-lakukan-pengerukan-siagakan-pompa": "2026-12-01T10:25:31.921163+00:00",
-  "https://mongabay.co.id/short-article/2026/12/solusi-adaptasi-krisis-iklim-bagi-kelompok-rentan/": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack": "2026-12-01T10:25:31.921163+00:00",
-  "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates": "2026-12-01T10:25:31.921163+00:00",
   "https://www.antaranews.com/berita/5895067/dewan-pengawas-lembaga-hadis-raja-salman-sepakati-bentuk-ditjen-ai": "2026-12-02T17:15:46.530647+00:00",
   "https://www.antaranews.com/berita/5895063/nilai-industri-ai-inti-china-tembus-12-triliun-yuan": "2026-12-02T17:15:46.530647+00:00",
   "https://www.antaranews.com/video/5894955/indonesia-perkuat-hilirisasi-lada-tambah-nilai-jual-ke-kancah-global": "2026-12-02T17:15:46.530647+00:00",
@@ -184,16 +174,21 @@
   "https://www.antaranews.com/berita/5932013/plts-untuk-tanah-papua": "2026-12-22T03:02:59.334303+00:00",
   "https://www.cnnindonesia.com/nasional/20261222080332-22-1441661/foto-hujan-deras-picu-banjir-di-enam-kecamatan-pandeglang-banten": "2026-12-22T03:02:59.334303+00:00",
   "https://mongabay.co.id/2026/12/21/bagaimana-peluang-dana-loss-and-damage-untuk-kebakaran-hutan-dan-lahan/": "2026-12-22T03:02:59.334303+00:00",
-  "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates": "2026-12-22T03:02:59.334303+00:00"
+  "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates": "2026-12-22T03:02:59.334303+00:00",
+  "https://www.antaranews.com/berita/5933765/banjir-landa-tiga-kecamatan-di-kabupaten-pamekasan": "2026-12-23T01:58:00.533274+00:00",
+  "https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan": "2026-12-23T01:58:00.533274+00:00",
+  "https://www.cnnindonesia.com/nasional/20261222170843-25-1441953/kementerian-pu-percepat-penanganan-longsor-di-jalan-nasional-sumatra": "2026-12-23T01:58:00.533274+00:00",
+  "https://www.cnnindonesia.com/nasional/20261222171848-25-1441957/nataru-kemenpu-mitigasi-banjir-di-km-38-dan-km-50-tol-tangerang-merak": "2026-12-23T01:58:00.533274+00:00",
+  "https://www.cnnindonesia.com/nasional/20261222153646-20-1441885/6-desa-masih-terisolir-aceh-tengah-perpanjang-status-tanggap-darurat": "2026-12-23T01:58:00.533274+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 143,
+  "detikcom": 144,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 143,
+  "The Conversation Indonesia": 144,
   "The Guardian — World": 0
  }
 }

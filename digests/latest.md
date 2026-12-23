@@ -1,23 +1,22 @@
-# 📰 Digest Media — 2026-12-22
+# 📰 Digest Media — 2026-12-23
 
-_4 berita cocok · 196 artikel dipindai dari 6 feed · dibuat 22 Dec 2026 10:02 WIB_
-
-## Pertambangan & Hilirisasi (1) →
-
-- **[PLTS untuk Tanah Papua](https://www.antaranews.com/berita/5932013/plts-untuk-tanah-papua)** — ANTARA News · 22 Dec 08:18 WIB · kata kunci: **tambang**
-  > Tanah Papua tidak hanya kaya akan sumber daya alam berupa **tambang** dan mineral. Sinar mataharinya pun berpotensi besar ...
+_5 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 23 Dec 2026 08:58 WIB_
 
 ## Teknologi & AI (1) ↓
 
-- 🔥 **[US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened](https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates)** — The Guardian — World · 22 Dec 07:59 WIB · kata kunci: **AI**, **chip**
-  > This live blog is now closed. House passes export-control bill in emphatic rebuke to Trump Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access…
+- **[Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan](https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan)** — CNN Indonesia — Nasional · 23 Dec 01:10 WIB · kata kunci: **kecerdasan buatan**
+  > Anggota Komisi I DPR berharap RUU **Kecerdasan Buatan** bisa segera dibahas dan disahkan. RUU ini hanya masuk Prolegnas jangka menengah sampai 2029.
 
-## Lingkungan & Iklim (2) ↓
+## Lingkungan & Iklim (4) ↓
 
-- **[FOTO: Hujan Deras Picu Banjir di Enam Kecamatan Pandeglang Banten](https://www.cnnindonesia.com/nasional/20261222080332-22-1441661/foto-hujan-deras-picu-banjir-di-enam-kecamatan-pandeglang-banten)** — CNN Indonesia — Nasional · 22 Dec 08:35 WIB · kata kunci: **banjir**
-  > Hujan deras yang mengguyur Kabupaten Pandeglang, Banten, memicu **banjir** di enam kecamatan.
-- **[Bagaimana Peluang Dana Loss and Damage untuk Kebakaran Hutan dan Lahan?](https://mongabay.co.id/2026/12/21/bagaimana-peluang-dana-loss-and-damage-untuk-kebakaran-hutan-dan-lahan/)** — Mongabay Indonesia · kata kunci: **iklim**
-  > Pendanaan **iklim** kehilangan dan kerusakan (loss and damage) berpeluang untuk kebakaran hutan dan lahan (karhutla). Meski manusia jadi pemicunya, tetapi krisis **iklim** memiliki andil memperparah bencana itu. Riko Wahyudi, Pe…
+- **[Banjir landa tiga kecamatan di Kabupaten Pamekasan](https://www.antaranews.com/berita/5933765/banjir-landa-tiga-kecamatan-di-kabupaten-pamekasan)** — ANTARA News · 23 Dec 07:41 WIB · kata kunci: **banjir**
+  > Hujan deras yang terjadi dalam dua hari terakhir ini menyebabkan **banjir** di tiga kecamatan di Kabupaten Pamekasan, Jawa ...
+- **[Kementerian PU Percepat Penanganan Longsor di Jalan Nasional Sumatra](https://www.cnnindonesia.com/nasional/20261222170843-25-1441953/kementerian-pu-percepat-penanganan-longsor-di-jalan-nasional-sumatra)** — CNN Indonesia — Nasional · 22 Dec 17:42 WIB · kata kunci: **banjir**
+  > Kementerian PU percepat penanganan longsor dan **banjir** di Sumatra jelang Nataru, personel dan alat berat disiagakan untuk jaga akses jalan nasional.
+- **[Nataru, KemenPU Mitigasi Banjir di KM 38 dan KM 50 Tol Tangerang-Merak](https://www.cnnindonesia.com/nasional/20261222171848-25-1441957/nataru-kemenpu-mitigasi-banjir-di-km-38-dan-km-50-tol-tangerang-merak)** — CNN Indonesia — Nasional · 22 Dec 17:24 WIB · kata kunci: **banjir**
+  > Kementerian PU memastikan kelancaran perjalanan masyarakat selama libur Nataru 2026 lewat upaya pengendalian **banjir** di sejumlah titik Jalan Tol Tangerang-Merak.
+- **[6 Desa Masih Terisolir, Aceh Tengah Perpanjang Status Tanggap Darurat](https://www.cnnindonesia.com/nasional/20261222153646-20-1441885/6-desa-masih-terisolir-aceh-tengah-perpanjang-status-tanggap-darurat)** — CNN Indonesia — Nasional · 22 Dec 15:44 WIB · kata kunci: **banjir**
+  > Pemerintah Aceh Tengah perpanjang status tanggap darurat bencana **banjir** dan longsor selama 14 hari. Enam desa masih terisolasi, penanganan intensif diperlukan.
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)

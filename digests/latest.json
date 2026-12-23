@@ -1,33 +1,17 @@
 {
- "date": "2026-12-22",
- "generated_at": "22 Dec 2026 10:02 WIB",
+ "date": "2026-12-23",
+ "generated_at": "23 Dec 2026 08:58 WIB",
  "topics": [
-  {
-   "name": "Pertambangan & Hilirisasi",
-   "items": [
-    {
-     "title": "PLTS untuk Tanah Papua",
-     "link": "https://www.antaranews.com/berita/5932013/plts-untuk-tanah-papua",
-     "source": "ANTARA News",
-     "published": "2026-12-22T08:18:02+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    }
-   ]
-  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-     "source": "The Guardian — World",
-     "published": "2026-12-22T00:59:17+00:00",
+     "title": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
+     "link": "https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-23T01:10:34+07:00",
      "keywords": [
-      "AI",
-      "chip"
+      "kecerdasan buatan"
      ],
      "also_reported_by": []
     }
@@ -37,22 +21,42 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "FOTO: Hujan Deras Picu Banjir di Enam Kecamatan Pandeglang Banten",
-     "link": "https://www.cnnindonesia.com/nasional/20261222080332-22-1441661/foto-hujan-deras-picu-banjir-di-enam-kecamatan-pandeglang-banten",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-22T08:35:41+07:00",
+     "title": "Banjir landa tiga kecamatan di Kabupaten Pamekasan",
+     "link": "https://www.antaranews.com/berita/5933765/banjir-landa-tiga-kecamatan-di-kabupaten-pamekasan",
+     "source": "ANTARA News",
+     "published": "2026-12-23T07:41:40+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Bagaimana Peluang Dana Loss and Damage untuk Kebakaran Hutan dan Lahan?",
-     "link": "https://mongabay.co.id/2026/12/21/bagaimana-peluang-dana-loss-and-damage-untuk-kebakaran-hutan-dan-lahan/",
-     "source": "Mongabay Indonesia",
-     "published": null,
+     "title": "Kementerian PU Percepat Penanganan Longsor di Jalan Nasional Sumatra",
+     "link": "https://www.cnnindonesia.com/nasional/20261222170843-25-1441953/kementerian-pu-percepat-penanganan-longsor-di-jalan-nasional-sumatra",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-22T17:42:30+07:00",
      "keywords": [
-      "iklim"
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Nataru, KemenPU Mitigasi Banjir di KM 38 dan KM 50 Tol Tangerang-Merak",
+     "link": "https://www.cnnindonesia.com/nasional/20261222171848-25-1441957/nataru-kemenpu-mitigasi-banjir-di-km-38-dan-km-50-tol-tangerang-merak",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-22T17:24:58+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "6 Desa Masih Terisolir, Aceh Tengah Perpanjang Status Tanggap Darurat",
+     "link": "https://www.cnnindonesia.com/nasional/20261222153646-20-1441885/6-desa-masih-terisolir-aceh-tengah-perpanjang-status-tanggap-darurat",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-22T15:44:39+07:00",
+     "keywords": [
+      "banjir"
      ],
      "also_reported_by": []
     }
