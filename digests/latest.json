@@ -1,17 +1,27 @@
 {
- "date": "2026-12-23",
- "generated_at": "23 Dec 2026 08:58 WIB",
+ "date": "2026-12-24",
+ "generated_at": "24 Dec 2026 09:16 WIB",
  "topics": [
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
-     "link": "https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-23T01:10:34+07:00",
+     "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
+     "link": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+     "source": "The Guardian — World",
+     "published": "2026-12-23T18:00:38+00:00",
      "keywords": [
-      "kecerdasan buatan"
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+     "source": "The Guardian — World",
+     "published": "2026-12-23T17:14:53+00:00",
+     "keywords": [
+      "AI"
      ],
      "also_reported_by": []
     }
@@ -21,40 +31,30 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Banjir landa tiga kecamatan di Kabupaten Pamekasan",
-     "link": "https://www.antaranews.com/berita/5933765/banjir-landa-tiga-kecamatan-di-kabupaten-pamekasan",
+     "title": "Kampanye Garden of Europe Soroti Cara Apel dan Kiwi Eropa Tetap Segar di Iklim Hangat Indonesia",
+     "link": "https://www.antaranews.com/berita/5935466/kampanye-garden-of-europe-soroti-cara-apel-dan-kiwi-eropa-tetap-segar-di-iklim-hangat-indonesia",
      "source": "ANTARA News",
-     "published": "2026-12-23T07:41:40+07:00",
+     "published": "2026-12-24T06:04:29+07:00",
+     "keywords": [
+      "iklim"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Tito: Normalisasi 137 Sungai Pascabencana Sumatera Terus Dikejar",
+     "link": "https://www.cnnindonesia.com/nasional/20261223143518-20-1442308/tito-normalisasi-137-sungai-pascabencana-sumatera-terus-dikejar",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2026-12-23T14:38:03+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Kementerian PU Percepat Penanganan Longsor di Jalan Nasional Sumatra",
-     "link": "https://www.cnnindonesia.com/nasional/20261222170843-25-1441953/kementerian-pu-percepat-penanganan-longsor-di-jalan-nasional-sumatra",
+     "title": "Banjir Kepung 3 Kecamatan di Pamekasan Jawa Timur",
+     "link": "https://www.cnnindonesia.com/nasional/20261223101359-12-1442138/banjir-kepung-3-kecamatan-di-pamekasan-jawa-timur",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-22T17:42:30+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Nataru, KemenPU Mitigasi Banjir di KM 38 dan KM 50 Tol Tangerang-Merak",
-     "link": "https://www.cnnindonesia.com/nasional/20261222171848-25-1441957/nataru-kemenpu-mitigasi-banjir-di-km-38-dan-km-50-tol-tangerang-merak",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-22T17:24:58+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "6 Desa Masih Terisolir, Aceh Tengah Perpanjang Status Tanggap Darurat",
-     "link": "https://www.cnnindonesia.com/nasional/20261222153646-20-1441885/6-desa-masih-terisolir-aceh-tengah-perpanjang-status-tanggap-darurat",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-22T15:44:39+07:00",
+     "published": "2026-12-23T11:32:17+07:00",
      "keywords": [
       "banjir"
      ],
