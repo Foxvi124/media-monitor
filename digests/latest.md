@@ -1,22 +1,30 @@
-# 📰 Digest Media — 2026-12-24
+# 📰 Digest Media — 2026-12-25
 
-_5 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 24 Dec 2026 09:16 WIB_
+_9 berita cocok · 287 artikel dipindai dari 6 feed · dibuat 25 Dec 2026 09:11 WIB_
 
-## Teknologi & AI (2) →
+## Teknologi & AI (3) ↑
 
-- **[More than 100 MPs earn total of £8m from second jobs and freelance work](https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m)** — The Guardian — World · 24 Dec 01:00 WIB · kata kunci: **AI**
-  > Campaigners push for curbs on outside income as senior Tories shown to be among big earners More than 100 MPs brought in a total of £8m of earnings from second jobs and freelance work this year, with some of Kemi Badenoc…
-- **[China reportedly considering rare earth export ban after US curbs on AI chips](https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips)** — The Guardian — World · 24 Dec 00:14 WIB · kata kunci: **AI**
-  > Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright…
+- 🔥 **[Trump says he will approve crackdown on Chinese access to advanced AI chips](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)** — The Guardian — World · 25 Dec 07:33 WIB · kata kunci: **AI**, **chip**
+  > President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive America…
+- **[‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight](https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai)** — The Guardian — World · 25 Dec 01:55 WIB · kata kunci: **AI**
+  > Altman says US would benefit from ‘clear direction from the federal government’ as **AI** development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligenc…
+- **[Dutch court bans sale of Meta smart glasses over personal privacy concerns](https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)** — The Guardian — World · 24 Dec 21:01 WIB · kata kunci: **AI**
+  > Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying t…
 
-## Lingkungan & Iklim (3) ↓
+## Lingkungan & Iklim (6) →
 
-- **[Kampanye Garden of Europe Soroti Cara Apel dan Kiwi Eropa Tetap Segar di Iklim Hangat Indonesia](https://www.antaranews.com/berita/5935466/kampanye-garden-of-europe-soroti-cara-apel-dan-kiwi-eropa-tetap-segar-di-iklim-hangat-indonesia)** — ANTARA News · 24 Dec 06:04 WIB · kata kunci: **iklim**
-  > - Kampanye Garden of Europe yang didanai bersama oleh Uni Eropa kini telah memasuki tahun ketiga. Kampanye ini ...
-- **[Tito: Normalisasi 137 Sungai Pascabencana Sumatera Terus Dikejar](https://www.cnnindonesia.com/nasional/20261223143518-20-1442308/tito-normalisasi-137-sungai-pascabencana-sumatera-terus-dikejar)** — CNN Indonesia — Nasional · 23 Dec 14:38 WIB · kata kunci: **banjir**
-  > Mendagri Tito Karnavian melaporkan penanganan 94 dari 137 sungai pascabencana Sumatera. Sabo dam dibangun untuk mencegah **banjir** dan sedimentasi.
-- **[Banjir Kepung 3 Kecamatan di Pamekasan Jawa Timur](https://www.cnnindonesia.com/nasional/20261223101359-12-1442138/banjir-kepung-3-kecamatan-di-pamekasan-jawa-timur)** — CNN Indonesia — Nasional · 23 Dec 11:32 WIB · kata kunci: **banjir**
-  > Hujan deras di Pamekasan menyebabkan **banjir** di tiga kecamatan, menggenangi ratusan rumah.
+- **[Banjir mengusik libur akhir tahun](https://www.antaranews.com/berita/5936807/banjir-mengusik-libur-akhir-tahun)** — ANTARA News · 25 Dec 08:55 WIB · kata kunci: **banjir**
+  > Libur Natal dan Tahun Baru semestinya menjadi ruang berkumpul bersama keluarga, beribadah, berwisata, atau menikmati ...
+- **[Jelang Nataru, Jambi Direndam Banjir](https://www.cnnindonesia.com/nasional/20261224094807-24-1442567/jelang-nataru-jambi-direndam-banjir)** — CNN Indonesia — Nasional · 24 Dec 19:26 WIB · kata kunci: **banjir**
+  > Ribuan warga terdampak usai ratusan rumah terendam **banjir** di Provinsi Jambi usai hujan dengan intensitas tinggi turun pada Sabtu-Minggu, 19-20 Desember, lalu.
+- **[Banjir Kepung Sidoarjo, 1.924 KK Terdampak di Empat Kecamatan](https://www.cnnindonesia.com/nasional/20261224182638-20-1442744/banjir-kepung-sidoarjo-1924-kk-terdampak-di-empat-kecamatan)** — CNN Indonesia — Nasional · 24 Dec 19:17 WIB · kata kunci: **banjir**
+  > Sejumlah daerah di Kabupaten Sidoarjo, Jawa Timur, dikepung **banjir** sejak Jumat (18/12) sore, dan terus meluas ke beberapa wilayah lain hingga Kamis (24/12).
+- **[FOTO: Banjir Rendam 6 Desa di Sidoarjo](https://www.cnnindonesia.com/nasional/20261224165819-22-1442710/foto-banjir-rendam-6-desa-di-sidoarjo)** — CNN Indonesia — Nasional · 24 Dec 18:39 WIB · kata kunci: **banjir**
+  > Sekitar 4.496 rumah dan 13.148 jiwa terdampak **banjir** dengan ketinggian air berkisar antara 20-75 sentimeter di Sidoarjo.
+- **[Pramono: Jakarta Utara Dilanda Banjir Rob Hari Ini](https://www.cnnindonesia.com/nasional/20261224165709-20-1442709/pramono-jakarta-utara-dilanda-banjir-rob-hari-ini)** — CNN Indonesia — Nasional · 24 Dec 17:02 WIB · kata kunci: **banjir**
+  > Gubernur Pramono Anung mengungkap sejumlah wilayah Jakut dilanda **banjir** rob dari pagi hingga sore hari ini. Pemprov siapkan 2.000 pompa untuk penanganan.
+- **[Banjir Rendam Gereja di Sidoarjo, Perayaan Natal Ditunda](https://www.cnnindonesia.com/nasional/20261224164928-20-1442707/banjir-rendam-gereja-di-sidoarjo-perayaan-natal-ditunda)** — CNN Indonesia — Nasional · 24 Dec 16:56 WIB · kata kunci: **banjir**
+  > **Banjir** di Sidoarjo memaksa Gereja Pantekosta Pusat Surabaya menunda perayaan Natal. Ruang ibadah terendam, dan pengurus berharap genangan segera surut.
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)
