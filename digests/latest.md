@@ -1,30 +1,26 @@
-# 📰 Digest Media — 2026-12-25
+# 📰 Digest Media — 2026-12-26
 
-_9 berita cocok · 287 artikel dipindai dari 6 feed · dibuat 25 Dec 2026 09:11 WIB_
+_7 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 26 Dec 2026 09:02 WIB_
 
-## Teknologi & AI (3) ↑
+## Teknologi & AI (4) ↑
 
-- 🔥 **[Trump says he will approve crackdown on Chinese access to advanced AI chips](https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military)** — The Guardian — World · 25 Dec 07:33 WIB · kata kunci: **AI**, **chip**
-  > President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive America…
-- **[‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight](https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai)** — The Guardian — World · 25 Dec 01:55 WIB · kata kunci: **AI**
-  > Altman says US would benefit from ‘clear direction from the federal government’ as **AI** development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligenc…
-- **[Dutch court bans sale of Meta smart glasses over personal privacy concerns](https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)** — The Guardian — World · 24 Dec 21:01 WIB · kata kunci: **AI**
-  > Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying t…
+- **[AI semakin gila!](https://www.antaranews.com/berita/5937722/ai-semakin-gila)** — ANTARA News · 26 Dec 06:59 WIB · kata kunci: **AI**
+  > Gila. Kata itu biasanya lolos begitu saja dari mulut orang yang sedang menonton video demonstrasi akal imitasi (**AI**) di ...
+- **[King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity)** — The Guardian — World · 25 Dec 22:10 WIB · kata kunci: **AI**
+  > Charles says **AI** has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also fo…
+- **[Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message](https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message)** — The Guardian — World · 25 Dec 21:57 WIB · kata kunci: **AI**
+  > Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated wit…
+- **[From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil](https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil)** — The Guardian — World · 25 Dec 21:00 WIB · kata kunci: **AI**
+  > Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally…
 
-## Lingkungan & Iklim (6) →
+## Lingkungan & Iklim (3) ↓
 
-- **[Banjir mengusik libur akhir tahun](https://www.antaranews.com/berita/5936807/banjir-mengusik-libur-akhir-tahun)** — ANTARA News · 25 Dec 08:55 WIB · kata kunci: **banjir**
-  > Libur Natal dan Tahun Baru semestinya menjadi ruang berkumpul bersama keluarga, beribadah, berwisata, atau menikmati ...
-- **[Jelang Nataru, Jambi Direndam Banjir](https://www.cnnindonesia.com/nasional/20261224094807-24-1442567/jelang-nataru-jambi-direndam-banjir)** — CNN Indonesia — Nasional · 24 Dec 19:26 WIB · kata kunci: **banjir**
-  > Ribuan warga terdampak usai ratusan rumah terendam **banjir** di Provinsi Jambi usai hujan dengan intensitas tinggi turun pada Sabtu-Minggu, 19-20 Desember, lalu.
-- **[Banjir Kepung Sidoarjo, 1.924 KK Terdampak di Empat Kecamatan](https://www.cnnindonesia.com/nasional/20261224182638-20-1442744/banjir-kepung-sidoarjo-1924-kk-terdampak-di-empat-kecamatan)** — CNN Indonesia — Nasional · 24 Dec 19:17 WIB · kata kunci: **banjir**
-  > Sejumlah daerah di Kabupaten Sidoarjo, Jawa Timur, dikepung **banjir** sejak Jumat (18/12) sore, dan terus meluas ke beberapa wilayah lain hingga Kamis (24/12).
-- **[FOTO: Banjir Rendam 6 Desa di Sidoarjo](https://www.cnnindonesia.com/nasional/20261224165819-22-1442710/foto-banjir-rendam-6-desa-di-sidoarjo)** — CNN Indonesia — Nasional · 24 Dec 18:39 WIB · kata kunci: **banjir**
-  > Sekitar 4.496 rumah dan 13.148 jiwa terdampak **banjir** dengan ketinggian air berkisar antara 20-75 sentimeter di Sidoarjo.
-- **[Pramono: Jakarta Utara Dilanda Banjir Rob Hari Ini](https://www.cnnindonesia.com/nasional/20261224165709-20-1442709/pramono-jakarta-utara-dilanda-banjir-rob-hari-ini)** — CNN Indonesia — Nasional · 24 Dec 17:02 WIB · kata kunci: **banjir**
-  > Gubernur Pramono Anung mengungkap sejumlah wilayah Jakut dilanda **banjir** rob dari pagi hingga sore hari ini. Pemprov siapkan 2.000 pompa untuk penanganan.
-- **[Banjir Rendam Gereja di Sidoarjo, Perayaan Natal Ditunda](https://www.cnnindonesia.com/nasional/20261224164928-20-1442707/banjir-rendam-gereja-di-sidoarjo-perayaan-natal-ditunda)** — CNN Indonesia — Nasional · 24 Dec 16:56 WIB · kata kunci: **banjir**
-  > **Banjir** di Sidoarjo memaksa Gereja Pantekosta Pusat Surabaya menunda perayaan Natal. Ruang ibadah terendam, dan pengurus berharap genangan segera surut.
+- **[Protes Banjir Sepekan Tak Surut, Warga Sidoarjo Mancing Lele di Jalan](https://www.cnnindonesia.com/nasional/20261225145020-20-1442916/protes-banjir-sepekan-tak-surut-warga-sidoarjo-mancing-lele-di-jalan)** — CNN Indonesia — Nasional · 25 Dec 16:50 WIB · kata kunci: **banjir**
+  > Warga Bungurasih Timur, Sidoarjo, protes **banjir** dengan memancing di jalan. Mereka berharap solusi dari pemerintah untuk mengatasi genangan yang berkepanjangan.
+- **[Sidoarjo Sepekan Dikepung Banjir, Khofifah Kebut Normalisasi dan Bozem](https://www.cnnindonesia.com/nasional/20261225113738-20-1442868/sidoarjo-sepekan-dikepung-banjir-khofifah-kebut-normalisasi-dan-bozem)** — CNN Indonesia — Nasional · 25 Dec 13:25 WIB · kata kunci: **banjir**
+  > Pemprov Jatim bersama BBWS Brantas percepat penanganan **banjir** di Sidoarjo dengan pengerukan sungai dan rencana pembangunan bozem di Semampir.
+- **[Li Claudia Sampaikan Empati kepada Warga Kampung Aceh, Ajak Masyarakat Bersama Jaga Batam](https://nasional.tempo.co/read/2126318/li-claudia-sampaikan-empati-kepada-warga-kampung-aceh-ajak-masyarakat-bersama-jaga-batam)** — Tempo — Nasional · 25 Dec 09:40 WIB · kata kunci: **iklim**
+  > Li Claudia menyampaikan empati kepada warga Kampung Aceh dan mengajak masyarakat menjaga keharmonisan serta **iklim** positif Batam.
 
 ---
 ⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)
