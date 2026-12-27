@@ -1,45 +1,40 @@
 {
- "date": "2026-12-26",
- "generated_at": "26 Dec 2026 09:02 WIB",
+ "date": "2026-12-27",
+ "generated_at": "27 Dec 2026 08:12 WIB",
  "topics": [
+  {
+   "name": "Pertambangan & Hilirisasi",
+   "items": [
+    {
+     "title": "Agar nikel Indonesia diserap pasar kendaraan listrik",
+     "link": "https://www.antaranews.com/berita/5938487/agar-nikel-indonesia-diserap-pasar-kendaraan-listrik",
+     "source": "ANTARA News",
+     "published": "2026-12-27T08:10:30+07:00",
+     "keywords": [
+      "nikel"
+     ],
+     "also_reported_by": []
+    }
+   ]
+  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "AI semakin gila!",
-     "link": "https://www.antaranews.com/berita/5937722/ai-semakin-gila",
-     "source": "ANTARA News",
-     "published": "2026-12-26T06:59:16+07:00",
+     "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+     "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+     "source": "The Guardian — World",
+     "published": "2026-12-26T13:00:23+00:00",
      "keywords": [
       "AI"
      ],
      "also_reported_by": []
     },
     {
-     "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+     "title": "Western public opinion towards AI defined by distrust, survey finds",
+     "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
      "source": "The Guardian — World",
-     "published": "2026-12-25T15:10:36+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-     "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-     "source": "The Guardian — World",
-     "published": "2026-12-25T14:57:53+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-     "source": "The Guardian — World",
-     "published": "2026-12-25T14:00:54+00:00",
+     "published": "2026-12-26T08:08:11+00:00",
      "keywords": [
       "AI"
      ],
@@ -51,32 +46,12 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Protes Banjir Sepekan Tak Surut, Warga Sidoarjo Mancing Lele di Jalan",
-     "link": "https://www.cnnindonesia.com/nasional/20261225145020-20-1442916/protes-banjir-sepekan-tak-surut-warga-sidoarjo-mancing-lele-di-jalan",
+     "title": "FOTO: Petani Lima Puluh Kota Berjibaku Amankan Hasil Tani dari Banjir",
+     "link": "https://www.cnnindonesia.com/nasional/20261222181227-22-1441978/foto-petani-lima-puluh-kota-berjibaku-amankan-hasil-tani-dari-banjir",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-25T16:50:38+07:00",
+     "published": "2026-12-26T17:40:42+07:00",
      "keywords": [
       "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Sidoarjo Sepekan Dikepung Banjir, Khofifah Kebut Normalisasi dan Bozem",
-     "link": "https://www.cnnindonesia.com/nasional/20261225113738-20-1442868/sidoarjo-sepekan-dikepung-banjir-khofifah-kebut-normalisasi-dan-bozem",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-25T13:25:38+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Li Claudia Sampaikan Empati kepada Warga Kampung Aceh, Ajak Masyarakat Bersama Jaga Batam",
-     "link": "https://nasional.tempo.co/read/2126318/li-claudia-sampaikan-empati-kepada-warga-kampung-aceh-ajak-masyarakat-bersama-jaga-batam",
-     "source": "Tempo — Nasional",
-     "published": "2026-12-25T09:40:30+07:00",
-     "keywords": [
-      "iklim"
      ],
      "also_reported_by": []
     }
@@ -111,8 +86,8 @@
   },
   {
    "name": "Mongabay Indonesia",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   {
    "name": "The Conversation Indonesia",

@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5900211/mengenal-faktor-yang-memengaruhi-pergerakan-saham-bumi": "2026-12-05T03:21:52.000227+00:00",
-  "https://mongabay.co.id/2026/12/04/belasan-orang-tewas-akibat-longsor-tambang-emas-ilegal-di-pongkor-pembiaran-sejak-lama/": "2026-12-05T03:21:52.000227+00:00",
-  "https://mongabay.co.id/2026/12/04/opini-meretas-hasil-cop31-turki-ke-aksi-iklim-indonesia/": "2026-12-05T03:21:52.000227+00:00",
   "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning": "2026-12-06T02:59:19.712865+00:00",
   "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation": "2026-12-06T02:59:19.712865+00:00",
   "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards": "2026-12-06T02:59:19.712865+00:00",
@@ -178,16 +175,20 @@
   "https://nasional.tempo.co/read/2126318/li-claudia-sampaikan-empati-kepada-warga-kampung-aceh-ajak-masyarakat-bersama-jaga-batam": "2026-12-26T02:02:52.430870+00:00",
   "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil": "2026-12-26T02:02:52.430870+00:00",
   "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message": "2026-12-26T02:02:52.430870+00:00",
-  "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity": "2026-12-26T02:02:52.430870+00:00"
+  "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity": "2026-12-26T02:02:52.430870+00:00",
+  "https://www.antaranews.com/berita/5938487/agar-nikel-indonesia-diserap-pasar-kendaraan-listrik": "2026-12-27T01:12:59.185509+00:00",
+  "https://www.cnnindonesia.com/nasional/20261222181227-22-1441978/foto-petani-lima-puluh-kota-berjibaku-amankan-hasil-tani-dari-banjir": "2026-12-27T01:12:59.185509+00:00",
+  "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds": "2026-12-27T01:12:59.185509+00:00",
+  "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy": "2026-12-27T01:12:59.185509+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 147,
-  "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 147,
+  "detikcom": 148,
+  "Mongabay Indonesia": 1,
+  "The Conversation Indonesia": 148,
   "The Guardian — World": 0
  }
 }
