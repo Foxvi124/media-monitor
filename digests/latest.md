@@ -1,25 +1,17 @@
-# 📰 Digest Media — 2026-12-27
+# 📰 Digest Media — 2026-12-28
 
-_4 berita cocok · 266 artikel dipindai dari 5 feed · dibuat 27 Dec 2026 08:12 WIB_
+_3 berita cocok · 286 artikel dipindai dari 6 feed · dibuat 28 Dec 2026 08:57 WIB_
 
-## Pertambangan & Hilirisasi (1) ↑
+## Lingkungan & Iklim (3) ↓
 
-- **[Agar nikel Indonesia diserap pasar kendaraan listrik](https://www.antaranews.com/berita/5938487/agar-nikel-indonesia-diserap-pasar-kendaraan-listrik)** — ANTARA News · 27 Dec 08:10 WIB · kata kunci: **nikel**
-  > Ada ironi yang melampaui ambisi ketika Indonesia ingin menjadi pemain utama industri baterai dunia dengan mengandalkan ...
-
-## Teknologi & AI (2) →
-
-- **[If AI is so good, why is no one using it? | Eduardo Porter](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)** — The Guardian — World · 26 Dec 20:00 WIB · kata kunci: **AI**
-  > Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakne…
-- **[Western public opinion towards AI defined by distrust, survey finds](https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds)** — The Guardian — World · 26 Dec 15:08 WIB · kata kunci: **AI**
-  > Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the co…
-
-## Lingkungan & Iklim (1) ↓
-
-- **[FOTO: Petani Lima Puluh Kota Berjibaku Amankan Hasil Tani dari Banjir](https://www.cnnindonesia.com/nasional/20261222181227-22-1441978/foto-petani-lima-puluh-kota-berjibaku-amankan-hasil-tani-dari-banjir)** — CNN Indonesia — Nasional · 26 Dec 17:40 WIB · kata kunci: **banjir**
-  > Data sementara BPBD hingga Minggu (20/12) mencatat 973,75 hektare lahan pertanian terdampak **banjir** dan longsor di Lima Puluh Kota.
+- **[Banjir Kepung Surabaya Minggu Malam](https://www.cnnindonesia.com/nasional/20261228075520-20-1443480/banjir-kepung-surabaya-minggu-malam)** — CNN Indonesia — Nasional · 28 Dec 08:15 WIB · kata kunci: **banjir**
+  > Sebagian titik di Kota Surabaya terendam **banjir** pada Minggu (27/12) malam. Sejumlah perjalanan kereta dan aktivitas warga terganggu.
+- **[Ketika kawasan rawan banjir menyusut](https://www.antaranews.com/berita/5939219/ketika-kawasan-rawan-banjir-menyusut)** — ANTARA News · 28 Dec 06:57 WIB · kata kunci: **banjir**
+  > Hujan adalah bagian dari siklus alam yang tidak mungkin dihentikan. Namun, genangan yang berulang di kawasan perkotaan ...
+- **[Mengapa Bencana di Sumatera Barat Terus Berulang?](https://mongabay.co.id/2026/12/26/mengapa-bencana-di-sumatera-barat-terus-berulang/)** — Mongabay Indonesia · kata kunci: **banjir**
+  > Tiga orang meninggal dunia dan ribuan keluarga terdampak **banjir** yang melanda 10 kabupaten/kota di Sumatera Barat (Sumbar) pada 17-18 Desember. Dua korban berasal dari Kabupaten Limapuluh Kota, Hafiza Fauzia Safitri dan D…
 
 ---
-⚠ 3 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); Mongabay Indonesia (HTTPError: HTTP Error 500: Internal Server Error); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)
+⚠ 2 feed gagal diambil: detikcom (URLError: <urlopen error [Errno -2] Name or service not known>); The Conversation Indonesia (HTTPError: HTTP Error 406: Not Acceptable)
 💀 Feed diduga mati (gagal ≥3 run beruntun): The Conversation Indonesia, detikcom — periksa/ganti URL-nya.
 _Dibuat otomatis oleh [media-monitor](https://github.com/Foxvi124/media-monitor)._

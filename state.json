@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning": "2026-12-06T02:59:19.712865+00:00",
-  "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation": "2026-12-06T02:59:19.712865+00:00",
-  "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards": "2026-12-06T02:59:19.712865+00:00",
   "https://www.antaranews.com/berita/5903023/kemarin-soal-semikonduktor-hingga-kesiapan-armada-laut-jelang-nataru": "2026-12-07T03:01:14.920151+00:00",
   "https://www.antaranews.com/berita/5902935/pakistan-gagalkan-penyanderaan-massal-di-proyek-tambang-reko-diq": "2026-12-07T03:01:14.920151+00:00",
   "https://www.cnnindonesia.com/nasional/20261207074122-20-1435697/bener-meriah-aceh-diterjang-banjir-status-tanggap-darurat-14-hari": "2026-12-07T03:01:14.920151+00:00",
@@ -179,16 +176,19 @@
   "https://www.antaranews.com/berita/5938487/agar-nikel-indonesia-diserap-pasar-kendaraan-listrik": "2026-12-27T01:12:59.185509+00:00",
   "https://www.cnnindonesia.com/nasional/20261222181227-22-1441978/foto-petani-lima-puluh-kota-berjibaku-amankan-hasil-tani-dari-banjir": "2026-12-27T01:12:59.185509+00:00",
   "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds": "2026-12-27T01:12:59.185509+00:00",
-  "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy": "2026-12-27T01:12:59.185509+00:00"
+  "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy": "2026-12-27T01:12:59.185509+00:00",
+  "https://www.antaranews.com/berita/5939219/ketika-kawasan-rawan-banjir-menyusut": "2026-12-28T01:57:06.861737+00:00",
+  "https://www.cnnindonesia.com/nasional/20261228075520-20-1443480/banjir-kepung-surabaya-minggu-malam": "2026-12-28T01:57:06.861737+00:00",
+  "https://mongabay.co.id/2026/12/26/mengapa-bencana-di-sumatera-barat-terus-berulang/": "2026-12-28T01:57:06.861737+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 148,
-  "Mongabay Indonesia": 1,
-  "The Conversation Indonesia": 148,
+  "detikcom": 149,
+  "Mongabay Indonesia": 0,
+  "The Conversation Indonesia": 149,
   "The Guardian — World": 0
  }
 }

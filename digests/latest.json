@@ -1,55 +1,35 @@
 {
- "date": "2026-12-27",
- "generated_at": "27 Dec 2026 08:12 WIB",
+ "date": "2026-12-28",
+ "generated_at": "28 Dec 2026 08:57 WIB",
  "topics": [
-  {
-   "name": "Pertambangan & Hilirisasi",
-   "items": [
-    {
-     "title": "Agar nikel Indonesia diserap pasar kendaraan listrik",
-     "link": "https://www.antaranews.com/berita/5938487/agar-nikel-indonesia-diserap-pasar-kendaraan-listrik",
-     "source": "ANTARA News",
-     "published": "2026-12-27T08:10:30+07:00",
-     "keywords": [
-      "nikel"
-     ],
-     "also_reported_by": []
-    }
-   ]
-  },
-  {
-   "name": "Teknologi & AI",
-   "items": [
-    {
-     "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-     "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-     "source": "The Guardian — World",
-     "published": "2026-12-26T13:00:23+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Western public opinion towards AI defined by distrust, survey finds",
-     "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-     "source": "The Guardian — World",
-     "published": "2026-12-26T08:08:11+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    }
-   ]
-  },
   {
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "FOTO: Petani Lima Puluh Kota Berjibaku Amankan Hasil Tani dari Banjir",
-     "link": "https://www.cnnindonesia.com/nasional/20261222181227-22-1441978/foto-petani-lima-puluh-kota-berjibaku-amankan-hasil-tani-dari-banjir",
+     "title": "Banjir Kepung Surabaya Minggu Malam",
+     "link": "https://www.cnnindonesia.com/nasional/20261228075520-20-1443480/banjir-kepung-surabaya-minggu-malam",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-26T17:40:42+07:00",
+     "published": "2026-12-28T08:15:57+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Ketika kawasan rawan banjir menyusut",
+     "link": "https://www.antaranews.com/berita/5939219/ketika-kawasan-rawan-banjir-menyusut",
+     "source": "ANTARA News",
+     "published": "2026-12-28T06:57:41+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Mengapa Bencana di Sumatera Barat Terus Berulang?",
+     "link": "https://mongabay.co.id/2026/12/26/mengapa-bencana-di-sumatera-barat-terus-berulang/",
+     "source": "Mongabay Indonesia",
+     "published": null,
      "keywords": [
       "banjir"
      ],
@@ -86,8 +66,8 @@
   },
   {
    "name": "Mongabay Indonesia",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "error": null
   },
   {
    "name": "The Conversation Indonesia",
