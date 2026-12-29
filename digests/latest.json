@@ -1,36 +1,69 @@
 {
- "date": "2026-12-28",
- "generated_at": "28 Dec 2026 08:57 WIB",
+ "date": "2026-12-29",
+ "generated_at": "29 Dec 2026 11:07 WIB",
  "topics": [
+  {
+   "name": "Pertambangan & Hilirisasi",
+   "items": [
+    {
+     "title": "HAT Berdikari di Lampung melaju dua kali lipat dari target, siap rangkul peternak rakyat",
+     "link": "https://www.antaranews.com/berita/5940830/hat-berdikari-di-lampung-melaju-dua-kali-lipat-dari-target-siap-rangkul-peternak-rakyat",
+     "source": "ANTARA News",
+     "published": "2026-12-29T10:56:59+07:00",
+     "keywords": [
+      "hilirisasi"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Menkeu terbitkan aturan PNBP tambahan bagi perusahaan tambang",
+     "link": "https://www.antaranews.com/berita/5940794/menkeu-terbitkan-aturan-pnbp-tambahan-bagi-perusahaan-tambang",
+     "source": "ANTARA News",
+     "published": "2026-12-29T10:26:20+07:00",
+     "keywords": [
+      "tambang"
+     ],
+     "also_reported_by": []
+    }
+   ]
+  },
+  {
+   "name": "Teknologi & AI",
+   "items": [
+    {
+     "title": "HIPMI: Perkembangan AI momentum pacu pertumbuhan ekonomi",
+     "link": "https://www.antaranews.com/berita/5940842/hipmi-perkembangan-ai-momentum-pacu-pertumbuhan-ekonomi",
+     "source": "ANTARA News",
+     "published": "2026-12-29T11:03:46+07:00",
+     "keywords": [
+      "kecerdasan buatan",
+      "AI"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Ahli: AI butuh pengujian dan evaluasi berulang",
+     "link": "https://www.antaranews.com/berita/5940809/ahli-ai-butuh-pengujian-dan-evaluasi-berulang",
+     "source": "ANTARA News",
+     "published": "2026-12-29T10:40:40+07:00",
+     "keywords": [
+      "kecerdasan buatan",
+      "AI"
+     ],
+     "also_reported_by": []
+    }
+   ]
+  },
   {
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Banjir Kepung Surabaya Minggu Malam",
-     "link": "https://www.cnnindonesia.com/nasional/20261228075520-20-1443480/banjir-kepung-surabaya-minggu-malam",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-28T08:15:57+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Ketika kawasan rawan banjir menyusut",
-     "link": "https://www.antaranews.com/berita/5939219/ketika-kawasan-rawan-banjir-menyusut",
-     "source": "ANTARA News",
-     "published": "2026-12-28T06:57:41+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Mengapa Bencana di Sumatera Barat Terus Berulang?",
-     "link": "https://mongabay.co.id/2026/12/26/mengapa-bencana-di-sumatera-barat-terus-berulang/",
+     "title": "Petani Bali Makin Rentan, Koalisi Dorong Perda Keadilan Iklim",
+     "link": "https://mongabay.co.id/2026/12/28/petani-bali-makin-rentan-koalisi-dorong-perda-keadilan-iklim/",
      "source": "Mongabay Indonesia",
      "published": null,
      "keywords": [
+      "iklim",
       "banjir"
      ],
      "also_reported_by": []
