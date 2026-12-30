@@ -1998,6 +1998,21 @@
     "iklim": 1,
     "banjir": 1
    }
+  },
+  {
+   "date": "2026-12-30",
+   "topics": {
+    "Pertambangan & Hilirisasi": 1,
+    "Teknologi & AI": 5,
+    "Lingkungan & Iklim": 3
+   },
+   "keywords": {
+    "timah": 1,
+    "AI": 3,
+    "pusat data": 1,
+    "kecerdasan buatan": 1,
+    "banjir": 3
+   }
   }
  ]
 }

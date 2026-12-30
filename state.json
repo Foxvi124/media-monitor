@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.antaranews.com/berita/5906399/kemenko-pangan-ingatkan-produk-kopi-harus-bebas-deforestasi-uni-eropa": "2026-12-08T07:25:45.414635+00:00",
-  "https://www.cnnindonesia.com/nasional/20261208115250-22-1436224/foto-kesiapsiagaan-bencana-di-jaksel-diuji-lewat-simulasi": "2026-12-08T07:25:45.414635+00:00",
-  "https://www.cnnindonesia.com/nasional/20261207224630-20-1436075/indonesia-diklaim-berhasil-tekan-deforestasi-dan-degradasi-hutan": "2026-12-08T07:25:45.414635+00:00",
-  "https://www.cnnindonesia.com/nasional/20261207153539-20-1435909/2-desa-di-bener-meriah-aceh-terisolasi-usai-diterjang-banjir-susulan": "2026-12-08T07:25:45.414635+00:00",
-  "https://www.cnnindonesia.com/nasional/20261207145733-32-1435884/baleg-ruu-perlindungan-anak-atur-ai-hingga-child-grooming": "2026-12-08T07:25:45.414635+00:00",
-  "https://mongabay.co.id/2026/12/07/banjir-berulang-di-tanah-tapanuli/": "2026-12-08T07:25:45.414635+00:00",
-  "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups": "2026-12-08T07:25:45.414635+00:00",
-  "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement": "2026-12-08T07:25:45.414635+00:00",
-  "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities": "2026-12-08T07:25:45.414635+00:00",
   "https://www.antaranews.com/berita/5909115/prabowo-sebut-investasi-hilirisasi-ri-butuh-hingga-us700-miliar": "2026-12-09T06:28:41.505781+00:00",
   "https://www.antaranews.com/berita/5909047/kemendag-manfaatkan-ai-untuk-bantu-umkm-identifikasi-pasar-ekspor": "2026-12-09T06:28:41.505781+00:00",
   "https://www.bbc.com/indonesia/articles/c6792eqd2xxyo?at_medium=RSS&at_campaign=rss": "2026-12-09T06:28:41.505781+00:00",
@@ -179,16 +170,25 @@
   "https://www.antaranews.com/berita/5940830/hat-berdikari-di-lampung-melaju-dua-kali-lipat-dari-target-siap-rangkul-peternak-rakyat": "2026-12-29T04:07:58.978983+00:00",
   "https://www.antaranews.com/berita/5940809/ahli-ai-butuh-pengujian-dan-evaluasi-berulang": "2026-12-29T04:07:58.978983+00:00",
   "https://www.antaranews.com/berita/5940794/menkeu-terbitkan-aturan-pnbp-tambahan-bagi-perusahaan-tambang": "2026-12-29T04:07:58.978983+00:00",
-  "https://mongabay.co.id/2026/12/28/petani-bali-makin-rentan-koalisi-dorong-perda-keadilan-iklim/": "2026-12-29T04:07:58.978983+00:00"
+  "https://mongabay.co.id/2026/12/28/petani-bali-makin-rentan-koalisi-dorong-perda-keadilan-iklim/": "2026-12-29T04:07:58.978983+00:00",
+  "https://www.antaranews.com/berita/5942297/zettabyte-meluncurkan-cloud-ai-mandiri-untuk-pelatihan-dan-inferensi-llm": "2026-12-30T02:27:52.875038+00:00",
+  "https://www.antaranews.com/berita/5942279/memperkaya-nilai-tambah-manufaktur-lewat-industri-hightech": "2026-12-30T02:27:52.875038+00:00",
+  "https://www.antaranews.com/berita/5942234/kementerian-pu-terus-menangani-dampak-lahar-dingin-semeru": "2026-12-30T02:27:52.875038+00:00",
+  "https://www.cnnindonesia.com/nasional/20261229173719-20-1444163/jakarta-lanjutkan-modifikasi-cuaca-untuk-antisipasi-hujan-tahun-baru": "2026-12-30T02:27:52.875038+00:00",
+  "https://www.cnnindonesia.com/nasional/20261229153002-22-1444088/foto-hujan-lebat-mengintai-paket-logistik-banjir-disebar-di-dki": "2026-12-30T02:27:52.875038+00:00",
+  "https://mongabay.co.id/2026/12/29/dari-leluhur-untuk-konservasi-kisah-hutan-kelekak-yang-bertahan-di-pulau-timah/": "2026-12-30T02:27:52.875038+00:00",
+  "https://mongabay.co.id/2026/12/29/jonathan-kura-kura-berusia-194-tahun-yang-masih-hidup-hingga-sekarang/": "2026-12-30T02:27:52.875038+00:00",
+  "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai": "2026-12-30T02:27:52.875038+00:00",
+  "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack": "2026-12-30T02:27:52.875038+00:00"
  },
  "feed_health": {
   "ANTARA News": 0,
   "BBC News Indonesia": 0,
   "CNN Indonesia — Nasional": 0,
   "Tempo — Nasional": 0,
-  "detikcom": 150,
+  "detikcom": 151,
   "Mongabay Indonesia": 0,
-  "The Conversation Indonesia": 150,
+  "The Conversation Indonesia": 151,
   "The Guardian — World": 0
  }
 }
