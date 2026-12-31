@@ -2013,6 +2013,21 @@
     "kecerdasan buatan": 1,
     "banjir": 3
    }
+  },
+  {
+   "date": "2026-12-31",
+   "topics": {
+    "Pertambangan & Hilirisasi": 2,
+    "Teknologi & AI": 3,
+    "Lingkungan & Iklim": 2
+   },
+   "keywords": {
+    "tambang": 1,
+    "timah": 1,
+    "kecerdasan buatan": 1,
+    "AI": 3,
+    "banjir": 2
+   }
   }
  ]
 }
