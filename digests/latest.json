@@ -1,61 +1,15 @@
 {
- "date": "2026-12-31",
- "generated_at": "31 Dec 2026 09:12 WIB",
+ "date": "2027-01-01",
+ "generated_at": "01 Jan 2027 09:28 WIB",
  "topics": [
-  {
-   "name": "Pertambangan & Hilirisasi",
-   "items": [
-    {
-     "title": "Satgas PKH Amankan 14 WN China di Tambang Emas Ilegal Nabire",
-     "link": "https://www.cnnindonesia.com/nasional/20261230165704-12-1444547/satgas-pkh-amankan-14-wn-china-di-tambang-emas-ilegal-nabire",
-     "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-30T22:15:10+07:00",
-     "keywords": [
-      "tambang"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Hutan Kelekak, Suaka Keanekaragaman Hayati Pulau Timah",
-     "link": "https://mongabay.co.id/2026/12/30/hutan-kelekak-suaka-keanekaragaman-hayati-pulau-timah/",
-     "source": "Mongabay Indonesia",
-     "published": null,
-     "keywords": [
-      "timah"
-     ],
-     "also_reported_by": []
-    }
-   ]
-  },
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Terminator dan sisi gelap AI",
-     "link": "https://www.antaranews.com/berita/5943713/terminator-dan-sisi-gelap-ai",
-     "source": "ANTARA News",
-     "published": "2026-12-31T05:46:25+07:00",
-     "keywords": [
-      "kecerdasan buatan",
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+     "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+     "link": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
      "source": "The Guardian — World",
-     "published": "2026-12-30T14:00:25+00:00",
-     "keywords": [
-      "AI"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Google diretas saat Natal, kode model AI tercanggihnya dicuri",
-     "link": "https://www.bbc.com/indonesia/articles/cq9vvy2l417wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News Indonesia",
-     "published": "2026-12-30T05:41:12+00:00",
+     "published": "2026-12-31T11:56:18+00:00",
      "keywords": [
       "AI"
      ],
@@ -67,20 +21,40 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "PU kaji kanal 16 km guna lindungi 32 desa dari banjir di Subulussalam",
-     "link": "https://www.antaranews.com/berita/5943827/pu-kaji-kanal-16-km-guna-lindungi-32-desa-dari-banjir-di-subulussalam",
+     "title": "Cara membersihkan mesin cuci setelah terkena banjir",
+     "link": "https://www.antaranews.com/berita/5945735/cara-membersihkan-mesin-cuci-setelah-terkena-banjir",
      "source": "ANTARA News",
-     "published": "2026-12-31T09:08:02+07:00",
+     "published": "2027-01-01T06:36:13+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "FOTO: 29 Desa di Batang Hari Jambi Terdampak Banjir Luapan Sungai",
-     "link": "https://www.cnnindonesia.com/nasional/20261230131947-22-1444417/foto-29-desa-di-batang-hari-jambi-terdampak-banjir-luapan-sungai",
+     "title": "Tips mencegah diare akibat air dan makanan tercemar banjir",
+     "link": "https://www.antaranews.com/berita/5945731/tips-mencegah-diare-akibat-air-dan-makanan-tercemar-banjir",
+     "source": "ANTARA News",
+     "published": "2027-01-01T06:34:42+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Bahaya jamur dan bakteri yang muncul setelah banjir surut",
+     "link": "https://www.antaranews.com/berita/5945723/bahaya-jamur-dan-bakteri-yang-muncul-setelah-banjir-surut",
+     "source": "ANTARA News",
+     "published": "2027-01-01T06:32:10+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Banjir Kepung 3 Kecamatan di Bima NTB, Satu Warga Meninggal Dunia",
+     "link": "https://www.cnnindonesia.com/nasional/20261231193308-20-1445036/banjir-kepung-3-kecamatan-di-bima-ntb-satu-warga-meninggal-dunia",
      "source": "CNN Indonesia — Nasional",
-     "published": "2026-12-30T14:16:59+07:00",
+     "published": "2027-01-01T06:10:18+07:00",
      "keywords": [
       "banjir"
      ],
