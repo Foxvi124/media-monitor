@@ -1,15 +1,15 @@
 {
- "date": "2027-01-01",
- "generated_at": "01 Jan 2027 09:28 WIB",
+ "date": "2027-01-02",
+ "generated_at": "02 Jan 2027 09:26 WIB",
  "topics": [
   {
    "name": "Teknologi & AI",
    "items": [
     {
-     "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-     "link": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-     "source": "The Guardian — World",
-     "published": "2026-12-31T11:56:18+00:00",
+     "title": "China atur jam tangan pintar anak dari tayangan iklan hingga fitur AI",
+     "link": "https://www.antaranews.com/berita/5946607/china-atur-jam-tangan-pintar-anak-dari-tayangan-iklan-hingga-fitur-ai",
+     "source": "ANTARA News",
+     "published": "2027-01-01T21:45:31+07:00",
      "keywords": [
       "AI"
      ],
@@ -21,40 +21,100 @@
    "name": "Lingkungan & Iklim",
    "items": [
     {
-     "title": "Cara membersihkan mesin cuci setelah terkena banjir",
-     "link": "https://www.antaranews.com/berita/5945735/cara-membersihkan-mesin-cuci-setelah-terkena-banjir",
-     "source": "ANTARA News",
-     "published": "2027-01-01T06:36:13+07:00",
+     "title": "Bencana Sumatera dan Minimnya Pengetahuan Kita tentang Tata Kelola Air",
+     "link": "https://mongabay.co.id/2027/01/02/bencana-sumatera-dan-minimnya-pengetahuan-kita-tentang-tata-kelola-air/",
+     "source": "Mongabay Indonesia",
+     "published": "2027-01-02T01:45:27+00:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Tips mencegah diare akibat air dan makanan tercemar banjir",
-     "link": "https://www.antaranews.com/berita/5945731/tips-mencegah-diare-akibat-air-dan-makanan-tercemar-banjir",
+     "title": "Kemarin, penanganan banjir di Parimo-kenaikan upah penyapu di Jabar",
+     "link": "https://www.antaranews.com/berita/5946763/kemarin-penanganan-banjir-di-parimo-kenaikan-upah-penyapu-di-jabar",
      "source": "ANTARA News",
-     "published": "2027-01-01T06:34:42+07:00",
+     "published": "2027-01-02T06:33:34+07:00",
      "keywords": [
       "banjir"
      ],
      "also_reported_by": []
     },
     {
-     "title": "Bahaya jamur dan bakteri yang muncul setelah banjir surut",
-     "link": "https://www.antaranews.com/berita/5945723/bahaya-jamur-dan-bakteri-yang-muncul-setelah-banjir-surut",
-     "source": "ANTARA News",
-     "published": "2027-01-01T06:32:10+07:00",
-     "keywords": [
-      "banjir"
-     ],
-     "also_reported_by": []
-    },
-    {
-     "title": "Banjir Kepung 3 Kecamatan di Bima NTB, Satu Warga Meninggal Dunia",
-     "link": "https://www.cnnindonesia.com/nasional/20261231193308-20-1445036/banjir-kepung-3-kecamatan-di-bima-ntb-satu-warga-meninggal-dunia",
+     "title": "Basarnas Ralat Jumlah Korban Banjir Parigi Moutong: 4 Tewas, 14 Hilang",
+     "link": "https://www.cnnindonesia.com/nasional/20270102055122-20-1445327/basarnas-ralat-jumlah-korban-banjir-parigi-moutong-4-tewas-14-hilang",
      "source": "CNN Indonesia — Nasional",
-     "published": "2027-01-01T06:10:18+07:00",
+     "published": "2027-01-02T05:57:35+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Pencarian Korban Banjir Parigi Dihentikan Sementara Imbas Cuaca Buruk",
+     "link": "https://www.cnnindonesia.com/nasional/20270101220242-20-1445317/pencarian-korban-banjir-parigi-dihentikan-sementara-imbas-cuaca-buruk",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2027-01-01T22:35:42+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Tim Sar Masih Cari 12 Warga Korban Banjir di Parigi Moutong",
+     "link": "https://www.cnnindonesia.com/nasional/20270101194743-20-1445287/tim-sar-masih-cari-12-warga-korban-banjir-di-parigi-moutong",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2027-01-01T20:10:05+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Pemkab Parigi Moutong Tetapkan Status Tanggap Darurat Banjir 2 Minggu",
+     "link": "https://www.cnnindonesia.com/nasional/20270101175247-20-1445267/pemkab-parigi-moutong-tetapkan-status-tanggap-darurat-banjir-2-minggu",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2027-01-01T18:40:20+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Luwu Direndam Banjir, Status Siaga Darurat Bencana Diberlakukan",
+     "link": "https://www.cnnindonesia.com/nasional/20270101173137-20-1445261/luwu-direndam-banjir-status-siaga-darurat-bencana-diberlakukan",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2027-01-01T18:25:33+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "FOTO: Malam Tahun Baru Mencekam, Longsor Timbun Rumah dan Kendaraan",
+     "link": "https://www.cnnindonesia.com/nasional/20270101153500-22-1445222/foto-malam-tahun-baru-mencekam-longsor-timbun-rumah-dan-kendaraan",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2027-01-01T17:05:14+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Banjir Parigi Moutong: 5 Korban Ditemukan Tewas dan 12 Masih Hilang",
+     "link": "https://www.cnnindonesia.com/nasional/20270101125210-20-1445171/banjir-parigi-moutong-5-korban-ditemukan-tewas-dan-12-masih-hilang",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2027-01-01T13:20:11+07:00",
+     "keywords": [
+      "banjir"
+     ],
+     "also_reported_by": []
+    },
+    {
+     "title": "Banjir di Parigi Moutong Sulteng: 16 Warga Hilang, Satu Meninggal",
+     "link": "https://www.cnnindonesia.com/nasional/20261231223954-20-1445078/banjir-di-parigi-moutong-sulteng-16-warga-hilang-satu-meninggal",
+     "source": "CNN Indonesia — Nasional",
+     "published": "2027-01-01T05:50:54+07:00",
      "keywords": [
       "banjir"
      ],
